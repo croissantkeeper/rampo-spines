@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>江户川乱步奖</title>
+<title>乱步的书脊</title>
 <meta name="description" content="江户川乱步奖 1955 年至今的全部获奖作：故事、作者、地图与那一年的日本。All winners of the Edogawa Rampo Prize since 1955, with their authors, places and times.">
 <style>
 /*FONT*/
@@ -289,7 +289,7 @@ function show(){
  else if(m){atlas();scrollTo(0,was==='book'?mapSpot:0)}
  else if(at==='about'){about();scrollTo(0,0)}
  else{mapped='';wall();scrollTo(0,was==='book'||was==='about'?spot:0)}
- document.title=(x?name(x.w)+' · ':m?L('地图','Map')+' · ':at==='about'?L('来由与用法','About')+' · ':'')+L('江户川乱步奖','Edogawa Rampo Prize');
+ document.title=(x?name(x.w)+' · ':m?L('地图','Map')+' · ':at==='about'?L('来由与用法','About')+' · ':'')+L('乱步的书脊','Rampo Spines');
  document.getElementById('lang').onclick=()=>{lang=L('en','zh');try{localStorage.kuraLang=lang}catch{}const y=scrollY;show();scrollTo(0,y)};
 }
 addEventListener('scroll',()=>{if(at==='wall')spot=scrollY;if(at==='map')mapSpot=scrollY},{passive:true});
