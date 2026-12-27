@@ -95,6 +95,7 @@ section h2 span{display:block;font-size:14px;color:var(--soft)}
 section p+p{margin-top:.9em}
 .wide{grid-template-columns:200px minmax(0,1fr)}
 .path{list-style:none;padding:0;display:grid;grid-template-columns:repeat(var(--n),1fr);position:relative}
+.who{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 22px;margin-bottom:22px;color:var(--soft);font-size:15px}.who b{flex-basis:100%;font-weight:400;font-size:clamp(28px,3vw,36px);line-height:1.3;color:var(--ink)}
 .scr+.scr{margin-top:1.7em}
 .path:before{content:"";position:absolute;left:0;right:0;top:9px;border-top:1px solid var(--ink)}
 .path li{padding:30px 16px 0 0;position:relative;font-size:14.500px;line-height:1.7}
@@ -219,11 +220,11 @@ function page(x){
  <section class="wide">${h2('那一年的日本','Japan that year',nengo(e.y))}<div><div class="yr">${d.year.map(t=>`<div><time>${t.d}</time><b lang="ja">${esc(t.ja)}</b><p>${esc(P(t))}</p></div>`).join('')}</div><div class="word"><b lang="ja">${d.word.ja}</b><p>${esc(P(d.word))}</p></div></div></section>
  <section>${h2('影像','On screen','映像化')}<div>${d.screen.map(s=>`<div class="scr"><p>${s.date}　<span lang="ja">${s.net}${s.net?' ':''}「${s.ja}」</span></p><p>${esc(P(s))}</p></div>`).join('')||nil()}</div></section>
  ${places(x,d)}
- <section>${h2('作者','The author',esc(w.aj))}<div>${d.author.life?`<p>${d.author.life}</p>`:''}${ps(d.author)}${d.author.after.length?`<p>${d.author.after.map(a=>a.y+' '+esc(P(a))).join('<br>')}</p>`:''}</div></section>
+ <section>${h2('作者','The author','著者')}<div><div class="who"><b>${esc(by(w))}</b><span lang="ja">${by(w)===w.aj?'':esc(w.aj)+'　'}${esc(w.ak)}</span>${d.author.life?`<span>${d.author.life}</span>`:''}</div>${ps(d.author)}${d.author.after.length?`<p>${d.author.after.map(a=>a.y+' '+esc(P(a))).join('<br>')}</p>`:''}</div></section>
  ${people(x)}
  <section>${h2('读原文','Read the original','原文')}<ul class="org">${d.origin.map(o=>`<li><a lang="ja" href="${o.u}" target="_blank" rel="noopener">${esc(o.ja)}</a><p><span lang="ja">${esc(o.o)}</span><br>${esc(P(o))}</p></li>`).join('')}</ul></section>
  <section>${h2('同场落选','Shortlisted beside it','候補作')}${e.c.length?`<ul class="cands">${e.c.map(c=>`<li><span lang="ja">${esc(c.t)}</span><span lang="ja">${esc(c.a)}</span></li>`).join('')}</ul>`:`<p>${L('这一回没有公开征稿，也没有候补名单。','There was no open call this year, and no shortlist.')}</p>`}</section>
- <section>${h2('出处','Sources')}<p class="src">${d.sources.map(s=>`<a href="${s[1]}" target="_blank" rel="noopener">${esc(L(s[0],s[0].replace('日文维基百科：','Japanese Wikipedia: ').replace('人物表（个人读书网站）','Character list (a reader’s site)').replace('单行本页面','単行本')).replace('_',' '))}</a>`).join('<br>')}</p></section>`;
+ <section>${h2('出处','Sources','典拠')}<p class="src">${d.sources.map(s=>`<a href="${s[1]}" target="_blank" rel="noopener">${esc(L(s[0],s[0].replace('日文维基百科：','Japanese Wikipedia: ').replace('人物表（个人读书网站）','Character list (a reader’s site)').replace('单行本页面','単行本')).replace('_',' '))}</a>`).join('<br>')}</p></section>`;
  root.innerHTML=h+`<nav class="turn">${near(-1)}${near(1)}</nav></main>`;
 }
 // 来由与用法
