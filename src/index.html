@@ -139,6 +139,30 @@ section p+p{margin-top:.9em}
  .after{grid-column:1}
  .yr,.map{grid-template-columns:minmax(0,1fr)}
 }
+/* 转场 */
+::view-transition-group(*){animation-duration:.5s;animation-timing-function:cubic-bezier(.3,.1,.15,1)}
+::view-transition-old(root){animation-duration:.16s;mix-blend-mode:normal}::view-transition-new(root){animation-duration:.3s;animation-delay:.12s;animation-fill-mode:both;mix-blend-mode:normal}
+[data-go=fade]::view-transition-old(root),[data-go=fade]::view-transition-new(root){animation-duration:.24s;animation-delay:0s}
+/* 抽出一本、翻开；合上、放回去 */
+[data-go=open]::view-transition-old(root),[data-go=shut]::view-transition-new(root){animation:none}
+[data-go=open]::view-transition-new(root){animation:unfold .68s .1s both}
+[data-go=shut]::view-transition-old(root){animation:unfold .56s reverse both;z-index:1}
+[data-go=open]::view-transition-old(spine){animation:pull .5s both}
+[data-go=shut]::view-transition-new(spine){animation:put .8s both}
+@keyframes unfold{0%{clip-path:inset(var(--from));opacity:0;animation-timing-function:ease-out}12%{clip-path:inset(var(--from));opacity:1;animation-timing-function:cubic-bezier(.4,0,.3,1)}42%{clip-path:inset(var(--mid));animation-timing-function:cubic-bezier(.45,0,.15,1)}100%{clip-path:inset(0);opacity:1}}
+@keyframes pull{45%{transform:translateY(-30px);opacity:1}75%,100%{transform:translateY(-30px);opacity:0}}
+@keyframes put{0%,58%{transform:translateY(-30px);opacity:0}68%{transform:translateY(-30px);opacity:1}100%{transform:none}}
+/* 前后两本：翻页 */
+[data-go=next]::view-transition-new(root),[data-go=prev]::view-transition-new(root){animation:turn .5s cubic-bezier(.3,.1,.15,1) both;box-shadow:0 0 50px rgba(18,21,22,.4)}
+[data-go=next]::view-transition-old(root),[data-go=prev]::view-transition-old(root){animation:away .5s cubic-bezier(.3,.1,.15,1) both}
+[data-go=next]{--d:1}[data-go=prev]{--d:-1}
+@keyframes turn{from{transform:translateX(calc(var(--d)*100%))}}
+@keyframes away{to{transform:translateX(calc(var(--d)*-14%));filter:brightness(.8)}}
+/* 来由：从下面升起，再沉下去 */
+[data-go=rise]::view-transition-old(root),[data-go=sink]::view-transition-new(root){animation:none}
+[data-go=rise]::view-transition-new(root){animation:rise .52s cubic-bezier(.3,.1,.15,1) both;box-shadow:0 0 50px rgba(18,21,22,.4)}
+[data-go=sink]::view-transition-old(root){animation:rise .46s cubic-bezier(.85,0,.7,.9) reverse both;z-index:1}
+@keyframes rise{from{transform:translateY(100%)}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
@@ -261,7 +285,9 @@ function atlas(){
  <div class="field"><div class="sheet"></div><div><div class="pf"></div><div class="found" aria-live="polite"></div></div></div></main>`;
  const $=s=>root.querySelector(s);
  const save=()=>{const u=new URLSearchParams();if(st.by==='born')u.set('by','born');if(st.at)u.set('at',st.at);if(st.q)u.set('q',st.q);const s=''+u;mapped='#map'+(s?'?'+s:'');history.replaceState(null,'',mapped)};
- function draw(){
+ const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+ function draw(move){
+  const old={};if(move&&!still)root.querySelectorAll('.sheet g').forEach(g=>{const b=g.querySelector('rect');old[g.dataset.p]=[+b.getAttribute('x')+b.getAttribute('width')/2,+b.getAttribute('y')+b.getAttribute('height')/2,getComputedStyle(g).opacity]});
   save();root.querySelectorAll('[data-by]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.by===st.by));
   const born=st.by==='born';$('h1').textContent=born?L('写书的人从哪里来','Where the writers came from'):L('故事落在哪里','Where the stories fell');$('h1+p').textContent=born?L('写下这些案子之前，他们各自在一个地方长大，或者出生。数字是从那里来的书。点一处，别处就暗下去。','Before the crimes there was a place where each of them was born or grew up. Each number counts the books that came from there. Choose one, and the rest go dark.'):L('有的落在东京的闹市，有的落在地图上找不到的村子。数字是落在那里的书。点一处，别处就暗下去。','Some fell in the crowds of Tokyo, some in villages no map will show you. Each number counts the books that fell there. Choose one, and the rest go dark.');const n=st.q.trim().toLowerCase(),hit=rows().filter(({x,p,g})=>!n||[x.w.ja,x.w.zh,x.w.en,x.w.aj,x.w.az,x.w.ae,x.w.kana,p&&p.ja,p&&p.zh,p&&p.en,pname(g),g].join('\n').toLowerCase().includes(n));
   const G={};hit.forEach(r=>(G[r.g]=G[r.g]||[]).push(r));
@@ -275,9 +301,13 @@ function atlas(){
   $('.pf').innerHTML=(keys.length?`<button data-p="" aria-pressed="${!st.at}">${L('全部','All')}</button>`:'')+keys.map(k=>`<button data-p="${k}" aria-pressed="${st.at===k}">${pname(k)} ${cnt(k)}</button>`).join('');
   $('.found').innerHTML=keys.filter(k=>!st.at||k===st.at).map(k=>{const seenIds=new Map;G[k].forEach(r=>seenIds.set(r.x.id,[...(seenIds.get(r.x.id)||[]),r]));
    return`<h2>${pname(k)}</h2><ul>${[...seenIds.values()].map(rs=>{const{x}=rs[0];return`<li><a href="#${x.id}"><span>${x.e.y}</span><span><b>${esc(name(x.w))}</b><small>${esc(by(x.w))}${rs[0].p?L('　',' · ')+rs.map(({p})=>`<span lang="ja">${esc(p.ja)}</span>${p.k==='fict'||p.k==='none'&&/虚构/.test(p.zh)?L('（虚构）',' (fictional)'):''}`).join(L('、',', ')):''}</small></span></a></li>`}).join('')}</ul>`}).join('')||`<p>${L('没有找到。换一个地名、书名或作者试试。','Nothing found. Try another place, title or author.')}</p>`;
+  if(move&&!still){
+   root.querySelectorAll('.sheet g').forEach(g=>{const m=M.find(m=>m.k===g.dataset.p),o=old[m.k];g.animate([o?{transform:`translate(${o[0]-m.x}px,${o[1]-m.y}px)`,opacity:o[2]}:{opacity:0},{}],{duration:420,easing:'cubic-bezier(.3,.1,.15,1)'})});
+   $('.found').animate([{opacity:0,transform:'translateY(14px)'},{}],{duration:360,easing:'cubic-bezier(.2,.7,.2,1)'});
+  }
  }
- const pick=k=>{st.at=st.at===k?'':k;draw()};
- root.querySelector('.atlas').onclick=ev=>{const b=ev.target.closest('[data-by]'),p=ev.target.closest('[data-p]');if(b){st.by=b.dataset.by;st.at='';draw()}else if(p){const k=p.dataset.p,m=p.tagName==='g';pick(k);if(!m||innerWidth>820){const f=root.querySelector((m?'.sheet':'.pf')+` [data-p="${k}"]`);f&&f.focus({preventScroll:true})}else $('.found').scrollIntoView({block:'start'})}};
+ const pick=k=>{st.at=st.at===k?'':k;draw(1)};
+ root.querySelector('.atlas').onclick=ev=>{const b=ev.target.closest('[data-by]'),p=ev.target.closest('[data-p]');if(b){st.by=b.dataset.by;st.at='';draw(1)}else if(p){const k=p.dataset.p,m=p.tagName==='g';pick(k);if(!m||innerWidth>820){const f=root.querySelector((m?'.sheet':'.pf')+` [data-p="${k}"]`);f&&f.focus({preventScroll:true})}else $('.found').scrollIntoView({block:'start'})}};
  $('.sheet').onkeydown=ev=>{const p=ev.target.closest('[data-p]');if(p&&(ev.key==='Enter'||ev.key===' ')){ev.preventDefault();const k=p.dataset.p;pick(k);const f=root.querySelector(`.sheet [data-p="${k}"]`);f&&f.focus({preventScroll:true})}};
  $('input').oninput=ev=>{st.q=ev.target.value;draw()};
  draw();
@@ -293,13 +323,48 @@ function show(){
  else if(at==='about'){about();scrollTo(0,0)}
  else{mapped='';wall();scrollTo(0,was==='book'||was==='about'?spot:0)}
  document.title=(x?name(x.w)+' · ':m?L('地图','Map')+' · ':at==='about'?L('来由与用法','About')+' · ':'')+L('乱步的书脊','Rampo Spines');
- document.getElementById('lang').onclick=()=>{lang=L('en','zh');try{localStorage.kuraLang=lang}catch{}const y=scrollY;show();scrollTo(0,y)};
+ document.getElementById('lang').onclick=()=>{lang=L('en','zh');try{localStorage.kuraLang=lang}catch{}const y=scrollY;stage('fade',()=>{show();scrollTo(0,y)})};
 }
 addEventListener('scroll',()=>{if(at==='wall')spot=scrollY;if(at==='map')mapSpot=scrollY},{passive:true});
 // 从外面打开时，网址里带着某一页也先到首页；刷新、后退和从站内新开的标签页照旧
 const nav=performance.getEntriesByType('navigation')[0];
 if(location.hash&&(!nav||nav.type==='navigate')&&!document.referrer.startsWith(location.origin+location.pathname))history.replaceState(null,'',location.pathname+location.search);
-addEventListener('hashchange',show);show();
+// 转场：书从书脊或地图上那一行翻开，合上时回到原处
+let ua=false,row=null,turnNo=0;
+function stage(go,fn,before,after){
+ const D=document.documentElement,no=++turnNo;
+ if(!document.startViewTransition||document.hidden||matchMedia('(prefers-reduced-motion:reduce)').matches){fn();return}
+ D.dataset.go=go;before&&before();
+ const v=document.startViewTransition(()=>{fn();after&&after()});
+ v.ready.catch(()=>{});
+ v.finished.catch(()=>{}).then(()=>{if(no!==turnNo)return;delete D.dataset.go;root.querySelectorAll('[style*=view-transition]').forEach(e=>e.style.viewTransitionName='')});
+}
+// 书在首页或地图上的位置；看不见就没有
+function place(id){
+ const all=[...root.querySelectorAll(`.wall a[href="#${id}"],.found a[href="#${id}"]`)],seenIn=e=>{const r=e.getBoundingClientRect();return r.bottom>40&&r.top<innerHeight-40};
+ const e=all.find((e,i)=>i===row&&seenIn(e))||all.find(seenIn);if(!e)return null;
+ const r=e.getBoundingClientRect(),W=document.documentElement.clientWidth,H=innerHeight,t=Math.max(0,r.top),b=Math.max(0,H-r.bottom),l=r.left,q=W-r.right,s=document.documentElement.style,spine=!!e.closest('.wall');
+ s.setProperty('--from',`${t}px ${q}px ${b}px ${l}px`);s.setProperty('--mid',spine?`0 ${q}px 0 ${l}px`:`${t}px 0 ${b}px 0`);
+ if(spine)e.style.viewTransitionName='spine';
+ return e;
+}
+const japanOn=()=>{const m=root.querySelector('.gate svg,.sheet svg');if(m)m.style.viewTransitionName='japan'};
+function move(){
+ const hash=decodeURIComponent(location.hash.slice(1)),x=all.find(x=>x.id===hash),to=x?'book':/^map(\?|$)/.test(hash)?'map':hash==='about'?'about':'wall',from=at,last=seen;
+ if(ua){ua=false;show();return}
+ const shelf=from==='wall'||from==='map';
+ if(to==='book'&&shelf){const e=place(x.id);stage(e?'open':'rise',show)}
+ else if(to==='book'&&from==='book')stage(all.indexOf(x)<all.findIndex(y=>y.id===last)?'prev':'next',show);
+ else if(from==='book'&&to!=='about')stage('shut',show,null,()=>{
+  const s=to==='wall'&&root.querySelector(`.wall a[data-id="${last}"]`);
+  if(s){const r=s.getBoundingClientRect();if(r.top<60||r.bottom>innerHeight-90)scrollTo(0,scrollY+r.top-(innerHeight-r.height)/2)}
+  if(!place(last))document.documentElement.dataset.go='sink'});
+ else if(shelf&&to!=='about')stage('map',show,japanOn,japanOn);
+ else stage(from==='about'&&to!=='book'?'sink':'rise',show);
+}
+root.addEventListener('click',e=>{const a=e.target.closest('.found a');row=a?[...root.querySelectorAll(`.found a[href="${a.getAttribute('href')}"]`)].indexOf(a):null});
+addEventListener('popstate',e=>{ua=!!e.hasUAVisualTransition});
+addEventListener('hashchange',move);show();
 </script>
 </body>
 </html>
