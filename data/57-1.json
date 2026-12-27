@@ -1,0 +1,122 @@
+{
+ "case": {
+  "zh": [
+   "一位老人惨死，房子的地板下面埋着一张呪符。他的孙女带着那张纸，去找研究诅咒的文化人类学者仲泽大辅。",
+   "有人花了许多年去恨这位老人。诅咒能不能杀人是一回事，恨一个人能恨多久，是另一回事。"
+  ],
+  "en": [
+   "An old man is brutally killed, and a paper charm is found hidden at his house. It comes into the hands of Daisuke Nakazawa, an anthropologist who studies curses.",
+   "Someone has spent many years hating that old man. Whether a curse can kill is one question. How long a person can go on hating is another."
+  ]
+ },
+ "path": [
+  {
+   "y": 2010,
+   "ja": "ヘブン・ノウズ",
+   "zh": "第 56 回入围，落选。",
+   "en": "Shortlisted for the 56th prize, and loses."
+  },
+  {
+   "y": 2011,
+   "ja": "よろずのことに気をつけよ",
+   "win": true,
+   "zh": "第 57 回，与玖村真由美的《完盗攀岩》同时获奖。",
+   "en": "The 57th prize, shared with The On-Sight Heist by Mayumi Kumura."
+  }
+ ],
+ "year": [
+  {
+   "d": "3.11",
+   "ja": "東日本大震災",
+   "zh": "东日本大地震。海啸与核电站事故接连发生。",
+   "en": "The Great East Japan Earthquake, followed by the tsunami and the nuclear disaster."
+  },
+  {
+   "d": "5.16",
+   "ja": "選考会",
+   "zh": "从 324 篇应征作品中，评委从 5 部入围作品里选出两部。",
+   "en": "From 324 entries and a shortlist of five, the judges choose two."
+  },
+  {
+   "d": "7.24",
+   "ja": "アナログ放送終了",
+   "zh": "模拟电视信号停播，东北三县延后。",
+   "en": "Analogue television is switched off, later in three northeastern prefectures."
+  }
+ ],
+ "word": {
+  "ja": "呪術符",
+  "zh": "写着咒文的纸，有的保佑人，有的害人。四国的山里，民间祈祷的传统留存到很晚，也有学者专门研究；评委在选评里也提到了这一点。",
+  "en": "Paper written with spells, some to protect and some to harm. In the mountains of Shikoku a folk tradition of prayer and curse lasted late, and has its own scholars. The judges mention it too."
+ },
+ "screen": [],
+ "places": [
+  {
+   "ja": "土佐",
+   "x": 133.8,
+   "y": 33.7,
+   "k": "book",
+   "pref": "高知県",
+   "zh": "原作 · 章名里的“土佐”，区域示意",
+   "en": "Novel · the “Tosa” of a chapter title, area only"
+  }
+ ],
+ "author": {
+  "life": "1970–",
+  "zh": [
+   "生于福岛县白河，文化服装学院毕业，童装设计师。三十七岁开始写小说。",
+   "她懂布料，也爱查资料，后来写了用昆虫破案的“法医昆虫学搜查官”，和从衣服看人的《复古女孩》。"
+  ],
+  "en": [
+   "Born in Shirakawa, Fukushima, a graduate of Bunka Fashion College and a designer of children’s clothes. She began to write at thirty-seven.",
+   "She went on to a series about a forensic entomologist, and to Vintage Girl, whose hero reads people by their clothes."
+  ],
+  "after": [
+   {
+    "y": 2021,
+    "zh": "细谷正充奖",
+    "en": "Hosoya Masamitsu Prize"
+   }
+  ]
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20571",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『よろずのことに気をつけよ』",
+   "o": "BOOK☆WALKER",
+   "u": "https://bookwalker.jp/de4a15b80f-b69f-4bea-9a88-73a0d9e91851/",
+   "zh": "日文原著，可试读电子版。",
+   "en": "The Japanese original as an e-book, with a sample."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第57回",
+   "http://www.mystery.or.jp/prize/detail/20571"
+  ],
+  [
+   "BOOK☆WALKER：よろずのことに気をつけよ",
+   "https://bookwalker.jp/de4a15b80f-b69f-4bea-9a88-73a0d9e91851/"
+  ],
+  [
+   "日文维基百科：川瀬七緒",
+   "https://ja.wikipedia.org/wiki/川瀬七緒"
+  ],
+  [
+   "日文维基百科：2011年の日本",
+   "https://ja.wikipedia.org/wiki/2011年の日本"
+  ]
+ ],
+ "born": {
+  "pref": "福島県",
+  "ja": "白河",
+  "x": 140.21,
+  "y": 37.13
+ }
+}

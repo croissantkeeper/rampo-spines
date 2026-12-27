@@ -1,0 +1,116 @@
+{
+ "case": {
+  "zh": [
+   "五年前被绑走的女孩，遗体在札幌一座仓库里被发现，她刚刚死去不久。这五年里，她在哪里，和谁在一起？",
+   "有博士学位的新人刑警泽村依理子加入搜查。案子再次停滞，内部资料又泄露出去，她自己成了嫌疑人。"
+  ],
+  "en": [
+   "The body of a girl kidnapped five years ago is found in Sapporo. She has not been dead long. Where was she for five years, and with whom?",
+   "Eriko Sawamura, a new detective with a doctorate, joins the inquiry. It stalls once more, police files leak, and she herself comes under suspicion."
+  ]
+ },
+ "path": [
+  {
+   "y": 2021,
+   "ja": "北緯43度のコールドケース",
+   "win": true,
+   "zh": "第 67 回，与桃野杂派的《老虎残梦》同时获奖。",
+   "en": "The 67th prize, shared with Remnant Dream of the Old Tiger by Zappa Momono."
+  }
+ ],
+ "year": [
+  {
+   "d": "5.17",
+   "ja": "選考会",
+   "zh": "从 386 篇应征作品中，评委从 5 部入围作品里选出两部。",
+   "en": "From 386 entries and a shortlist of five, the judges choose two."
+  },
+  {
+   "d": "7.23",
+   "ja": "東京五輪",
+   "zh": "延期一年的东京奥运会开幕，大多数场馆没有观众。",
+   "en": "The delayed Tokyo Olympics open, most venues without spectators."
+  },
+  {
+   "d": "9.1",
+   "ja": "デジタル庁",
+   "zh": "数字厅成立。",
+   "en": "The Digital Agency is founded."
+  }
+ ],
+ "word": {
+  "ja": "北緯43度",
+  "zh": "札幌的纬度。北海道警察是全国管辖面积最大的警察本部，读博士再当警察的人很少，这位主角在两个世界里都是外人。",
+  "en": "The latitude of Sapporo. The Hokkaido police cover the largest territory of any force in Japan. Few people take a doctorate and then join the police, and the heroine is an outsider in both worlds."
+ },
+ "screen": [],
+ "places": [
+  {
+   "ja": "札幌",
+   "x": 141.354,
+   "y": 43.062,
+   "k": "book",
+   "pref": "北海道",
+   "zh": "原作 · 五年前与现在的案发地",
+   "en": "Novel · the scene, then and now"
+  }
+ ],
+ "author": {
+  "life": "1967–",
+  "zh": [
+   "生于札幌，一直住在那里。上过班，做产业翻译，四十多岁开始写小说。五十三岁获奖。",
+   "2026 年，《百年的时效》一部作品连得三项大奖。"
+  ],
+  "en": [
+   "Born in Sapporo, and still living there. Fuseo worked in an office and as a technical translator, began to write past forty, and won at fifty-three.",
+   "In 2026 a single novel, Hyakunen no Jikō, took three major awards."
+  ],
+  "after": [
+   {
+    "y": 2026,
+    "zh": "大薮春彦奖、吉川英治文学新人奖、日本推理作家协会奖",
+    "en": "Ōyabu Haruhiko Prize, Yoshikawa Eiji Prize for New Writers, and Mystery Writers of Japan Award"
+   }
+  ]
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20671",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『北緯43度のコールドケース』",
+   "o": "講談社",
+   "u": "https://www.kodansha.co.jp/book/products/0000385427",
+   "zh": "日文原著的出版社页面。",
+   "en": "The publisher’s page for the Japanese original."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第67回",
+   "http://www.mystery.or.jp/prize/detail/20671"
+  ],
+  [
+   "講談社：北緯43度のコールドケース",
+   "https://www.kodansha.co.jp/book/products/0000385427"
+  ],
+  [
+   "日文维基百科：伏尾美紀",
+   "https://ja.wikipedia.org/wiki/伏尾美紀"
+  ],
+  [
+   "日文维基百科：2021年の日本",
+   "https://ja.wikipedia.org/wiki/2021年の日本"
+  ]
+ ],
+ "born": {
+  "pref": "北海道",
+  "ja": "札幌",
+  "x": 141.35,
+  "y": 43.06
+ }
+}

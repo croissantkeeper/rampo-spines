@@ -1,0 +1,142 @@
+{
+ "case": {
+  "zh": [
+   "琵琶湖边一块能望见湖面的高地，时价十亿日元。围绕这笔买卖，中间的律师和地产商先后被杀，一个来历不明的女人在暗处走动。",
+   "合同、登记、保全、诉讼，民事法庭上的每一道手续都可能是陷阱。"
+  ],
+  "en": [
+   "A hilltop with a view of Lake Biwa is worth a thousand million yen. Over its sale a lawyer and an estate agent are killed, while a woman no one can place moves in the shadows.",
+   "Contracts, registers, injunctions, suits: every step of a civil case may hide a trap."
+  ]
+ },
+ "path": [
+  {
+   "y": 1960,
+   "ja": "紅い月",
+   "zh": "短篇登上《宝石》，出道。",
+   "en": "A story in Hōseki, his debut."
+  },
+  {
+   "y": 1968,
+   "ja": "有罪と無罪の間",
+   "zh": "第 14 回入围，落选。",
+   "en": "Shortlisted for the 14th prize, and loses."
+  },
+  {
+   "y": 1969,
+   "ja": "弁護士",
+   "zh": "在京都开业做律师。",
+   "en": "He opens a law practice in Kyoto."
+  },
+  {
+   "y": 1972,
+   "ja": "仮面法廷",
+   "win": true,
+   "zh": "第 18 回，获奖。",
+   "en": "The 18th prize."
+  }
+ ],
+ "year": [
+  {
+   "d": "2.19",
+   "ja": "あさま山荘事件",
+   "zh": "联合赤军据守轻井泽的浅间山庄，对峙十天，电视全程直播。",
+   "en": "United Red Army members hold the Asama lodge in Karuizawa for ten days, live on television."
+  },
+  {
+   "d": "6.28",
+   "ja": "選考会",
+   "zh": "从 136 篇应征作品中，评委从 5 部入围作品里选出一部。",
+   "en": "From 136 entries and a shortlist of five, the judges choose one."
+  },
+  {
+   "d": "7.7",
+   "ja": "田中角栄内閣",
+   "zh": "田中角荣组阁。他的“列岛改造”计划推高了全国的地价。",
+   "en": "Kakuei Tanaka forms a cabinet. His plan to remodel the archipelago sends land prices soaring."
+  }
+ ],
+ "word": {
+  "ja": "地面師",
+  "zh": "冒充地主、伪造文件，把别人的土地卖掉的骗子。列岛改造带来的地价狂涨，让这一行格外兴旺。",
+  "en": "A swindler who poses as the owner, forges the papers and sells land that is not his. The land boom of the early 1970s was a good time for the trade."
+ },
+ "screen": [
+  {
+   "date": "1987",
+   "net": "テレビ朝日",
+   "ja": "仮面法廷",
+   "zh": "“土曜 Wide 剧场”的单集电视剧。",
+   "en": "A single-episode drama in the Saturday Wide Theatre slot."
+  }
+ ],
+ "places": [
+  {
+   "ja": "琵琶湖畔",
+   "x": 135.95,
+   "y": 35.12,
+   "k": "book",
+   "pref": "滋賀県",
+   "zh": "原作 · 那块高地，区域示意",
+   "en": "Novel · the hilltop, area only"
+  }
+ ],
+ "author": {
+  "life": "1930–2018",
+  "zh": [
+   "本名古屋峻三，生于大阪。京都大学法学部毕业后当报社记者，1960 年在《宝石》上出道。为了给写作积累经验，他去考司法考试，考上以后真的开了律师事务所。",
+   "“赤かぶ检事”系列写了几十年。也出过摄影集。"
+  ],
+  "en": [
+   "Born Shunzō Furuya in Osaka. After law at Kyoto University he was a newspaper reporter, and first published in Hōseki in 1960. He sat the bar examination to gather material for fiction, passed, and really did open a practice.",
+   "His series about the prosecutor nicknamed Red Turnip ran for decades. He was also a published photographer."
+  ],
+  "after": [
+   {
+    "y": 1989,
+    "zh": "日本推理作家协会奖",
+    "en": "Mystery Writers of Japan Award"
+   }
+  ]
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20181",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『仮面法廷』",
+   "o": "BOOK☆WALKER",
+   "u": "https://bookwalker.jp/dea444d376-fcd8-4616-9590-7305a2e095ad/",
+   "zh": "日文原著，可试读电子版。",
+   "en": "The Japanese original as an e-book, with a sample."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第18回",
+   "http://www.mystery.or.jp/prize/detail/20181"
+  ],
+  [
+   "BOOK☆WALKER：仮面法廷",
+   "https://bookwalker.jp/dea444d376-fcd8-4616-9590-7305a2e095ad/"
+  ],
+  [
+   "日文维基百科：和久峻三",
+   "https://ja.wikipedia.org/wiki/和久峻三"
+  ],
+  [
+   "日文维基百科：1972年の日本",
+   "https://ja.wikipedia.org/wiki/1972年の日本"
+  ]
+ ],
+ "born": {
+  "pref": "大阪府",
+  "ja": "大阪",
+  "x": 135.5,
+  "y": 34.69
+ }
+}

@@ -1,0 +1,198 @@
+{
+ "case": {
+  "zh": [
+   "新闻记者田岛和恋人在武藏野的杂木林里约会，一个胸口中刀的男人走到他们面前，只说出半个词“テン”，就断了气。",
+   "田岛顺着这个音节查下去，发现死者是靠贩卖别人的秘密为生的人。“テン”究竟是什么，是整本书的锁孔。"
+  ],
+  "en": [
+   "Tajima, a newspaper reporter, is out with his girlfriend in the woods of Musashino when a stabbed man staggers up to them. He gets out half a word, “ten”, and dies.",
+   "Following that one syllable, Tajima learns that the dead man lived by selling other people’s secrets. What “ten” means is the keyhole of the whole book."
+  ]
+ },
+ "renamed": {
+  "zh": "投稿时叫《事件的核心》，出版时改为《天使的伤痕》。“傷痕”在这里读 しょうこん，不读 きずあと。",
+  "en": "It was submitted as The Heart of the Case and retitled for publication. The word 傷痕 is read shōkon here, not kizuato."
+ },
+ "path": [
+  {
+   "y": 1960,
+   "ja": "醜聞",
+   "zh": "以笔名黑川俊介投稿第 6 回，入围。那一回没有人获奖。",
+   "en": "Shortlisted for the 6th prize under the name Shunsuke Kurokawa. No one won that year."
+  },
+  {
+   "y": 1961,
+   "ja": "黒の記憶",
+   "zh": "短篇登上《宝石》增刊，算是真正的处女作。",
+   "en": "A story in a special issue of the magazine Hōseki, in effect his first published work."
+  },
+  {
+   "y": 1963,
+   "ja": "歪んだ朝",
+   "zh": "获《ALL读物》推理小说新人奖。",
+   "en": "Wins the All Yomimono new writers’ prize for mystery fiction."
+  },
+  {
+   "y": 1964,
+   "ja": "四つの終止符",
+   "zh": "第一部长篇出版。",
+   "en": "His first novel is published."
+  },
+  {
+   "y": 1965,
+   "ja": "天使の傷痕",
+   "zh": "第 11 回，五位评委一致通过。",
+   "en": "The 11th prize, by agreement of all five judges.",
+   "win": true
+  }
+ ],
+ "year": [
+  {
+   "d": "7.2",
+   "ja": "選考会",
+   "zh": "评选会在东京赤坂举行。江户川乱步是评委，但正在养病，没有到场。",
+   "en": "The judges meet in Akasaka, Tokyo. Rampo is one of them, but he is ill and does not attend.",
+   "s": 0
+  },
+  {
+   "d": "7.28",
+   "ja": "乱歩、逝く",
+   "zh": "二十六天后，乱步在池袋家中去世，七十岁。这是他生前选出的最后一回。",
+   "en": "Twenty-six days later Rampo dies at home in Ikebukuro, aged seventy. This was the last prize decided in his lifetime.",
+   "s": 1
+  },
+  {
+   "d": "9.24",
+   "ja": "みどりの窓口",
+   "zh": "国铁开设“绿色窗口”，联网发售车票。许多年后，西村正是靠列车与时刻表成为国民作家。",
+   "en": "Japanese National Railways opens its “green windows” for networked ticketing. Years later, trains and timetables would make Nishimura a household name.",
+   "s": 2
+  }
+ ],
+ "word": {
+  "ja": "トップ屋",
+  "zh": "死者的行当。昭和三十年代周刊杂志大量创刊，出版社没有自己的记者，便请自由撰稿人去找头条，人称“トップ屋”。",
+  "en": "The dead man’s trade. When weekly magazines multiplied from the mid-1950s, publishers had no reporters of their own and hired freelancers to find the lead story, or “top”. People called them toppu-ya."
+ },
+ "screen": [
+  {
+   "ja": "女と愛とミステリー",
+   "date": "2001.7.4",
+   "net": "テレビ東京",
+   "zh": "单集电视剧。导演田中康隆，编剧吉田弥生；村上弘明饰田岛，远野凪子饰昌子，佐野史郎饰中村警部补。开场从武藏野换到了山梨的西泽溪谷，后来又去到秋田的角馆。",
+   "en": "A single-episode television drama. Directed by Yasutaka Tanaka, written by Yayoi Yoshida, with Hiroaki Murakami as Tajima, Nagiko Tōno as Masako and Shirō Sano as Inspector Nakamura. It moves the opening from Musashino to Nishizawa Gorge in Yamanashi, and later travels to Kakunodate in Akita."
+  }
+ ],
+ "places": [
+  {
+   "x": 139.5,
+   "y": 35.72,
+   "ja": "武蔵野",
+   "zh": "原作 · 杂木林，区域示意",
+   "en": "Novel · the woods, area only",
+   "k": "book",
+   "pref": "東京都"
+  },
+  {
+   "x": 138.74,
+   "y": 35.86,
+   "ja": "西沢渓谷",
+   "zh": "电视剧 · 开场",
+   "en": "Drama · opening",
+   "k": "tv",
+   "pref": "山梨県"
+  },
+  {
+   "x": 140.56,
+   "y": 39.6,
+   "ja": "角館",
+   "zh": "电视剧",
+   "en": "Drama",
+   "k": "tv",
+   "pref": "秋田県"
+  }
+ ],
+ "author": {
+  "life": "1930–2022",
+  "zh": [
+   "本名矢岛喜八郎，生于东京。十五岁考进陆军幼年学校，几个月后战争结束。做过人事院职员、卡车司机、私家侦探。",
+   "获奖时他三十四岁，写的是社会派。后来《寝台特急杀人事件》大卖，他转向铁道推理，十津川警部从此跑遍日本的铁路。笔名的“京太郎”，意思是东京出身的长男。"
+  ],
+  "en": [
+   "Born Kihachirō Yajima in Tokyo. At fifteen he entered an army cadet school; months later the war was over. He worked as a civil servant, a truck driver and a private detective.",
+   "He was thirty-four when he won, writing social mysteries. After the success of his sleeper-train novel he turned to railway mysteries, and Inspector Totsugawa went on to ride lines all over Japan. Kyōtarō, in his pen name, means an eldest son from Tokyo."
+  ],
+  "after": [
+   {
+    "y": 1981,
+    "zh": "日本推理作家协会奖",
+    "en": "Mystery Writers of Japan Award"
+   },
+   {
+    "y": 2005,
+    "zh": "日本推理文学大奖",
+    "en": "Japan Mystery Literature Award"
+   },
+   {
+    "y": 2019,
+    "zh": "吉川英治文库奖",
+    "en": "Yoshikawa Eiji Paperback Award"
+   }
+  ]
+ },
+ "origin": [
+  {
+   "ja": "受賞のことば・選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20111",
+   "zh": "西村本人的获奖感言，与评委的选评。选评会谈到谜底，请读完小说再看。",
+   "en": "Nishimura’s own words on winning, and the judges’ comments. The comments discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『新装版 天使の傷痕』",
+   "o": "講談社",
+   "u": "https://www.kodansha.co.jp/book/products/0000211991",
+   "zh": "日文原著现行文库版。",
+   "en": "The Japanese original, current paperback edition."
+  },
+  {
+   "ja": "西村京太郎サスペンス 天使の傷痕",
+   "o": "BSテレ東",
+   "u": "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202405/17578_202405191200.html",
+   "zh": "电视剧 2024 年重播时的官方页面。",
+   "en": "The broadcaster’s page for a 2024 rerun of the drama."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第11回",
+   "http://www.mystery.or.jp/prize/detail/20111"
+  ],
+  [
+   "日文维基百科：江戸川乱歩",
+   "https://ja.wikipedia.org/wiki/江戸川乱歩"
+  ],
+  [
+   "日文维基百科：1965年の日本",
+   "https://ja.wikipedia.org/wiki/1965年の日本"
+  ],
+  [
+   "日文维基百科：トップ屋",
+   "https://ja.wikipedia.org/wiki/トップ屋"
+  ],
+  [
+   "日文维基百科：天使の傷痕",
+   "https://ja.wikipedia.org/wiki/天使の傷痕"
+  ],
+  [
+   "日文维基百科：西村京太郎",
+   "https://ja.wikipedia.org/wiki/西村京太郎"
+  ]
+ ],
+ "born": {
+  "pref": "東京都",
+  "ja": "荏原",
+  "x": 139.71,
+  "y": 35.61
+ }
+}

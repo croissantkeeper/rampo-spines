@@ -1,0 +1,116 @@
+{
+ "case": {
+  "zh": [
+   "玉川上水边，一家玻璃棉工厂的常务被杀。嫌疑落在东北来的少年田代身上：他想换工作，和死者起过争执；他因为口音被人笑话，在厂里没有朋友。",
+   "凶器又是厂里的东西。一个不会替自己辩解的人，在大城市里越陷越深。"
+  ],
+  "en": [
+   "A director of a glass-wool factory is killed beside the Tamagawa Canal. Suspicion falls on Tashiro, a boy from the northeast. He had quarrelled with the dead man over leaving his job, and, mocked for his accent, he has no friends at work.",
+   "The weapon too came from the factory. A boy who cannot speak up for himself sinks deeper into the big city."
+  ]
+ },
+ "path": [
+  {
+   "y": 1949,
+   "ja": "黄色の輪",
+   "zh": "以本名入选《宝石》百万元征文。",
+   "en": "A prize story in Hōseki, under his own name."
+  },
+  {
+   "y": 1963,
+   "ja": "孤独なアスファルト",
+   "win": true,
+   "zh": "第 9 回，获奖。",
+   "en": "The 9th prize."
+  }
+ ],
+ "year": [
+  {
+   "d": "3.31",
+   "ja": "吉展ちゃん誘拐事件",
+   "zh": "东京四岁男孩村越吉展被绑架，两年多后才破案。报警与报道的方式都因此改变。",
+   "en": "Four-year-old Yoshinobu Murakoshi is kidnapped in Tokyo. The case takes over two years to solve, and changes how police and press handle kidnappings."
+  },
+  {
+   "d": "7.2",
+   "ja": "選考会",
+   "zh": "从 168 篇应征作品中，评委从 3 部入围作品里选出一部。",
+   "en": "From 168 entries and a shortlist of three, the judges choose one."
+  },
+  {
+   "d": "11.23",
+   "ja": "衛星中継",
+   "zh": "日美之间首次卫星电视转播，传来的第一条大新闻是肯尼迪遇刺。",
+   "en": "The first satellite television relay between Japan and the United States carries the news of Kennedy’s assassination."
+  }
+ ],
+ "word": {
+  "ja": "集団就職",
+  "zh": "高度成长期，农村的初中毕业生由学校和职业介绍所组织起来，坐专列到城里的工厂、商店上班。人称“金蛋”。",
+  "en": "In the boom years, school-leavers from the countryside were taken by special train to jobs in city factories and shops, placed by their schools and labour offices. People called them “golden eggs”."
+ },
+ "screen": [],
+ "places": [
+  {
+   "ja": "玉川上水",
+   "x": 139.5,
+   "y": 35.72,
+   "k": "book",
+   "pref": "東京都",
+   "zh": "原作 · 发现遗体的水渠，区域示意",
+   "en": "Novel · the canal where the body is found, area only"
+  }
+ ],
+ "author": {
+  "life": "1924–1977",
+  "zh": [
+   "本名川岛郁夫，生于当时的京城，即今天的首尔。东京大学法学部毕业那年，在肺结核疗养中写的短篇入选《宝石》百万元征文。",
+   "给 NHK 的猜凶手节目写过剧本。获奖后写社会派推理，五十三岁死于旧疾。"
+  ],
+  "en": [
+   "Born Ikuo Kawashima in what was then Keijō, now Seoul. In the year he graduated in law from the University of Tokyo, a story written while he was being treated for tuberculosis won a place in Hōseki’s million-yen contest.",
+   "He wrote scripts for an NHK whodunit show. After the prize came social mysteries, until the old illness killed him."
+  ],
+  "after": []
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20091",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『孤独なアスファルト』",
+   "o": "BOOK☆WALKER",
+   "u": "https://bookwalker.jp/dec4585afb-4f88-4060-97d9-11ec2c35fb7e/",
+   "zh": "日文原著，可试读电子版。",
+   "en": "The Japanese original as an e-book, with a sample."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第9回",
+   "http://www.mystery.or.jp/prize/detail/20091"
+  ],
+  [
+   "BOOK☆WALKER：孤独なアスファルト",
+   "https://bookwalker.jp/dec4585afb-4f88-4060-97d9-11ec2c35fb7e/"
+  ],
+  [
+   "日文维基百科：藤村正太",
+   "https://ja.wikipedia.org/wiki/藤村正太"
+  ],
+  [
+   "日文维基百科：1963年",
+   "https://ja.wikipedia.org/wiki/1963年"
+  ]
+ ],
+ "born": {
+  "pref": "海外",
+  "ja": "京城（ソウル）",
+  "x": 126.98,
+  "y": 37.57
+ }
+}

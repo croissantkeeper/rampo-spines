@@ -1,0 +1,104 @@
+{
+ "case": {
+  "zh": [
+   "五年前，潜水员东马亮在水下洞穴里失去了恩师。如今，恩师的女儿和一支调查队被困在另一处洞窟，五小时后，那里会全部没入水中。",
+   "他一个人下去救人。黑暗里还有一个杀人者。"
+  ],
+  "en": [
+   "Five years ago the cave diver Ryō Tōma lost his teacher under water. Now the teacher’s daughter and a survey party are trapped in another cave, which in five hours will be flooded to the roof.",
+   "He goes down alone. In the dark there is also a killer."
+  ]
+ },
+ "path": [
+  {
+   "y": 2004,
+   "ja": "カタコンベ",
+   "win": true,
+   "zh": "第 50 回，获奖。",
+   "en": "The 50th prize."
+  }
+ ],
+ "year": [
+  {
+   "d": "5.19",
+   "ja": "選考会",
+   "zh": "从 308 篇应征作品中，评委从 5 部入围作品里选出一部。",
+   "en": "From 308 entries and a shortlist of five, the judges choose one."
+  },
+  {
+   "d": "10.23",
+   "ja": "新潟県中越地震",
+   "zh": "新潟县中越地震，最大震度 7。",
+   "en": "The Chūetsu earthquake strikes Niigata, reaching the top of the Japanese intensity scale."
+  },
+  {
+   "d": "11.1",
+   "ja": "新紙幣",
+   "zh": "樋口一叶与野口英世登上新版纸币。",
+   "en": "New banknotes carry Ichiyō Higuchi and Hideyo Noguchi."
+  }
+ ],
+ "word": {
+  "ja": "ケイビング",
+  "zh": "洞窟探险。日本的钟乳洞大多狭窄、多水，要趴着、泡着往里挪，再往前就得潜水。作者没有下过洞，全靠资料和想象写成。",
+  "en": "Caving. Japan’s limestone caves are mostly narrow and wet: one crawls and wades, and beyond that one dives. The author had never been down one. He wrote it from books and imagination."
+ },
+ "screen": [],
+ "places": [],
+ "author": {
+  "life": "1980–",
+  "zh": [
+   "生于爱知县，名古屋经济大学毕业，靠打工维持写作。二十四岁零三个月获奖，刷新了最年轻的纪录。",
+   "第二部《雪面波纹的亡灵》写南极，出版十四年后被本屋大奖评为“重新发现的好书”。"
+  ],
+  "en": [
+   "Born in Aichi, he studied at Nagoya Keizai University and lived on part-time work while he wrote. At twenty-four years and three months he was the youngest winner yet.",
+   "His second novel, set in Antarctica, was singled out fourteen years later by the Booksellers’ Award as a book to be rediscovered."
+  ],
+  "after": []
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20501",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『カタコンベ』",
+   "o": "BOOK☆WALKER",
+   "u": "https://bookwalker.jp/de910b7ae4-1af3-4f7f-bf99-16822b555aa9/",
+   "zh": "日文原著，可试读电子版。",
+   "en": "The Japanese original as an e-book, with a sample."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第50回",
+   "http://www.mystery.or.jp/prize/detail/20501"
+  ],
+  [
+   "BOOK☆WALKER：カタコンベ",
+   "https://bookwalker.jp/de910b7ae4-1af3-4f7f-bf99-16822b555aa9/"
+  ],
+  [
+   "日文维基百科：カタコンベ",
+   "https://ja.wikipedia.org/wiki/カタコンベ"
+  ],
+  [
+   "日文维基百科：神山裕右",
+   "https://ja.wikipedia.org/wiki/神山裕右"
+  ],
+  [
+   "日文维基百科：2004年の日本",
+   "https://ja.wikipedia.org/wiki/2004年の日本"
+  ]
+ ],
+ "born": {
+  "pref": "愛知県",
+  "ja": "愛知県",
+  "x": 137.05,
+  "y": 35.02
+ }
+}

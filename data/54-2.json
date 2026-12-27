@@ -1,0 +1,108 @@
+{
+ "case": {
+  "zh": [
+   "槙村从前驾驶陆上自卫队的战斗直升机，现在开医疗直升机，在北海道的天上来来去去。他救起一架坠毁的采访直升机，伤者是从前的部下一惠。",
+   "过去涌了回来。接着，一惠从医院里不见了。"
+  ],
+  "en": [
+   "Makimura once flew attack helicopters for the army. Now he flies a doctor to patients across Hokkaido. He goes to the rescue of a crashed press helicopter, and the woman in it is Kazue, who used to serve under him.",
+   "The past comes back. Then Kazue disappears from the hospital."
+  ]
+ },
+ "path": [
+  {
+   "y": 2008,
+   "ja": "訣別の森",
+   "win": true,
+   "zh": "第 54 回，与翔田宽的《诱拐儿》同时获奖。",
+   "en": "The 54th prize, shared with The Kidnapped Child by Kan Shōda."
+  }
+ ],
+ "year": [
+  {
+   "d": "5.16",
+   "ja": "選考会",
+   "zh": "从 331 篇应征作品中，评委从 5 部入围作品里选出两部。",
+   "en": "From 331 entries and a shortlist of five, the judges choose two."
+  },
+  {
+   "d": "6.8",
+   "ja": "秋葉原通り魔事件",
+   "zh": "秋叶原发生无差别杀人事件，七人死亡。",
+   "en": "Seven people are killed in a random attack in Akihabara."
+  },
+  {
+   "d": "7.7",
+   "ja": "洞爺湖サミット",
+   "zh": "八国首脑会议在北海道洞爷湖召开。",
+   "en": "The G8 summit meets at Lake Tōya in Hokkaido."
+  }
+ ],
+ "word": {
+  "ja": "ドクターヘリ",
+  "zh": "载着医生和护士直接飞到伤者身边的直升机。2007 年有了专门的法律，此后在各地铺开。地广人稀的北海道，最需要它。",
+  "en": "A helicopter that takes a doctor and nurse straight to the patient. A law of 2007 spread them across the country, and wide, empty Hokkaido needed them most."
+ },
+ "screen": [],
+ "places": [
+  {
+   "ja": "知床",
+   "x": 145.1,
+   "y": 44.05,
+   "k": "book",
+   "pref": "北海道",
+   "zh": "原作 · 森林与海岬",
+   "en": "Novel · the forest and the cape"
+  }
+ ],
+ "author": {
+  "life": "1964–",
+  "zh": [
+   "生于兵库县，关西学院大学经济学部毕业，做过系统工程师和经营顾问。获奖后主要写警察小说。"
+  ],
+  "en": [
+   "Born in Hyōgo, he read economics at Kwansei Gakuin and was a systems engineer and a management consultant. Since the prize he has mostly written police novels."
+  ],
+  "after": []
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20541",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『訣別の森』",
+   "o": "BOOK☆WALKER",
+   "u": "https://bookwalker.jp/de4daa0c5f-1d02-4231-a786-08bc21ca7fdb/",
+   "zh": "日文原著，可试读电子版。",
+   "en": "The Japanese original as an e-book, with a sample."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第54回",
+   "http://www.mystery.or.jp/prize/detail/20541"
+  ],
+  [
+   "BOOK☆WALKER：訣別の森",
+   "https://bookwalker.jp/de4daa0c5f-1d02-4231-a786-08bc21ca7fdb/"
+  ],
+  [
+   "日文维基百科：末浦広海",
+   "https://ja.wikipedia.org/wiki/末浦広海"
+  ],
+  [
+   "日文维基百科：2008年の日本",
+   "https://ja.wikipedia.org/wiki/2008年の日本"
+  ]
+ ],
+ "born": {
+  "pref": "兵庫県",
+  "ja": "兵庫県",
+  "x": 134.82,
+  "y": 34.9
+ }
+}

@@ -1,0 +1,159 @@
+{
+ "case": {
+  "zh": [
+   "死刑犯树原亮不记得案发前后的事，只想起一样东西：自己在上楼梯。离行刑大约还有三个月。",
+   "老狱警南乡接下了替他翻案的委托，找来的帮手是三上，一个因伤害致死坐过牢、刚刚假释的青年。两人去了十年前保护司夫妇遇害的千叶海边。手里的线索，只有记忆里的那段楼梯。"
+  ],
+  "en": [
+   "Ryō Kihara, on death row, cannot remember the night of the crime. One thing has come back to him: he was climbing stairs. He has about three months.",
+   "Nangō, a veteran prison officer, takes on the job of clearing him. For a partner he chooses Mikami, a young man just paroled after serving time for a death he caused. They go to the Chiba coast, where a volunteer probation officer and his wife were killed ten years ago. All they have to go on is the stairs."
+  ]
+ },
+ "path": [
+  {
+   "y": 1985,
+   "ja": "岡本喜八",
+   "zh": "投到导演冈本喜八门下，在片场打杂，后来去洛杉矶学电影。",
+   "en": "Becomes a pupil of the film director Kihachi Okamoto and works on set, then studies film in Los Angeles."
+  },
+  {
+   "y": 1991,
+   "ja": "脚本家",
+   "zh": "回国写影视剧本。读了宫部美雪，想写小说。",
+   "en": "Returns to Japan and writes for film and television. Reading Miyuki Miyabe brings on the wish to write novels."
+  },
+  {
+   "y": 2000,
+   "ja": "真南",
+   "zh": "按风水，吉位在正南，讲谈社刚好在那个方向，于是决定投乱步奖。",
+   "en": "By feng shui the lucky direction is due south. Kōdansha lies that way, so the manuscript will go to its prize."
+  },
+  {
+   "y": 2001,
+   "ja": "13階段",
+   "zh": "第 47 回，五位评委一致通过，宫部美雪也在其中。",
+   "en": "The 47th prize, by agreement of all five judges. Miyuki Miyabe is one of them.",
+   "win": true
+  }
+ ],
+ "year": [
+  {
+   "d": "1.6",
+   "ja": "中央省庁再編",
+   "zh": "一府二十二省厅并成一府十二省厅。签署死刑执行命令的，仍是法务大臣。",
+   "en": "Japan’s ministries are merged from twenty-two to twelve. The order for an execution is still signed by the Minister of Justice."
+  },
+  {
+   "d": "4月",
+   "ja": "改正少年法",
+   "zh": "修订后的少年法施行，可以受刑罚的年龄从十六岁降到十四岁。四年后的得奖作就写它。",
+   "en": "The revised Juvenile Act takes effect and lowers the age for criminal punishment from sixteen to fourteen. The winner four years later is about that law."
+  },
+  {
+   "d": "5.24",
+   "ja": "選考会",
+   "zh": "赤川次郎、逢坂刚、北方谦三、北村薰、宫部美雪在福田家评选。",
+   "en": "Jirō Akagawa, Gō Ōsaka, Kenzō Kitakata, Kaoru Kitamura and Miyuki Miyabe meet at Fukudaya."
+  }
+ ],
+ "word": {
+  "ja": "保護司",
+  "zh": "受法务大臣委托、帮助出狱者重新生活的民间人士。身份是国家公务员，却没有工资，实际上等于义工。小说里被害的老人，做的就是这件事。",
+  "en": "A private citizen appointed by the Minister of Justice to help people start again after prison. The post makes one a public servant, but it is unpaid, so in practice it is voluntary work. The murdered man in this novel was one."
+ },
+ "screen": [
+  {
+   "date": "2003.2.8",
+   "net": "東宝",
+   "ja": "13階段",
+   "zh": "电影。导演长泽雅彦，编剧森下直。反町隆史饰三上，山崎努饰南乡，宫藤官九郎饰死刑犯树原。",
+   "en": "A film directed by Masahiko Nagasawa from a script by Tadashi Morishita, with Takashi Sorimachi as Mikami, Tsutomu Yamazaki as Nangō and Kankurō Kudō as the condemned man."
+  }
+ ],
+ "places": [
+  {
+   "x": 140.2,
+   "y": 35.25,
+   "ja": "千葉県中湊郡",
+   "zh": "原作 · 虚构的郡，位置仅示意",
+   "en": "Novel · an invented district, position approximate",
+   "k": "fict",
+   "pref": "千葉県"
+  }
+ ],
+ "author": {
+  "life": "1964–",
+  "zh": [
+   "生于东京。小学二年级看了斯皮尔伯格的《决斗》，立志当导演，六年级就拍起八毫米电影。",
+   "写小说之前，做过一部每天一分钟、连放三百六十五天的网络剧，死刑的题材就是从那里开始的。《13级台阶》后来卖过一百万册。"
+  ],
+  "en": [
+   "Born in Tokyo. Seeing Spielberg’s Duel at seven or eight settled it: Takano would make films, and was shooting on 8 mm by the last year of primary school.",
+   "Before the novels there was an internet drama, one minute a day for 365 days, and that is where the subject of the death penalty first appeared. Thirteen Steps has since sold a million copies."
+  ],
+  "after": [
+   {
+    "y": 2011,
+    "zh": "山田风太郎奖，《种族灭绝》",
+    "en": "Yamada Fūtarō Prize, for Genocide of One"
+   },
+   {
+    "y": 2012,
+    "zh": "日本推理作家协会奖，《种族灭绝》",
+    "en": "Mystery Writers of Japan Award, for Genocide of One"
+   }
+  ]
+ },
+ "origin": [
+  {
+   "ja": "受賞のことば・選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20471",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『13階段 新装版』",
+   "o": "講談社",
+   "u": "https://www.kodansha.co.jp/book/products/0000419309",
+   "zh": "日文原著现行文库版。",
+   "en": "The Japanese original, current paperback edition."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第47回",
+   "http://www.mystery.or.jp/prize/detail/20471"
+  ],
+  [
+   "日文维基百科：13階段",
+   "https://ja.wikipedia.org/wiki/13階段"
+  ],
+  [
+   "日文维基百科：高野和明",
+   "https://ja.wikipedia.org/wiki/高野和明"
+  ],
+  [
+   "日文维基百科：2001年の日本",
+   "https://ja.wikipedia.org/wiki/2001年の日本"
+  ],
+  [
+   "日文维基百科：保護司",
+   "https://ja.wikipedia.org/wiki/保護司"
+  ],
+  [
+   "日文维基百科：少年法",
+   "https://ja.wikipedia.org/wiki/少年法"
+  ],
+  [
+   "講談社：13階段 新装版",
+   "https://www.kodansha.co.jp/book/products/0000419309"
+  ]
+ ],
+ "born": {
+  "pref": "東京都",
+  "ja": "東京",
+  "x": 139.75,
+  "y": 35.69
+ }
+}

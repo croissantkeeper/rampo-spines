@@ -1,0 +1,137 @@
+{
+ "case": {
+  "zh": [
+   "广告人日下在旧货市场买到一只老飞钓轮，附送的铁罐里有一卷 16 毫米胶片。画面是战前的湖，有人在钓鱼。他想拿来做广告。",
+   "可是有人不愿意让这段画面重见天日。它连着战争年代一桩被封存的罪。"
+  ],
+  "en": [
+   "Kusaka, who makes commercials, finds an old fly reel at an antiques fair. In a tin that comes with it is a roll of 16 mm film: a lake before the war, and someone fishing. He would like to use it in an advertisement.",
+   "But someone does not want those pictures seen. They are tied to a crime of the war years that was sealed away."
+  ]
+ },
+ "path": [
+  {
+   "y": 2000,
+   "ja": "カーティス・クリーク",
+   "zh": "第 46 回入围，落选。",
+   "en": "Shortlisted for the 46th prize, and loses."
+  },
+  {
+   "y": 2002,
+   "ja": "滅びのモノクローム",
+   "win": true,
+   "zh": "第 48 回，获奖。",
+   "en": "The 48th prize."
+  }
+ ],
+ "year": [
+  {
+   "d": "5.22",
+   "ja": "選考会",
+   "zh": "从 330 篇应征作品中，评委从 5 部入围作品里选出一部。",
+   "en": "From 330 entries and a shortlist of five, the judges choose one."
+  },
+  {
+   "d": "5.31",
+   "ja": "日韓ワールドカップ",
+   "zh": "日韩合办的世界杯足球赛开幕。",
+   "en": "The World Cup opens, hosted jointly by Japan and South Korea."
+  },
+  {
+   "d": "10.15",
+   "ja": "拉致被害者帰国",
+   "zh": "五名被朝鲜绑架的日本人回国。",
+   "en": "Five Japanese abducted by North Korea come home."
+  }
+ ],
+ "word": {
+  "ja": "十六ミリ",
+  "zh": "二十年代起，有钱人开始用小型摄影机拍家庭影片。奥日光的中禅寺湖当时是外国外交官避暑、飞钓的地方，这样的胶片真的可能留在谁家的柜子里。",
+  "en": "From the 1920s the well-to-do made home movies on small cameras. Lake Chūzenji in Nikkō was where foreign diplomats spent the summer and fished with the fly, and a film like this might really lie in someone’s cupboard."
+ },
+ "screen": [
+  {
+   "date": "2004.2.20",
+   "net": "フジテレビ",
+   "ja": "滅びのモノクローム",
+   "zh": "“金曜 Entertainment”，国仲凉子、叶山信吾、桥爪功出演。",
+   "en": "Friday Entertainment, with Ryōko Kuninaka, Shingo Katsurayama and Isao Hashizume."
+  }
+ ],
+ "places": [
+  {
+   "ja": "仙台",
+   "x": 140.87,
+   "y": 38.265,
+   "k": "book",
+   "pref": "宮城県",
+   "zh": "原作 · 主角的城市",
+   "en": "Novel · the hero’s city"
+  },
+  {
+   "ja": "中禅寺湖",
+   "x": 139.47,
+   "y": 36.735,
+   "k": "book",
+   "pref": "栃木県",
+   "zh": "原作 · 胶片里的湖",
+   "en": "Novel · the lake in the film"
+  }
+ ],
+ "author": {
+  "life": "1959–",
+  "zh": [
+   "生于宫城县栗原，明治大学毕业后在仙台做广告文案，1989 年独立。喜欢飞钓，常常去河边。",
+   "一直住在宫城写作。"
+  ],
+  "en": [
+   "Born in Kurihara, Miyagi. After Meiji University he wrote advertising copy in Sendai, and went freelance in 1989. He likes to fish with the fly.",
+   "He has gone on living and writing in Miyagi."
+  ],
+  "after": []
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20481",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『滅びのモノクローム』",
+   "o": "BOOK☆WALKER",
+   "u": "https://bookwalker.jp/ded06a8ec1-b90c-4731-8c05-9ce24f2e5ecb/",
+   "zh": "日文原著，可试读电子版。",
+   "en": "The Japanese original as an e-book, with a sample."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第48回",
+   "http://www.mystery.or.jp/prize/detail/20481"
+  ],
+  [
+   "BOOK☆WALKER：滅びのモノクローム",
+   "https://bookwalker.jp/ded06a8ec1-b90c-4731-8c05-9ce24f2e5ecb/"
+  ],
+  [
+   "日文维基百科：滅びのモノクローム",
+   "https://ja.wikipedia.org/wiki/滅びのモノクローム"
+  ],
+  [
+   "日文维基百科：三浦明博",
+   "https://ja.wikipedia.org/wiki/三浦明博"
+  ],
+  [
+   "日文维基百科：2002年の日本",
+   "https://ja.wikipedia.org/wiki/2002年の日本"
+  ]
+ ],
+ "born": {
+  "pref": "宮城県",
+  "ja": "栗原",
+  "x": 141.02,
+  "y": 38.73
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "case": {
+  "zh": [
+   "关东的一座小城里，六个人被连环杀害。凶手引用刘易斯·卡罗尔的诗，被网民捧成英雄“ブージャム”，后来被处死。",
+   "十四年后，同样的手法又出现了。双胞胎哥哥死于当年那场案子的南条仁，收到了一封自称继承者的来信。"
+  ],
+  "en": [
+   "In a small city near Tokyo six people were murdered. The killer quoted Lewis Carroll, was made a hero online under the name Boojum, and was executed.",
+   "Fourteen years later it begins again in the same manner. Jin Nanjō, whose twin was one of the victims, receives a message from someone who claims the succession."
+  ]
+ },
+ "path": [
+  {
+   "y": 2013,
+   "ja": "襲名犯",
+   "win": true,
+   "zh": "第 59 回，获奖。",
+   "en": "The 59th prize."
+  }
+ ],
+ "year": [
+  {
+   "d": "5.13",
+   "ja": "選考会",
+   "zh": "从 397 篇应征作品中，评委从 5 部入围作品里选出一部。",
+   "en": "From 397 entries and a shortlist of five, the judges choose one."
+  },
+  {
+   "d": "6.22",
+   "ja": "富士山 世界遺産",
+   "zh": "富士山列入世界文化遗产。",
+   "en": "Mount Fuji becomes a World Heritage site."
+  },
+  {
+   "d": "9.7",
+   "ja": "東京五輪 決定",
+   "zh": "东京获得 2020 年奥运会主办权。",
+   "en": "Tokyo is chosen to host the 2020 Olympics."
+  }
+ ],
+ "word": {
+  "ja": "ブージャム",
+  "zh": "出自卡罗尔的长诗《猎鲨记》。船员们去捕一种叫“蛇鲨”的怪物，可如果抓到的是 Boojum，猎人就会悄无声息地消失。",
+  "en": "From Lewis Carroll’s The Hunting of the Snark. The crew are after a creature called the Snark. But if it should turn out to be a Boojum, the hunter will softly and suddenly vanish away."
+ },
+ "screen": [],
+ "places": [
+  {
+   "ja": "関東の地方都市",
+   "x": 140.05,
+   "y": 36.02,
+   "k": "fict",
+   "pref": "関東",
+   "zh": "原作 · 虚构的城市，位置仅示意",
+   "en": "Novel · an invented city, position only a guess"
+  }
+ ],
+ "author": {
+  "life": "1980–",
+  "zh": [
+   "生于茨城县取手，东洋大学硕士毕业，牛久市立图书馆的管理员。获奖后仍在图书馆上班，图书馆授予他“名誉馆长”。"
+  ],
+  "en": [
+   "Born in Toride, Ibaraki, he took a master’s degree at Tōyō University and is a librarian in Ushiku. He kept the job after the prize, and the library made him its honorary director."
+  ],
+  "after": []
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20591",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『襲名犯』",
+   "o": "BOOK☆WALKER",
+   "u": "https://bookwalker.jp/deb3fd8178-3940-40bf-9d54-3ff66e88780b/",
+   "zh": "日文原著，可试读电子版。",
+   "en": "The Japanese original as an e-book, with a sample."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第59回",
+   "http://www.mystery.or.jp/prize/detail/20591"
+  ],
+  [
+   "BOOK☆WALKER：襲名犯",
+   "https://bookwalker.jp/deb3fd8178-3940-40bf-9d54-3ff66e88780b/"
+  ],
+  [
+   "日文维基百科：竹吉優輔",
+   "https://ja.wikipedia.org/wiki/竹吉優輔"
+  ],
+  [
+   "日文维基百科：2013年の日本",
+   "https://ja.wikipedia.org/wiki/2013年の日本"
+  ]
+ ],
+ "born": {
+  "pref": "茨城県",
+  "ja": "取手",
+  "x": 140.05,
+  "y": 35.91
+ }
+}

@@ -1,0 +1,133 @@
+{
+ "case": {
+  "zh": [
+   "“在三年坂跌了一跤。”在东京读书的哥哥留下这句话就死了。传说在三年坂跌倒的人，活不过三年。",
+   "弟弟实之从奈良上京，把东京叫这个名字的坂一条条走遍。同时，另一个人在寻找能把整座东京烧光的“发火点”。"
+  ],
+  "en": [
+   "“I fell on Sannenzaka.” With that, his elder brother, a student in Tokyo, died. They say that whoever falls on Sannenzaka will be dead within three years.",
+   "Saneyuki comes up from Nara and walks every slope in Tokyo that bears the name. Meanwhile another man is looking for the point from which the whole city could be set on fire."
+  ]
+ },
+ "path": [
+  {
+   "y": 2003,
+   "ja": "レテの支流",
+   "zh": "获日本恐怖小说大奖佳作，次年出版。",
+   "en": "Commended for the Japan Horror Novel Prize, and published the next year."
+  },
+  {
+   "y": 2005,
+   "ja": "通過人の31",
+   "zh": "第 51 回入围，落选。",
+   "en": "Shortlisted for the 51st prize, and loses."
+  },
+  {
+   "y": 2006,
+   "ja": "三年坂 火の夢",
+   "win": true,
+   "zh": "第 52 回，与镝木莲的《东京归乡》同时获奖。",
+   "en": "The 52nd prize, shared with Tokyo Damoi by Ren Kaburagi."
+  }
+ ],
+ "year": [
+  {
+   "d": "1.23",
+   "ja": "ライブドア事件",
+   "zh": "活力门社长堀江贵文被捕。",
+   "en": "Takafumi Horie, head of the internet company Livedoor, is arrested."
+  },
+  {
+   "d": "3.21",
+   "ja": "WBC 優勝",
+   "zh": "日本队夺得首届世界棒球经典赛冠军。",
+   "en": "Japan wins the first World Baseball Classic."
+  },
+  {
+   "d": "5.16",
+   "ja": "選考会",
+   "zh": "从 323 篇应征作品中，评委从 5 部入围作品里选出两部。",
+   "en": "From 323 entries and a shortlist of five, the judges choose two."
+  }
+ ],
+ "word": {
+  "ja": "三年坂",
+  "zh": "“三年坂”不止一条，京都清水寺旁的最有名，东京也有好几条，多在寺院和墓地旁边。跌倒会死的传说，大概是提醒人走慢一点。",
+  "en": "There is more than one Sannenzaka. The best known is by Kiyomizu temple in Kyoto, but Tokyo has several, mostly beside temples and graveyards. The legend was perhaps only a way to make people walk with care."
+ },
+ "screen": [],
+ "places": [
+  {
+   "ja": "東京の坂",
+   "x": 139.745,
+   "y": 35.7,
+   "k": "book",
+   "pref": "東京都",
+   "zh": "原作 · 几条三年坂，区域示意",
+   "en": "Novel · several slopes of that name, area only"
+  },
+  {
+   "ja": "奈良県Ｓ市",
+   "x": 135.84,
+   "y": 34.55,
+   "k": "book",
+   "pref": "奈良県",
+   "zh": "原作 · 主角的老家，书中只写作 S 市",
+   "en": "Novel · the hero’s home, called only “S”"
+  }
+ ],
+ "author": {
+  "life": "1963–2022",
+  "zh": [
+   "生于大阪，法政大学英文科毕业。在家乡办过升学补习学校，因病关掉以后专心写作，先在恐怖小说奖获佳作，再来投乱步奖。"
+  ],
+  "en": [
+   "Born in Osaka, he read English at Hōsei University. He ran a cram school at home until illness closed it, then gave himself to writing, with a horror prize first and this one after."
+  ],
+  "after": []
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20521",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『三年坂 火の夢』",
+   "o": "BOOK☆WALKER",
+   "u": "https://bookwalker.jp/de6f16a08f-2e50-4b29-9275-2d9af3e40318/",
+   "zh": "日文原著，可试读电子版。",
+   "en": "The Japanese original as an e-book, with a sample."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第52回",
+   "http://www.mystery.or.jp/prize/detail/20521"
+  ],
+  [
+   "BOOK☆WALKER：三年坂 火の夢",
+   "https://bookwalker.jp/de6f16a08f-2e50-4b29-9275-2d9af3e40318/"
+  ],
+  [
+   "日文维基百科：三年坂 火の夢",
+   "https://ja.wikipedia.org/wiki/三年坂_火の夢"
+  ],
+  [
+   "日文维基百科：早瀬乱",
+   "https://ja.wikipedia.org/wiki/早瀬乱"
+  ],
+  [
+   "日文维基百科：2006年の日本",
+   "https://ja.wikipedia.org/wiki/2006年の日本"
+  ]
+ ],
+ "born": {
+  "pref": "大阪府",
+  "ja": "大阪府",
+  "x": 135.5,
+  "y": 34.66
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "case": {
+  "zh": [
+   "战争末期的东京。绰号“ポケゴリ”的配属军官在学校里横行，有一天他被人开枪打死了。中学生高志心里暗暗叫好。",
+   "然后他见到了军官的妻子，美丽的薰。少年的爱慕和战争最后的日子缠在一起。"
+  ],
+  "en": [
+   "Tokyo, near the end of the war. The army officer posted to the school, nicknamed Pokegori, has bullied everyone. One day he is shot dead, and Takashi, a schoolboy, is secretly glad.",
+   "Then he meets the officer’s wife, the lovely Kaoru. A boy’s first longing is tangled up with the last days of the war."
+  ]
+ },
+ "path": [
+  {
+   "y": 1952,
+   "ja": "白い路",
+   "zh": "短篇登上《宝石》。",
+   "en": "A story in Hōseki."
+  },
+  {
+   "y": 1977,
+   "ja": "透明な季節",
+   "win": true,
+   "zh": "第 23 回，与藤本泉的《铭刻时光的潮水》同时获奖。",
+   "en": "The 23rd prize, shared with The Tide That Marks Time by Sen Fujimoto."
+  }
+ ],
+ "year": [
+  {
+   "d": "6.27",
+   "ja": "選考会",
+   "zh": "从 168 篇应征作品中，评委从 5 部入围作品里选出两部。",
+   "en": "From 168 entries and a shortlist of five, the judges choose two."
+  },
+  {
+   "d": "9.3",
+   "ja": "王貞治 756号",
+   "zh": "王贞治击出第 756 支本垒打，超过汉克·阿伦的纪录。",
+   "en": "Sadaharu Oh hits his 756th home run, passing Hank Aaron."
+  },
+  {
+   "d": "9.28",
+   "ja": "ダッカ日航機事件",
+   "zh": "日本赤军劫持日航客机，迫降达卡，政府以放人和付赎金换回人质。",
+   "en": "The Japanese Red Army hijacks a JAL airliner to Dhaka. The government frees prisoners and pays to save the hostages."
+  }
+ ],
+ "word": {
+  "ja": "配属将校",
+  "zh": "1925 年起派驻中学以上学校的现役军官，负责军事训练。教练不及格，升学和参军都会吃亏，校长也要看他的脸色。",
+  "en": "From 1925 serving officers were posted to middle schools and above to teach military drill. A bad mark from them could harm a boy’s schooling and his service, and even headmasters were wary."
+ },
+ "screen": [
+  {
+   "date": "1982.8.14",
+   "net": "テレビ朝日",
+   "ja": "透明な季節",
+   "zh": "“土曜 Wide 剧场”。导演藤田敏八，编剧柴英三郎，中野良子饰军官之妻，泉谷茂饰军官。",
+   "en": "Saturday Wide Theatre. Directed by Toshiya Fujita from a script by Eizaburō Shiba, with Ryōko Nakano as the wife and Shigeru Izumiya as the officer."
+  }
+ ],
+ "places": [
+  {
+   "ja": "根津",
+   "x": 139.766,
+   "y": 35.718,
+   "k": "book",
+   "pref": "東京都",
+   "zh": "原作 · 少年住的街区",
+   "en": "Novel · the boy’s part of town"
+  }
+ ],
+ "author": {
+  "life": "1928–1990",
+  "zh": [
+   "本名可儿秀夫，生于岐阜县，庆应大学英文科毕业后进小学馆。写儿童小说，也做翻译。",
+   "获奖后写了一系列旧制高中的本格推理。旧作近年陆续复刊，重新有了读者。"
+  ],
+  "en": [
+   "Born Hideo Kani in Gifu. After English at Keiō he worked at the publisher Shōgakukan, wrote for children and translated.",
+   "After the prize came a run of puzzle novels set in the old higher schools. Long out of print, they have lately been reissued and found new readers."
+  ],
+  "after": []
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20231",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『透明な季節』",
+   "o": "BOOK☆WALKER",
+   "u": "https://bookwalker.jp/de178e2a97-791a-4c5d-9953-cc5e70bf1ef5/",
+   "zh": "日文原著，可试读电子版。",
+   "en": "The Japanese original as an e-book, with a sample."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第23回",
+   "http://www.mystery.or.jp/prize/detail/20231"
+  ],
+  [
+   "BOOK☆WALKER：透明な季節",
+   "https://bookwalker.jp/de178e2a97-791a-4c5d-9953-cc5e70bf1ef5/"
+  ],
+  [
+   "日文维基百科：透明な季節",
+   "https://ja.wikipedia.org/wiki/透明な季節"
+  ],
+  [
+   "日文维基百科：梶龍雄",
+   "https://ja.wikipedia.org/wiki/梶龍雄"
+  ],
+  [
+   "日文维基百科：1977年の日本",
+   "https://ja.wikipedia.org/wiki/1977年の日本"
+  ]
+ ],
+ "born": {
+  "pref": "岐阜県",
+  "ja": "岐阜県",
+  "x": 136.76,
+  "y": 35.42
+ }
+}

@@ -1,0 +1,122 @@
+{
+ "case": {
+  "zh": [
+   "十七岁的市野亚李亚一家四口都是杀人者。父亲、母亲、哥哥和她，各有各的做法，平静地住在郊外的房子里。",
+   "有一天，哥哥死在自己房间里。等她回过神来，遗体不见了，母亲也不见了。剩下的父亲，到底是什么人？"
+  ],
+  "en": [
+   "All four of the Ichino family are killers. Father, mother, brother and seventeen-year-old Aria each have their own way, and they live quietly in a house in the suburbs.",
+   "One day she finds her brother murdered in his room. Then her mother is gone too. Who is the father who is left?"
+  ]
+ },
+ "path": [
+  {
+   "y": 2004,
+   "ja": "サージウスの死神",
+   "zh": "以佐藤宪胤之名获群像新人文学奖优秀作。",
+   "en": "Commended for the Gunzō prize as Norikazu Satō."
+  },
+  {
+   "y": 2016,
+   "ja": "QJKJQ",
+   "win": true,
+   "zh": "第 62 回，获奖。",
+   "en": "The 62nd prize."
+  }
+ ],
+ "year": [
+  {
+   "d": "4.5",
+   "ja": "選考会",
+   "zh": "从 338 篇应征作品中，评委从 4 部入围作品里选出一部。",
+   "en": "From 338 entries and a shortlist of four, the judges choose one."
+  },
+  {
+   "d": "4.14",
+   "ja": "熊本地震",
+   "zh": "熊本地震，两天内两次达到最大震度 7。",
+   "en": "The Kumamoto earthquakes reach the top of the intensity scale twice in two days."
+  },
+  {
+   "d": "7.22",
+   "ja": "ポケモンGO",
+   "zh": "《宝可梦 GO》在日本上线。",
+   "en": "Pokémon Go launches in Japan."
+  }
+ ],
+ "word": {
+  "ja": "ドグラ・マグラ",
+  "zh": "梦野久作 1935 年的奇书，主人公在精神病院里醒来，不知道自己是谁。评委有栖川有栖把《QJKJQ》称作平成的《脑髓地狱》。",
+  "en": "Kyūsaku Yumeno’s strange novel of 1935, whose hero wakes in an asylum not knowing who he is. One of the judges, Alice Arisugawa, called QJKJQ the Dogra Magra of the Heisei era."
+ },
+ "screen": [],
+ "places": [],
+ "author": {
+  "life": "1977–",
+  "zh": [
+   "生于福冈，高中毕业后工作，2004 年以本名“佐藤宪胤”获纯文学新人奖优秀作，此后十年默默无闻，靠当警卫和分拣邮件度日。",
+   "编辑劝他换个名字重新开始。五年后，《泰兹卡特里波卡》同时拿下山本周五郎奖和直木奖。"
+  ],
+  "en": [
+   "Born in Fukuoka, he went to work after high school. A literary prize commended him in 2004 as Norikazu Satō, and ten silent years followed, as a security guard and mail sorter.",
+   "An editor suggested that he begin again as a newcomer. Five years after this prize Tezcatlipoca won both the Yamamoto Shūgorō and the Naoki."
+  ],
+  "after": [
+   {
+    "y": 2018,
+    "zh": "大薮春彦奖、吉川英治文学新人奖",
+    "en": "Ōyabu Haruhiko Prize and Yoshikawa Eiji Prize for New Writers"
+   },
+   {
+    "y": 2021,
+    "zh": "山本周五郎奖、直木奖（《泰兹卡特里波卡》）",
+    "en": "Yamamoto Shūgorō Prize and Naoki Prize, for Tezcatlipoca"
+   },
+   {
+    "y": 2024,
+    "zh": "柴田炼三郎奖",
+    "en": "Shibata Renzaburō Prize"
+   }
+  ]
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20621",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『QJKJQ』",
+   "o": "講談社",
+   "u": "https://www.kodansha.co.jp/book/products/0000189950",
+   "zh": "日文原著的出版社页面。",
+   "en": "The publisher’s page for the Japanese original."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第62回",
+   "http://www.mystery.or.jp/prize/detail/20621"
+  ],
+  [
+   "講談社：QJKJQ",
+   "https://www.kodansha.co.jp/book/products/0000189950"
+  ],
+  [
+   "日文维基百科：佐藤究",
+   "https://ja.wikipedia.org/wiki/佐藤究"
+  ],
+  [
+   "日文维基百科：2016年の日本",
+   "https://ja.wikipedia.org/wiki/2016年の日本"
+  ]
+ ],
+ "born": {
+  "pref": "福岡県",
+  "ja": "福岡",
+  "x": 130.4,
+  "y": 33.59
+ }
+}

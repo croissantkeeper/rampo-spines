@@ -1,0 +1,116 @@
+{
+ "case": {
+  "zh": [
+   "一年前，摄影师芹泽显二的妹妹在神户一家店里被人刺死，案子没有破。他骑着 Z2 回到这座从前住过的城市，自己找凶手。",
+   "路上出现了一个叫“青色小猫”的女骑手，还有一位看不见的钢琴手怜子。"
+  ],
+  "en": [
+   "A year ago the sister of Kenji Serizawa, a photographer, was stabbed in a bar in Kobe, and no one has been caught. On his Z2 he rides back to the city he once lived in to find the killer himself.",
+   "On the way there is a girl rider known as the Blue Kitten, and Reiko, a pianist who cannot see."
+  ]
+ },
+ "path": [
+  {
+   "y": 1986,
+   "ja": "ブラック・バード",
+   "zh": "第 32 回入围，落选。",
+   "en": "Shortlisted for the 32nd prize, and loses."
+  },
+  {
+   "y": 1987,
+   "ja": "風のターン・ロード",
+   "win": true,
+   "zh": "第 33 回，获奖。",
+   "en": "The 33rd prize."
+  }
+ ],
+ "year": [
+  {
+   "d": "4.1",
+   "ja": "国鉄分割民営化",
+   "zh": "国铁拆分民营，JR 各公司成立。",
+   "en": "Japanese National Railways is broken up and privatised as the JR companies."
+  },
+  {
+   "d": "6.30",
+   "ja": "選考会",
+   "zh": "从 349 篇应征作品中，评委从 5 部入围作品里选出一部。",
+   "en": "From 349 entries and a shortlist of five, the judges choose one."
+  },
+  {
+   "d": "10.20",
+   "ja": "ブラックマンデー",
+   "zh": "纽约股市暴跌波及东京，日经指数创下当时最大跌幅。",
+   "en": "The New York crash reaches Tokyo, and the Nikkei takes its largest fall to date."
+  }
+ ],
+ "word": {
+  "ja": "ナナハン",
+  "zh": "排量 750cc 的摩托车。“Z2”是川崎 1973 年推出的 750RS，八十年代已经是年轻人梦里的老车。那几年日本的摩托车销量到了顶峰。",
+  "en": "A 750cc motorcycle. The “Z2” is Kawasaki’s 750RS of 1973, by the 1980s an old machine that young riders dreamed of. Those were the peak years for motorcycle sales in Japan."
+ },
+ "screen": [],
+ "places": [
+  {
+   "ja": "神戸",
+   "x": 135.19,
+   "y": 34.69,
+   "k": "book",
+   "pref": "兵庫県",
+   "zh": "原作 · 主角回到的城市",
+   "en": "Novel · the city he comes back to"
+  }
+ ],
+ "author": {
+  "life": "1963–",
+  "zh": [
+   "生于仓敷，冈山商科大学毕业。前一年落选，次年获奖时二十四岁，是当时最年轻的获奖者。",
+   "后来在母校教写作，也为家乡的市民音乐剧写原作。"
+  ],
+  "en": [
+   "Born in Kurashiki and educated at Okayama Shoka University. He lost one year and won the next at twenty-four, then the youngest winner ever.",
+   "He has since taught writing at his old university and written for a citizens’ musical in his home town."
+  ],
+  "after": []
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20331",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『風のターン・ロード』",
+   "o": "BOOK☆WALKER",
+   "u": "https://bookwalker.jp/dea7779b35-11d9-4087-b632-697ad9b0f984/",
+   "zh": "日文原著，可试读电子版。",
+   "en": "The Japanese original as an e-book, with a sample."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第33回",
+   "http://www.mystery.or.jp/prize/detail/20331"
+  ],
+  [
+   "BOOK☆WALKER：風のターン・ロード",
+   "https://bookwalker.jp/dea7779b35-11d9-4087-b632-697ad9b0f984/"
+  ],
+  [
+   "日文维基百科：石井敏弘",
+   "https://ja.wikipedia.org/wiki/石井敏弘"
+  ],
+  [
+   "日文维基百科：1987年の日本",
+   "https://ja.wikipedia.org/wiki/1987年の日本"
+  ]
+ ],
+ "born": {
+  "pref": "岡山県",
+  "ja": "倉敷",
+  "x": 133.77,
+  "y": 34.585
+ }
+}

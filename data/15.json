@@ -1,0 +1,170 @@
+{
+ "case": {
+  "zh": [
+   "东京竹桥的皇宫酒店，社长在 34 层的套房里被刺死。卧室和房间的两道门都锁着。",
+   "警方怀疑社长秘书有坂冬子。可是那一夜，她和负责此案的刑警平贺在一起。"
+  ],
+  "en": [
+   "At the Palace Hotel in Takebashi, Tokyo, the owner is found stabbed in his suite on the 34th floor. Both the bedroom and the outer door are locked.",
+   "Suspicion falls on his secretary, Fuyuko Arisaka. But she spent that night with Hiraga, one of the detectives on the case."
+  ]
+ },
+ "path": [
+  {
+   "y": 1965,
+   "ja": "サラリーマン悪徳セミナー",
+   "zh": "还在酒店上班，用笔名雪代敬太郎出了第一本书，写的是上班族。",
+   "en": "Still a hotel clerk, Morimura publishes a first book under the name Keitarō Yukishiro. It is about office life."
+  },
+  {
+   "y": 1967,
+   "ja": "大都会",
+   "zh": "离开酒店，出版长篇《大都会》，卖得不好。",
+   "en": "After leaving the hotel, Morimura publishes a novel, Metropolis. It does not sell."
+  },
+  {
+   "y": 1969,
+   "ja": "高層の死角",
+   "zh": "有人劝说不妨写写推理，于是写了自己最熟悉的地方：酒店。第 15 回获奖。",
+   "en": "Told to try a mystery, Morimura writes about the place he knows best, a hotel. It wins the 15th prize.",
+   "win": true
+  },
+  {
+   "y": 1970,
+   "ja": "新幹線殺人事件",
+   "zh": "第二年的这一本卖了六十万册。",
+   "en": "The next year’s novel sells 600,000 copies."
+  }
+ ],
+ "year": [
+  {
+   "d": "1.19",
+   "ja": "安田講堂",
+   "zh": "机动队攻下学生占据的东京大学安田讲堂。那一年，东大取消了入学考试。",
+   "en": "Riot police retake Yasuda Hall from students at the University of Tokyo. The university holds no entrance exam that year."
+  },
+  {
+   "d": "6.23",
+   "ja": "選考会",
+   "zh": "评选会在第一酒店开，讨论的正好是一桩酒店密室。评委里有第三回的得主仁木悦子。",
+   "en": "The judges meet in the Dai-ichi Hotel to discuss a locked room in a hotel. One of them is Etsuko Niki, who won the 3rd prize."
+  },
+  {
+   "d": "7.20",
+   "ja": "月面着陸",
+   "zh": "阿波罗十一号登月，日本电视台转播。",
+   "en": "Apollo 11 lands on the moon, live on Japanese television."
+  }
+ ],
+ "word": {
+  "ja": "グランドマスターキー",
+  "zh": "能打开一家酒店所有房间的总钥匙。酒店里的密室和别处不同：门锁着不算谜，谜在于那一夜每把钥匙各在谁手上。",
+  "en": "The one key that opens every room in a hotel. A locked room is different here. The door being locked is no mystery. The question is who held each key that night."
+ },
+ "screen": [
+  {
+   "date": "1977.1.15",
+   "net": "NHK",
+   "ja": "土曜ドラマ 高層の死角",
+   "zh": "编剧立原龙，导演清水满。藤冈弘饰平贺，新藤惠美饰冬子。",
+   "en": "Written by Ryū Tachihara and directed by Mitsuru Shimizu, with Hiroshi Fujioka as Hiraga and Emi Shindō as Fuyuko."
+  },
+  {
+   "date": "1983.4.30",
+   "net": "テレビ朝日",
+   "ja": "森村誠一の高層の死角",
+   "zh": "“土曜宽银幕剧场”的一部。高桥英树饰平贺，中野良子饰冬子。",
+   "en": "A Saturday-night TV film, with Hideki Takahashi as Hiraga and Ryōko Nakano as Fuyuko."
+  },
+  {
+   "date": "2003.4.21",
+   "net": "TBS",
+   "ja": "棟居刑事シリーズ2・高層の死角",
+   "zh": "主角换成了森村笔下另一位刑警栋居，由中村雅俊饰演。",
+   "en": "The detective is replaced by another of Morimura’s policemen, Munesue, played by Masatoshi Nakamura."
+  }
+ ],
+ "places": [
+  {
+   "x": 139.757,
+   "y": 35.69,
+   "ja": "竹橋",
+   "zh": "原作 · 虚构的皇宫酒店",
+   "en": "Novel · the fictional Palace Hotel",
+   "k": "fict",
+   "pref": "東京都"
+  },
+  {
+   "x": 130.4,
+   "y": 33.59,
+   "ja": "福岡",
+   "zh": "原作 · 搜查延伸到这里",
+   "en": "Novel · the inquiry reaches here",
+   "k": "book",
+   "pref": "福岡県"
+  }
+ ],
+ "author": {
+  "life": "1933–2023",
+  "zh": [
+   "生于埼玉县熊谷。十二岁时经历熊谷空袭，那是战争结束前夜的一场轰炸，想把它写下来，成了当作家的起点。",
+   "大学毕业后在酒店做了九年。流行作家梶山季之常住那里，托前台把稿子转交编辑，森村便先偷偷读完，再试着自己往下写。后来的《人性的证明》拍成电影，成了国民级畅销书。"
+  ],
+  "en": [
+   "Born in Kumagaya, Saitama. At twelve Morimura lived through the bombing of the town on the eve of surrender, and the wish to write it down was the beginning of a career.",
+   "After university came nine years in hotels. The popular novelist Toshiyuki Kajiyama stayed at one of them and left manuscripts at the desk for his editors. Morimura read them in secret, then tried writing the next part. Proof of the Man later became a film and a national bestseller."
+  ],
+  "after": [
+   {
+    "y": 1973,
+    "zh": "日本推理作家协会奖，《腐蚀的构造》",
+    "en": "Mystery Writers of Japan Award, for The Structure of Corrosion"
+   },
+   {
+    "y": 2011,
+    "zh": "吉川英治文学奖，《恶道》",
+    "en": "Yoshikawa Eiji Prize for Literature, for The Evil Way"
+   }
+  ]
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20151",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『高層の死角』",
+   "o": "KADOKAWA",
+   "u": "https://www.kadokawa.co.jp/product/321410000073/",
+   "zh": "日文原著，角川文库版。",
+   "en": "The Japanese original, in Kadokawa’s paperback edition."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第15回",
+   "http://www.mystery.or.jp/prize/detail/20151"
+  ],
+  [
+   "日文维基百科：高層の死角",
+   "https://ja.wikipedia.org/wiki/高層の死角"
+  ],
+  [
+   "日文维基百科：森村誠一",
+   "https://ja.wikipedia.org/wiki/森村誠一"
+  ],
+  [
+   "日文维基百科：1969年の日本",
+   "https://ja.wikipedia.org/wiki/1969年の日本"
+  ]
+ ],
+ "born": {
+  "pref": "埼玉県",
+  "ja": "熊谷",
+  "x": 139.39,
+  "y": 36.15
+ }
+}

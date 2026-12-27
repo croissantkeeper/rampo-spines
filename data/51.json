@@ -1,0 +1,153 @@
+{
+ "case": {
+  "zh": [
+   "桧山贵志的妻子在女儿面前被人杀死。凶手是三个十三岁的少年，依法不受刑罚。",
+   "四年后，三人中的一个被杀，警察找上了桧山。他确实想过杀了他们，可是人不是他杀的。他开始去打听，那几个孩子这些年是怎么过的。"
+  ],
+  "en": [
+   "Takashi Hiyama’s wife was killed in front of their daughter. The killers were three boys of thirteen, too young to be punished by law.",
+   "Four years later one of the three is murdered, and the police come to Hiyama. He had wanted them dead. He did not do this. He begins to ask how those boys have lived since."
+  ]
+ },
+ "path": [
+  {
+   "y": 1988,
+   "ja": "東京キッドブラザース",
+   "zh": "高中毕业，考进剧团，半年后离开。后来当过酒保，学写剧本。",
+   "en": "Joins a theatre company after high school and leaves in six months. Then bar work, and lessons in writing for the screen."
+  },
+  {
+   "y": 2001,
+   "ja": "13階段",
+   "zh": "剧本和漫画原作都走不通，读到第 47 回的得奖作，决心写小说。",
+   "en": "Scripts and comics are going nowhere. The 47th prize winner turns Yakumaru to novels."
+  },
+  {
+   "y": 2005,
+   "ja": "天使のナイフ",
+   "zh": "第 51 回，五位评委一致通过。投稿时署名秋叶俊介，得奖后听逢坂刚的建议改了笔名。",
+   "en": "The 51st prize, by agreement of all five judges. It was submitted as by Shunsuke Akiba. The name was changed on Gō Ōsaka’s advice.",
+   "win": true
+  }
+ ],
+ "year": [
+  {
+   "d": "4.1",
+   "ja": "個人情報保護法",
+   "zh": "个人信息保护法全面施行。谁有权知道一个人的过去，成了日常的问题。",
+   "en": "The privacy law comes fully into force. Who may know about a person’s past becomes an everyday question."
+  },
+  {
+   "d": "4.25",
+   "ja": "福知山線脱線事故",
+   "zh": "兵库县尼崎市，快车在弯道脱轨，107 人死亡。",
+   "en": "A train leaves the rails in Amagasaki, Hyōgo. 107 people die."
+  },
+  {
+   "d": "5.24",
+   "ja": "選考会",
+   "zh": "绫辻行人、井上梦人、逢坂刚、真保裕一、乃南朝在第一酒店东京评选。",
+   "en": "Yukito Ayatsuji, Yumehito Inoue, Gō Ōsaka, Yūichi Shimpo and Asa Nonami meet at the Dai-ichi Hotel Tokyo."
+  }
+ ],
+ "word": {
+  "ja": "少年法",
+  "zh": "处理未成年人案件的法律，着眼于让他们重新做人。2001 年起，十四岁以上可以受刑罚。小说里的三个少年，都是十三岁。",
+  "en": "The law for offenders under age, which aims to reform them. From 2001 those of fourteen and over could be punished as criminals. The three boys in this novel are thirteen."
+ },
+ "screen": [
+  {
+   "date": "2015.2.22–3.22",
+   "net": "WOWOW",
+   "ja": "連続ドラマW 天使のナイフ",
+   "zh": "五集连续剧。编剧尾西兼一，导演永山耕三。小出惠介饰桧山，三个少年由清水寻也、北村匠海和村上虹郎饰演。",
+   "en": "A serial in five parts, written by Ken’ichi Onishi and directed by Kōzō Nagayama, with Keisuke Koide as Hiyama. Hiroya Shimizu, Takumi Kitamura and Nijirō Murakami play the boys."
+  }
+ ],
+ "places": [
+  {
+   "x": 139.63,
+   "y": 35.91,
+   "ja": "大宮",
+   "zh": "原作 · 办案的大宫署",
+   "en": "Novel · the Ōmiya police station",
+   "k": "book",
+   "pref": "埼玉県"
+  }
+ ],
+ "author": {
+  "life": "1969–",
+  "zh": [
+   "生于兵库县明石，随父亲调动四处搬家，小学五年级起住在东京。常拿父亲给的电影票，泡在老片影院里。",
+   "十九岁那年，东京发生了一桩少年犯下的重案，从此对少年法放不下。此后的小说，多半仍在写罪与罚之后的日子。"
+  ],
+  "en": [
+   "Born in Akashi, Hyōgo, Yakumaru moved often with the family before settling in Tokyo at ten or eleven, and spent the free tickets a father brought home in repertory cinemas.",
+   "A grave crime by teenagers in Tokyo, when Yakumaru was nineteen, was where the interest in juvenile law began. Most of the later novels are still about what comes after crime and punishment."
+  ],
+  "after": [
+   {
+    "y": 2016,
+    "zh": "吉川英治文学新人奖，《不是A的你》",
+    "en": "Yoshikawa Eiji Prize for New Writers, for A Is Not You"
+   },
+   {
+    "y": 2017,
+    "zh": "日本推理作家协会奖短篇部门，《黄昏》",
+    "en": "Mystery Writers of Japan Award for a short story, “Dusk”"
+   }
+  ]
+ },
+ "origin": [
+  {
+   "ja": "受賞のことば・選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20511",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『天使のナイフ 新装版』",
+   "o": "講談社",
+   "u": "https://www.kodansha.co.jp/book/products/0000352865",
+   "zh": "日文原著现行文库版。",
+   "en": "The Japanese original, current paperback edition."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第51回",
+   "http://www.mystery.or.jp/prize/detail/20511"
+  ],
+  [
+   "日文维基百科：天使のナイフ",
+   "https://ja.wikipedia.org/wiki/天使のナイフ"
+  ],
+  [
+   "日文维基百科：薬丸岳",
+   "https://ja.wikipedia.org/wiki/薬丸岳"
+  ],
+  [
+   "日文维基百科：2005年の日本",
+   "https://ja.wikipedia.org/wiki/2005年の日本"
+  ],
+  [
+   "日文维基百科：少年法",
+   "https://ja.wikipedia.org/wiki/少年法"
+  ],
+  [
+   "講談社：天使のナイフ 新装版",
+   "https://www.kodansha.co.jp/book/products/0000352865"
+  ],
+  [
+   "人物表（个人读书网站）",
+   "https://www.asahi-net.or.jp/~dr4i-snn/yakumaru-tenshino_knife.html"
+  ]
+ ],
+ "born": {
+  "pref": "兵庫県",
+  "ja": "明石",
+  "x": 134.99,
+  "y": 34.65
+ }
+}

@@ -1,0 +1,149 @@
+{
+ "case": {
+  "zh": [
+   "银行同事坂本负责追讨坏账。他对伊木说了句“这算你欠我的”，不久就死了，死因是蜂毒过敏。",
+   "接着查出坂本挪用客户存款。他的妻子曜子，是伊木从前的恋人。伊木不信，开始查坂本生前到底在做什么。"
+  ],
+  "en": [
+   "Sakamoto recovers bad debts for a bank. He tells his colleague Iki, “You owe me one.” Soon after, he is dead, of an allergic reaction to a wasp sting.",
+   "Then it emerges that he had been moving clients’ money. His wife, Yōko, was once Iki’s lover. Iki does not believe it, and sets out to learn what Sakamoto had been doing."
+  ]
+ },
+ "path": [
+  {
+   "y": 1988,
+   "ja": "三菱銀行",
+   "zh": "大学毕业，进银行。",
+   "en": "Joins Mitsubishi Bank after university."
+  },
+  {
+   "y": 1995,
+   "ja": "退職",
+   "zh": "三十二岁辞职，做顾问，写商业书。担心题材总会写完，便想起从小爱读的乱步奖。",
+   "en": "Leaves at thirty-two to consult and write business books. Fearing the subjects would run out, Ikeido thinks of the prize whose winners made such good reading in childhood."
+  },
+  {
+   "y": 1998,
+   "ja": "果つる底なき",
+   "zh": "第 44 回，与福井晴敏同时获奖。",
+   "en": "The 44th prize, shared with Harutoshi Fukui.",
+   "win": true
+  }
+ ],
+ "year": [
+  {
+   "d": "6.22",
+   "ja": "金融監督庁",
+   "zh": "金融监督厅成立，专管银行。",
+   "en": "The Financial Supervisory Agency opens, to watch over the banks."
+  },
+  {
+   "d": "6.23",
+   "ja": "選考会",
+   "zh": "第二天，五位评委选出了这部写银行内幕的小说。",
+   "en": "The next day, five judges choose a novel about the inside of a bank."
+  },
+  {
+   "d": "10.23",
+   "ja": "日本長期信用銀行",
+   "zh": "日本长期信用银行破产。此时小说出版刚一个多月。",
+   "en": "The Long-Term Credit Bank of Japan fails. The novel has been in the shops for six weeks."
+  }
+ ],
+ "word": {
+  "ja": "貸し渋り",
+  "zh": "银行收紧放款，不肯再借钱给企业。1997 年到 1998 年最严重，单是 1998 年，就有约七百六十家企业因此倒闭。小说里那家倒掉的公司，读者当年在报上天天见到。",
+  "en": "Banks refusing to lend. It was at its worst in 1997 and 1998, and about 760 firms went under because of it in 1998 alone. Readers would have known the bankrupt company in this novel from their newspapers."
+ },
+ "screen": [
+  {
+   "date": "2000.2.11",
+   "net": "フジテレビ",
+   "ja": "金曜エンタテイメント 果つる底なき",
+   "zh": "编剧福田靖，导演福本义人。渡边谦饰伊木，伊集院光饰坂本。原作的涩谷支店改成了虚构的绿町支店。",
+   "en": "Written by Yasushi Fukuda and directed by Yoshihito Fukumoto, with Ken Watanabe as Iki and Hikaru Ijūin as Sakamoto. The Shibuya branch of the novel becomes an invented one, Midorichō."
+  }
+ ],
+ "places": [
+  {
+   "x": 139.7,
+   "y": 35.66,
+   "ja": "渋谷",
+   "zh": "原作 · 二都银行涩谷支店",
+   "en": "Novel · the Shibuya branch of Nito Bank",
+   "k": "book",
+   "pref": "東京都"
+  }
+ ],
+ "author": {
+  "life": "1963–",
+  "zh": [
+   "生于岐阜县。小时候把历届乱步奖作品买来一本本读，想着有一天自己也写。",
+   "评委说这本书宣告了“银行推理”的诞生，这个标签后来跟了作者很久。从《夏洛克的孩子们》起，重心从银行移到在银行里上班的人。再后来就是半泽直树。"
+  ],
+  "en": [
+   "Born in Gifu. As a child Ikeido bought and read the winners of this prize one after another, and meant to write one some day.",
+   "A judge said the book announced the birth of the bank mystery, and the label stuck for years. From Shylock’s Children on, the interest moved from the bank to the people who work there. Naoki Hanzawa came out of that."
+  ],
+  "after": [
+   {
+    "y": 2010,
+    "zh": "吉川英治文学新人奖，《铁之骨》",
+    "en": "Yoshikawa Eiji Prize for New Writers, for Bones of Steel"
+   },
+   {
+    "y": 2011,
+    "zh": "直木奖，《下町火箭》",
+    "en": "Naoki Prize, for Downtown Rocket"
+   }
+  ]
+ },
+ "origin": [
+  {
+   "ja": "受賞のことば・選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20441",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『果つる底なき 新装版』",
+   "o": "講談社",
+   "u": "https://www.kodansha.co.jp/book/products/0000419008",
+   "zh": "日文原著现行文库版，2026 年 1 月出版。",
+   "en": "The Japanese original, in the paperback edition of January 2026."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第44回",
+   "http://www.mystery.or.jp/prize/detail/20441"
+  ],
+  [
+   "日文维基百科：果つる底なき",
+   "https://ja.wikipedia.org/wiki/果つる底なき"
+  ],
+  [
+   "日文维基百科：池井戸潤",
+   "https://ja.wikipedia.org/wiki/池井戸潤"
+  ],
+  [
+   "日文维基百科：1998年の日本",
+   "https://ja.wikipedia.org/wiki/1998年の日本"
+  ],
+  [
+   "日文维基百科：バブル崩壊",
+   "https://ja.wikipedia.org/wiki/バブル崩壊"
+  ],
+  [
+   "講談社：果つる底なき 新装版",
+   "https://www.kodansha.co.jp/book/products/0000419008"
+  ]
+ ],
+ "born": {
+  "pref": "岐阜県",
+  "ja": "加茂郡",
+  "x": 137.1,
+  "y": 35.5
+ }
+}

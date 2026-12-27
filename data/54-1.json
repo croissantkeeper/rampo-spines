@@ -1,0 +1,114 @@
+{
+ "case": {
+  "zh": [
+   "战败第二年的夏天，五岁的男孩被人绑走。信上要一百万旧的新钞，地点在有乐町的“カストリ横丁”。刑警们布下网，犯人却抱着孩子消失在人群里。",
+   "十五年后，一桩杀人案又把这件事翻了出来。孩子还活着吗？"
+  ],
+  "en": [
+   "The summer after the surrender a boy of five is kidnapped. The letter asks for a million in used new-yen notes, to be brought to Kasutori Alley in Yūrakuchō. The police lay their net, and the kidnapper vanishes into the crowd with the child.",
+   "Fifteen years later a murder brings it all up again. Is the boy alive?"
+  ]
+ },
+ "path": [
+  {
+   "y": 2000,
+   "ja": "影踏み鬼",
+   "zh": "获小说推理新人奖。",
+   "en": "Wins the Shōsetsu Suiri new writers’ prize."
+  },
+  {
+   "y": 2008,
+   "ja": "誘拐児",
+   "win": true,
+   "zh": "第 54 回，与末浦广海的《诀别之森》同时获奖。",
+   "en": "The 54th prize, shared with Forest of Farewell by Hiromi Sueura."
+  }
+ ],
+ "year": [
+  {
+   "d": "5.16",
+   "ja": "選考会",
+   "zh": "从 331 篇应征作品中，评委从 5 部入围作品里选出两部。",
+   "en": "From 331 entries and a shortlist of five, the judges choose two."
+  },
+  {
+   "d": "6.8",
+   "ja": "秋葉原通り魔事件",
+   "zh": "秋叶原发生无差别杀人事件，七人死亡。",
+   "en": "Seven people are killed in a random attack in Akihabara."
+  },
+  {
+   "d": "7.7",
+   "ja": "洞爺湖サミット",
+   "zh": "八国首脑会议在北海道洞爷湖召开。",
+   "en": "The G8 summit meets at Lake Tōya in Hokkaido."
+  }
+ ],
+ "word": {
+  "ja": "新円",
+  "zh": "1946 年 2 月，政府为压住通货膨胀冻结存款，旧钞作废，换发新钞，每户每月只能取出几百元。所以绑匪要的是“用旧了的新圆”。",
+  "en": "In February 1946, to check inflation, the government froze bank accounts, cancelled the old notes and issued new ones. A household might draw only a few hundred yen a month. Hence the kidnapper’s demand for used “new yen”."
+ },
+ "screen": [],
+ "places": [
+  {
+   "ja": "有楽町",
+   "x": 139.763,
+   "y": 35.675,
+   "k": "book",
+   "pref": "東京都",
+   "zh": "原作 · 交赎金的小巷",
+   "en": "Novel · the alley named for the ransom"
+  }
+ ],
+ "author": {
+  "life": "1958–",
+  "zh": [
+   "生于东京，学习院大学博士课程中途退学，在美术馆工作过，也在大学教美术史。先写以真实历史人物为主角的时代推理，五十岁那年获奖。"
+  ],
+  "en": [
+   "Born in Tokyo, he left a doctoral course at Gakushūin, worked in an art museum and taught art history. He first wrote mysteries about figures from history, and won in the year he turned fifty."
+  ],
+  "after": []
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20541",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『誘拐児』",
+   "o": "BOOK☆WALKER",
+   "u": "https://bookwalker.jp/de622444af-d8ec-4504-ac3d-d684f97d1b6a/",
+   "zh": "日文原著，可试读电子版。",
+   "en": "The Japanese original as an e-book, with a sample."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第54回",
+   "http://www.mystery.or.jp/prize/detail/20541"
+  ],
+  [
+   "BOOK☆WALKER：誘拐児",
+   "https://bookwalker.jp/de622444af-d8ec-4504-ac3d-d684f97d1b6a/"
+  ],
+  [
+   "日文维基百科：翔田寛",
+   "https://ja.wikipedia.org/wiki/翔田寛"
+  ],
+  [
+   "日文维基百科：2008年の日本",
+   "https://ja.wikipedia.org/wiki/2008年の日本"
+  ]
+ ],
+ "born": {
+  "pref": "東京都",
+  "ja": "東京",
+  "x": 139.75,
+  "y": 35.69
+ }
+}

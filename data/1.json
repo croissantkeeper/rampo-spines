@@ -1,0 +1,116 @@
+{
+ "case": {
+  "zh": [
+   "这不是小说。中岛河太郎从 1952 年起在《宝石》杂志上连载条目，把日本与外国侦探小说的作家、作品、术语一条条写成辞典。",
+   "第一回的宗旨是表彰对侦探小说有功的人，还没有公开征稿这回事。"
+  ],
+  "en": [
+   "Not a novel. Kawatarō Nakajima wrote these entries for the magazine Hōseki, setting down the writers, books and terms of detective fiction, Japanese and foreign, one by one.",
+   "The first prize was meant to honour service to the genre. There was as yet no open call for manuscripts."
+  ]
+ },
+ "path": [
+  {
+   "y": 1947,
+   "ja": "日本推理小説略史",
+   "zh": "在《侦探新闻》上连载，引起乱步注意。",
+   "en": "Serialised in Tantei Shimbun, it catches Rampo’s attention."
+  },
+  {
+   "y": 1955,
+   "ja": "探偵小説辞典",
+   "win": true,
+   "zh": "第 1 回，获奖。",
+   "en": "The 1st prize."
+  }
+ ],
+ "year": [
+  {
+   "d": "3.14",
+   "ja": "選考会",
+   "zh": "评委决定把第一回的奖给这部辞典。",
+   "en": "The judges give the first prize to this dictionary."
+  },
+  {
+   "d": "8.6",
+   "ja": "原水爆禁止世界大会",
+   "zh": "第一届禁止原子弹氢弹世界大会在广岛召开，战争结束刚满十年。",
+   "en": "The first World Conference against A and H Bombs opens in Hiroshima, ten years after the war."
+  },
+  {
+   "d": "8.7",
+   "ja": "トランジスタラジオ",
+   "zh": "东京通信工业，也就是后来的索尼，发售日本第一台晶体管收音机。",
+   "en": "Tokyo Tsūshin Kōgyō, later Sony, sells Japan’s first transistor radio."
+  }
+ ],
+ "word": {
+  "ja": "探偵小説",
+  "zh": "1946 年公布的当用汉字表没有“偵”字，报刊只好写成“探てい小説”。“推理小说”这个说法趁势传开，慢慢取代了旧名。这部辞典的书名留着旧名。",
+  "en": "The list of characters approved for general use in 1946 left out 偵, so newspapers had to print the word half in kana. A newer term, suiri shōsetsu, spread and slowly took its place. This dictionary keeps the old name."
+ },
+ "screen": [],
+ "places": [
+  {
+   "ja": "—",
+   "x": 0.0,
+   "y": 0.0,
+   "k": "none",
+   "pref": "—",
+   "zh": "这是一部辞典，没有舞台",
+   "en": "A dictionary has no setting"
+  }
+ ],
+ "author": {
+  "life": "1917–1999",
+  "zh": [
+   "本名中岛馨，生于鹿儿岛，东京帝国大学国文科毕业，做过中学教师，师从柳田国男与正宗白鸟。1947 年在《侦探新闻》上连载的推理小说史引起了乱步的注意。",
+   "此后半个世纪，他替日本推理小说编书目、写历史，当过日本推理作家协会理事长，也是这个奖任职最久的评委之一。"
+  ],
+  "en": [
+   "Born Kaoru Nakajima in Kagoshima, he read Japanese literature at Tokyo Imperial University, taught school, and studied under Kunio Yanagita and Hakuchō Masamune. A history of the genre he serialised in 1947 caught Rampo’s eye.",
+   "For the next half-century he was its bibliographer and historian. He chaired the Mystery Writers of Japan and was among this prize’s longest-serving judges."
+  ],
+  "after": [
+   {
+    "y": 1966,
+    "zh": "日本推理作家协会奖",
+    "en": "Mystery Writers of Japan Award"
+   },
+   {
+    "y": 1985,
+    "zh": "出任日本推理作家协会理事长",
+    "en": "President of the Mystery Writers of Japan"
+   }
+  ]
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20011",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第1回",
+   "http://www.mystery.or.jp/prize/detail/20011"
+  ],
+  [
+   "日文维基百科：中島河太郎",
+   "https://ja.wikipedia.org/wiki/中島河太郎"
+  ],
+  [
+   "日文维基百科：1955年",
+   "https://ja.wikipedia.org/wiki/1955年"
+  ]
+ ],
+ "born": {
+  "pref": "鹿児島県",
+  "ja": "鹿児島市",
+  "x": 130.55,
+  "y": 31.59
+ }
+}

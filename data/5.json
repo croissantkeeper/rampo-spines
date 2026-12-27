@@ -1,0 +1,120 @@
+{
+ "case": {
+  "zh": [
+   "大学生世良高行身边怪事不断：常吃的药里混进了毒药，一封信揭开他的身世并预言他的末路，父亲突然死去，遗嘱把全部财产留给他一个人。",
+   "为了找出凶手，他决定假装自杀，把所有相关的人聚到一处。"
+  ],
+  "en": [
+   "Strange things gather round the student Takayuki Sera. There is poison in his usual medicine. A letter reveals the secret of his birth and foretells his end. His father dies suddenly and leaves everything to him alone.",
+   "To find the killer he decides to stage his own suicide, and brings everyone concerned together."
+  ]
+ },
+ "path": [
+  {
+   "y": 1948,
+   "ja": "子りすちゃんとあかいてぶくろ",
+   "zh": "以本名出版童话集。",
+   "en": "A book of children’s stories, under her own name."
+  },
+  {
+   "y": 1959,
+   "ja": "危険な関係",
+   "win": true,
+   "zh": "第 5 回，获奖。",
+   "en": "The 5th prize."
+  }
+ ],
+ "year": [
+  {
+   "d": "3.17",
+   "ja": "週刊少年誌",
+   "zh": "《周刊少年 Magazine》与《周刊少年 Sunday》同日创刊。",
+   "en": "Two weekly boys’ magazines, Shōnen Magazine and Shōnen Sunday, launch on the same day."
+  },
+  {
+   "d": "4.10",
+   "ja": "皇太子ご成婚",
+   "zh": "皇太子明仁与正田美智子结婚，为看游行直播，许多人家买了第一台电视。",
+   "en": "Crown Prince Akihito marries Michiko Shōda, and many households buy their first television to watch the parade."
+  },
+  {
+   "d": "9.26",
+   "ja": "伊勢湾台風",
+   "zh": "伊势湾台风登陆，死亡与失踪者超过五千人。",
+   "en": "The Ise Bay typhoon comes ashore, leaving more than five thousand dead or missing."
+  }
+ ],
+ "word": {
+  "ja": "ドライ",
+  "zh": "五十年代的流行语，来自英语 dry。大人用它说年轻一代：算得清楚，不讲情面。与它相对的是“ウェット”。",
+  "en": "A vogue word of the 1950s, from English “dry”. Older people used it of the young, who seemed to calculate and feel no obligation. Its opposite was “wet”."
+ },
+ "screen": [],
+ "places": [
+  {
+   "ja": "京都",
+   "x": 135.768,
+   "y": 35.01,
+   "k": "book",
+   "pref": "京都府",
+   "zh": "原作 · 选评称赞书中的京都话",
+   "en": "Novel · the judges praised its Kyoto speech"
+  }
+ ],
+ "author": {
+  "life": "1922–2015",
+  "zh": [
+   "本名中岛光子，生于京都。1941 年以“京千铃”的艺名在宝冢歌剧团登台，战时退团，回京都市政府做职员，还出过童话集。",
+   "这部小说进入直木奖候选，是乱步奖获奖作里的第一部。后来转而写占卜书。"
+  ],
+  "en": [
+   "Born Mitsuko Nakajima in Kyoto. She went on stage with the Takarazuka Revue in 1941 as Kyō Chisuzu, left during the war, worked for the city of Kyoto, and published a book of children’s stories.",
+   "This novel was the first Rampo Prize winner to be shortlisted for the Naoki Prize. Later she turned to books on fortune-telling."
+  ],
+  "after": []
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20051",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『危険な関係』",
+   "o": "BOOK☆WALKER",
+   "u": "https://bookwalker.jp/de1a231b24-cf3a-4484-b845-1d90f67f787f/",
+   "zh": "日文原著，可试读电子版。",
+   "en": "The Japanese original as an e-book, with a sample."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第5回",
+   "http://www.mystery.or.jp/prize/detail/20051"
+  ],
+  [
+   "BOOK☆WALKER：危険な関係",
+   "https://bookwalker.jp/de1a231b24-cf3a-4484-b845-1d90f67f787f/"
+  ],
+  [
+   "日文维基百科：危険な関係",
+   "https://ja.wikipedia.org/wiki/危険な関係"
+  ],
+  [
+   "日文维基百科：新章文子",
+   "https://ja.wikipedia.org/wiki/新章文子"
+  ],
+  [
+   "日文维基百科：1959年",
+   "https://ja.wikipedia.org/wiki/1959年"
+  ]
+ ],
+ "born": {
+  "pref": "京都府",
+  "ja": "京都",
+  "x": 135.76,
+  "y": 35.03
+ }
+}

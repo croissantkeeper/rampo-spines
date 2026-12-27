@@ -1,0 +1,141 @@
+{
+ "case": {
+  "zh": [
+   "学生兄妹雄太郎和悦子租下一家私人医院的空病房，悦子顺便教院长的小女儿弹钢琴。刚搬进来，一个住院病人和院长家的老太太就先后不见了。",
+   "第二天，老太太死在院子的防空壕里。知道经过的，似乎只有一只猫。"
+  ],
+  "en": [
+   "Yūtarō and Etsuko, a student brother and sister, rent an empty sickroom in a private hospital, where Etsuko will teach the doctor’s youngest daughter the piano. They have barely moved in when a patient and the family’s grandmother both go missing.",
+   "Next day the old woman is found dead in the air-raid shelter in the garden. The only one who seems to know what happened is a cat."
+  ]
+ },
+ "path": [
+  {
+   "y": 1954,
+   "ja": "白い雲、黒い雲",
+   "zh": "以本名大井三重子写童话，入选《儿童俱乐部》征文。",
+   "en": "A children’s story, under her own name Mieko Ōi, is chosen in a magazine competition."
+  },
+  {
+   "y": 1957,
+   "ja": "河出書房",
+   "zh": "《只有猫知道》在河出书房的长篇征文里得了第一，出版社却在公布前倒闭。",
+   "en": "The Cat Knew comes first in a contest run by the publisher Kawade, which collapses before the result is announced."
+  },
+  {
+   "y": 1957,
+   "ja": "猫は知っていた",
+   "zh": "经乱步劝说，稿子转投刚改为公开征稿的乱步奖。五位评委一致通过。",
+   "en": "At Rampo’s urging the manuscript goes to his prize, newly opened to submissions. All five judges agree.",
+   "win": true
+  }
+ ],
+ "year": [
+  {
+   "d": "3.6",
+   "ja": "週刊女性",
+   "zh": "日本第一本女性周刊创刊，出版者正是河出书房，后来转给了主妇与生活社。",
+   "en": "Japan’s first weekly magazine for women appears. Its publisher is Kawade, the same house that would fail to print this novel."
+  },
+  {
+   "d": "8.27",
+   "ja": "原子の火",
+   "zh": "茨城县东海村的研究用反应堆达到临界，报纸说日本点燃了“原子之火”。",
+   "en": "A research reactor at Tōkai, Ibaraki, goes critical. Japan has lit its “atomic fire”."
+  },
+  {
+   "d": "9.28",
+   "ja": "贈賞式",
+   "zh": "颁奖式在日活国际会馆举行。仁木由哥哥陪着出席，从乱步手里接过福尔摩斯铜像。",
+   "en": "The prize is presented at the Nikkatsu International Building. Niki comes with her brother and receives the bronze Sherlock Holmes from Rampo."
+  }
+ ],
+ "word": {
+  "ja": "防空壕",
+  "zh": "空袭时躲避用的地洞。战时许多人家在自家院里挖过一个，战后十二年还没有填平，小说便把它放进了平静的医院后院。",
+  "en": "A pit to shelter in during air raids. Many households dug one in the garden during the war. Twelve years after it ended, this one is still there behind a quiet hospital."
+ },
+ "screen": [
+  {
+   "date": "1958.5.7",
+   "net": "大映",
+   "ja": "猫は知っていた",
+   "zh": "电影，85 分钟。导演岛耕二，编剧高岩肇。饰演悦子的新人鹤田和子因此改了艺名，叫仁木多鹤子。",
+   "en": "A film of 85 minutes, directed by Kōji Shima from a script by Hajime Takaiwa. The newcomer who played Etsuko, Kazuko Tsuruta, took the name Tazuko Niki from the part."
+  },
+  {
+   "date": "1973.2.26",
+   "net": "フジテレビ",
+   "ja": "恐怖劇場アンバランス 第8話",
+   "zh": "圆谷制作公司拍的一集，岛香织饰悦子，水木襄饰雄太郎。没有搭景：医院借用圆谷的办公楼，储藏室是怪兽仓库的一角。",
+   "en": "An episode by Tsuburaya Productions, with Kaori Shima as Etsuko and Jō Mizuki as Yūtarō. No sets were built. The hospital is the company’s own offices, and the storeroom is a corner of its monster warehouse."
+  }
+ ],
+ "places": [],
+ "author": {
+  "life": "1928–1986",
+  "zh": [
+   "本名大井三重子，生于东京。四岁患胸椎结核，双腿不能行走，没有上过学，在病床上自学。获奖时她几乎从不出门。",
+   "获奖第二年，她做了五次手术，能坐上轮椅。她被称作“日本的克里斯蒂”，自己却更喜欢冷硬派，写过私家侦探三影润。战争夺走了她的一个哥哥，她后来发起“篝火会”，让失去哥哥的妹妹们写下回忆。"
+  ],
+  "en": [
+   "Born Mieko Ōi in Tokyo. Tuberculosis of the spine took the use of her legs at four. She never went to school and taught herself in bed. When she won the prize she hardly ever left the house.",
+   "A year later, after five operations, she could sit in a wheelchair. They called her Japan’s Christie, though she preferred hard-boiled fiction and created a private eye, Jun Mikage. The war had killed one of her brothers, and she later founded the Kagaribi circle, where sisters wrote about the brothers they had lost."
+  ],
+  "after": [
+   {
+    "y": 1981,
+    "zh": "日本推理作家协会奖短篇部门，《红猫》",
+    "en": "Mystery Writers of Japan Award for a short story, “The Red Cat”"
+   }
+  ]
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20031",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『猫は知っていた 仁木兄妹の事件簿』",
+   "o": "ポプラ社",
+   "u": "https://www.poplar.co.jp/book/search/result/archive/8111077.html",
+   "zh": "日文原著文库版，大矢博子解说。",
+   "en": "The Japanese original in paperback, with an afterword by Hiroko Ōya."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第3回",
+   "http://www.mystery.or.jp/prize/detail/20031"
+  ],
+  [
+   "日文维基百科：猫は知っていた",
+   "https://ja.wikipedia.org/wiki/猫は知っていた"
+  ],
+  [
+   "日文维基百科：仁木悦子",
+   "https://ja.wikipedia.org/wiki/仁木悦子"
+  ],
+  [
+   "日文维基百科：1957年",
+   "https://ja.wikipedia.org/wiki/1957年"
+  ],
+  [
+   "日文维基百科：防空壕",
+   "https://ja.wikipedia.org/wiki/防空壕"
+  ],
+  [
+   "映画.com：猫は知っていた",
+   "https://eiga.com/movie/72864/"
+  ]
+ ],
+ "born": {
+  "pref": "東京都",
+  "ja": "渋谷",
+  "x": 139.7,
+  "y": 35.66
+ }
+}

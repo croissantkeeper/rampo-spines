@@ -1,0 +1,114 @@
+{
+ "case": {
+  "zh": [
+   "幕末。只喜欢漂亮石头的姑娘伊佐，等来了父亲的死讯。老实的锯木匠父亲身上，竟带着横滨游廓岛一名游女的名牌，还背着杀人的嫌疑。",
+   "她扮作洋人的妾进岛去查，遇见了绰号“杀游女的人”的英国海军军官梅森。"
+  ],
+  "en": [
+   "The last years of the shogunate. Isa, who cares only for beautiful stones, is told that her father is dead. On the body of this honest sawyer was the tag of a courtesan of Brothel Island in Yokohama, and he is accused of murder.",
+   "She goes to the island as a foreigner’s mistress to learn the truth, and meets Mason, a British naval officer whom they call the killer of courtesans."
+  ]
+ },
+ "path": [
+  {
+   "y": 2020,
+   "ja": "JUNK",
+   "zh": "以东座莉一之名出道，写轻小说。",
+   "en": "Her debut, a light novel, as Riichi Tōza."
+  },
+  {
+   "y": 2024,
+   "ja": "遊廓島心中譚",
+   "win": true,
+   "zh": "第 70 回，与日野瑛太郎的《假肌肉》同时获奖。",
+   "en": "The 70th prize, shared with Fake Muscle by Eitarō Hino."
+  }
+ ],
+ "year": [
+  {
+   "d": "1.1",
+   "ja": "能登半島地震",
+   "zh": "元旦傍晚，能登半岛发生大地震。",
+   "en": "A major earthquake strikes the Noto Peninsula on New Year’s Day."
+  },
+  {
+   "d": "5.9",
+   "ja": "選考会",
+   "zh": "从 395 篇应征作品中，评委从 6 部入围作品里选出两部。",
+   "en": "From 395 entries and a shortlist of six, the judges choose two."
+  },
+  {
+   "d": "7.3",
+   "ja": "新紙幣",
+   "zh": "涩泽荣一、津田梅子、北里柴三郎登上新版纸币。",
+   "en": "New banknotes carry Shibusawa Eiichi, Tsuda Umeko and Kitasato Shibasaburō."
+  }
+ ],
+ "word": {
+  "ja": "港崎遊廓",
+  "zh": "1859 年横滨开港，幕府在填平的沼泽上造了一座游廓，四面是水，一座桥出入，专门接待外国人。1866 年烧毁，旧址就是今天的横滨公园。",
+  "en": "When Yokohama opened in 1859 the shogunate built a licensed quarter on a filled-in marsh, ringed with water and reached by one bridge, partly for foreigners. It burned down in 1866. Yokohama Park stands there now."
+ },
+ "screen": [],
+ "places": [
+  {
+   "ja": "港崎遊廓",
+   "x": 139.641,
+   "y": 35.443,
+   "k": "book",
+   "pref": "神奈川県",
+   "zh": "原作 · 今天的横滨公园",
+   "en": "Novel · now Yokohama Park"
+  }
+ ],
+ "author": {
+  "life": "1993–",
+  "zh": [
+   "生于东京，学习院大学法学部毕业，公司职员。2020 年以东座莉一之名出过轻小说，获奖后改了名字。"
+  ],
+  "en": [
+   "Born in Tokyo, she read law at Gakushūin and works for a company. She had published a light novel in 2020 as Riichi Tōza, and changed her name on winning."
+  ],
+  "after": []
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20701",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『遊廓島心中譚』",
+   "o": "BOOK☆WALKER",
+   "u": "https://bookwalker.jp/de2d8e76e5-df25-4a67-a5cc-e240b17e1135/",
+   "zh": "日文原著，可试读电子版。",
+   "en": "The Japanese original as an e-book, with a sample."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第70回",
+   "http://www.mystery.or.jp/prize/detail/20701"
+  ],
+  [
+   "BOOK☆WALKER：遊廓島心中譚",
+   "https://bookwalker.jp/de2d8e76e5-df25-4a67-a5cc-e240b17e1135/"
+  ],
+  [
+   "日文维基百科：霜月流",
+   "https://ja.wikipedia.org/wiki/霜月流"
+  ],
+  [
+   "日文维基百科：2024年の日本",
+   "https://ja.wikipedia.org/wiki/2024年の日本"
+  ]
+ ],
+ "born": {
+  "pref": "東京都",
+  "ja": "東京",
+  "x": 139.75,
+  "y": 35.69
+ }
+}

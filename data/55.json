@@ -1,0 +1,119 @@
+{
+ "case": {
+  "zh": [
+   "市原的交通监狱，关的都是开车肇事的人。一天，一个犯人死在上锁的房间里，遗体摆着“向前看齐”的姿势，另一个犯人不见了。",
+   "监狱里的密室，牵出了外面的世界：保险、警察，还有安昙野的一桩政治丑闻。"
+  ],
+  "en": [
+   "The traffic prison at Ichihara holds people convicted of driving offences. One day a prisoner is dead in a locked room, his arms stretched out in the drill position “dress forward”, and another prisoner is gone.",
+   "The locked room inside opens on the world outside: insurance, the police, and a political scandal in Azumino."
+  ]
+ },
+ "path": [
+  {
+   "y": 2009,
+   "ja": "プリズン・トリック",
+   "win": true,
+   "zh": "第 55 回，获奖。",
+   "en": "The 55th prize."
+  }
+ ],
+ "year": [
+  {
+   "d": "5.15",
+   "ja": "選考会",
+   "zh": "从 398 篇应征作品中，评委从 5 部入围作品里选出一部。",
+   "en": "From 398 entries and a shortlist of five, the judges choose one."
+  },
+  {
+   "d": "5.21",
+   "ja": "裁判員制度",
+   "zh": "裁判员制度施行，市民开始参与刑事审判。评选会就在六天前。",
+   "en": "The lay judge system comes into force and citizens begin to sit on criminal trials, six days after the judges of this prize met."
+  },
+  {
+   "d": "8.30",
+   "ja": "政権交代",
+   "zh": "众议院选举民主党大胜，自民党下野。",
+   "en": "The Democratic Party wins the general election by a landslide and the LDP loses power."
+  }
+ ],
+ "word": {
+  "ja": "交通刑務所",
+  "zh": "汽车普及的六十年代，因交通事故入狱的人猛增，于是有了专门的监狱。千叶县的市原监狱 1969 年设立，管理宽松，犯人大多从前只是普通的司机。",
+  "en": "As cars spread in the 1960s so did prison terms for accidents, and special prisons were set up. Ichihara in Chiba opened in 1969. The regime is light, and most of those inside had been ordinary drivers."
+ },
+ "screen": [],
+ "places": [
+  {
+   "ja": "市原",
+   "x": 140.12,
+   "y": 35.45,
+   "k": "book",
+   "pref": "千葉県",
+   "zh": "原作 · 交通监狱",
+   "en": "Novel · the traffic prison"
+  },
+  {
+   "ja": "安曇野",
+   "x": 137.9,
+   "y": 36.3,
+   "k": "book",
+   "pref": "長野県",
+   "zh": "原作 · 案件延伸到这里",
+   "en": "Novel · where the case leads"
+  }
+ ],
+ "author": {
+  "life": "1966–",
+  "zh": [
+   "生于长野县明科，即今天的安昙野市。早稻田大学毕业后做过广告和乡土史出版，应征时在保险公司上班。",
+   "2007 年看了电视剧《点与线》才动笔，第一部小说就获奖。后来当过安昙野市议会议员。"
+  ],
+  "en": [
+   "Born in Akashina, now part of Azumino in Nagano. After Waseda he worked in advertising and local-history publishing, and was with an insurance company when he entered.",
+   "A television version of Points and Lines in 2007 set him writing, and his first novel won. He later sat on the Azumino city council."
+  ],
+  "after": []
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20551",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『プリズン・トリック』",
+   "o": "BOOK☆WALKER",
+   "u": "https://bookwalker.jp/dedb53ab0b-dc3d-4ec9-afbd-67a74c314c20/",
+   "zh": "日文原著，可试读电子版。",
+   "en": "The Japanese original as an e-book, with a sample."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第55回",
+   "http://www.mystery.or.jp/prize/detail/20551"
+  ],
+  [
+   "BOOK☆WALKER：プリズン・トリック",
+   "https://bookwalker.jp/dedb53ab0b-dc3d-4ec9-afbd-67a74c314c20/"
+  ],
+  [
+   "日文维基百科：遠藤武文",
+   "https://ja.wikipedia.org/wiki/遠藤武文"
+  ],
+  [
+   "日文维基百科：2009年の日本",
+   "https://ja.wikipedia.org/wiki/2009年の日本"
+  ]
+ ],
+ "born": {
+  "pref": "長野県",
+  "ja": "安曇野・明科",
+  "x": 137.93,
+  "y": 36.35
+ }
+}

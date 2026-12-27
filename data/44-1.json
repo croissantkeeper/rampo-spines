@@ -1,0 +1,127 @@
+{
+ "case": {
+  "zh": [
+   "平贯太郎曾是自卫队最好的直升机驾驶员，如今在街头劝年轻人入伍，日子过得窝囊。他偶然救下一个人，竟是从前的恩人。",
+   "恩人正被人追赶。追的人在找代号“12”的黑客，他以一己之力，让美军海兵队撤出了冲绳。"
+  ],
+  "en": [
+   "Kantarō Taira, once the best helicopter pilot in the Self-Defense Forces, now stands in the street asking boys to enlist, and does it badly. By chance he saves a man, and it is someone to whom he once owed everything.",
+   "The man is being hunted. The hunters want “12”, a hacker who by himself has driven the US Marines out of Okinawa."
+  ]
+ },
+ "path": [
+  {
+   "y": 1997,
+   "ja": "川の深さは",
+   "zh": "第 43 回入围，落选。",
+   "en": "Shortlisted for the 43rd prize, and loses."
+  },
+  {
+   "y": 1998,
+   "ja": "12〈twelve Y.O〉",
+   "win": true,
+   "zh": "第 44 回，与池井户润的《无尽之底》同时获奖。",
+   "en": "The 44th prize, shared with The Bottomless Depths by Jun Ikeido."
+  }
+ ],
+ "year": [
+  {
+   "d": "2.7",
+   "ja": "長野オリンピック",
+   "zh": "长野冬奥会开幕。",
+   "en": "The Winter Olympics open in Nagano."
+  },
+  {
+   "d": "6.23",
+   "ja": "選考会",
+   "zh": "从 299 篇应征作品中，评委从 5 部入围作品里选出两部。",
+   "en": "From 299 entries and a shortlist of five, the judges choose two."
+  },
+  {
+   "d": "8.31",
+   "ja": "テポドン",
+   "zh": "朝鲜发射的火箭飞越日本上空，落入太平洋。",
+   "en": "A North Korean rocket passes over Japan and falls into the Pacific."
+  }
+ ],
+ "word": {
+  "ja": "地連",
+  "zh": "自卫队地方联络部。负责招募的“广报官”要在车站和街头跟年轻人搭话，完成名额。小说的主角就干这个。",
+  "en": "The Self-Defense Forces’ provincial liaison office. Its recruiters hung about stations and streets, chatting to the young and filling quotas. That is the hero’s job."
+ },
+ "screen": [],
+ "places": [
+  {
+   "ja": "沖縄",
+   "x": 127.8,
+   "y": 26.35,
+   "k": "book",
+   "pref": "沖縄県",
+   "zh": "原作 · 美军撤出后的岛",
+   "en": "Novel · the island after the Marines have gone"
+  }
+ ],
+ "author": {
+  "life": "1968–",
+  "zh": [
+   "生于东京墨田，大学中途退学，当警卫时因为太闲而写起小说。前一年的《河有多深》落选，却在评委间引起轰动。",
+   "获奖作是那部落选作的续篇。后来的《亡国的伊吉斯》《终战的罗蕾莱》都拍成了电影，他也参与《机动战士高达 UC》。"
+  ],
+  "en": [
+   "Born in Sumida, Tokyo, he left university and began writing out of boredom as a security guard. Kawa no Fukasa wa lost the year before, but it had the judges talking.",
+   "The winner is a sequel to the loser. Aegis and Lorelei, which came later, were both filmed, and he went on to write Gundam Unicorn."
+  ],
+  "after": [
+   {
+    "y": 2000,
+    "zh": "日本推理作家协会奖（《亡国的伊吉斯》）",
+    "en": "Mystery Writers of Japan Award, for Aegis"
+   },
+   {
+    "y": 2003,
+    "zh": "吉川英治文学新人奖",
+    "en": "Yoshikawa Eiji Prize for New Writers"
+   }
+  ]
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20441",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『12〈twelve Y.O〉』",
+   "o": "BOOK☆WALKER",
+   "u": "https://bookwalker.jp/de054418bb-d5a4-47a6-82af-2e2e35737efd/",
+   "zh": "日文原著，可试读电子版。",
+   "en": "The Japanese original as an e-book, with a sample."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第44回",
+   "http://www.mystery.or.jp/prize/detail/20441"
+  ],
+  [
+   "BOOK☆WALKER：12〈twelve Y.O〉",
+   "https://bookwalker.jp/de054418bb-d5a4-47a6-82af-2e2e35737efd/"
+  ],
+  [
+   "日文维基百科：福井晴敏",
+   "https://ja.wikipedia.org/wiki/福井晴敏"
+  ],
+  [
+   "日文维基百科：1998年の日本",
+   "https://ja.wikipedia.org/wiki/1998年の日本"
+  ]
+ ],
+ "born": {
+  "pref": "東京都",
+  "ja": "墨田",
+  "x": 139.8,
+  "y": 35.71
+ }
+}

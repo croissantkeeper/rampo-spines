@@ -1,0 +1,116 @@
+{
+ "case": {
+  "zh": [
+   "1941 年 12 月 8 日，太平洋战争打响的当天，日军闯进北京的一所医学研究机构，要接收北京人的头盖骨化石。保险柜打开，里面已经空了。",
+   "日本军队、国民党、共产党，各方都在找那只箱子。"
+  ],
+  "en": [
+   "On 8 December 1941, the day the Pacific War begins, Japanese troops enter a medical institute in Beijing to seize the fossil skulls of Peking Man. The safe is opened. It is already empty.",
+   "The Japanese army, the Nationalists and the Communists all go looking for the missing case."
+  ]
+ },
+ "path": [
+  {
+   "y": 1976,
+   "ja": "五十万年の死角",
+   "win": true,
+   "zh": "第 22 回，获奖。",
+   "en": "The 22nd prize."
+  }
+ ],
+ "year": [
+  {
+   "d": "2月",
+   "ja": "ロッキード事件",
+   "zh": "洛克希德公司行贿丑闻在美国曝光，日本政坛震动。",
+   "en": "The Lockheed bribery scandal breaks in the United States and shakes Japanese politics."
+  },
+  {
+   "d": "6.30",
+   "ja": "選考会",
+   "zh": "从 162 篇应征作品中，评委从 5 部入围作品里选出一部。",
+   "en": "From 162 entries and a shortlist of five, the judges choose one."
+  },
+  {
+   "d": "7.27",
+   "ja": "田中前首相逮捕",
+   "zh": "前首相田中角荣因此案被捕。",
+   "en": "Former prime minister Kakuei Tanaka is arrested over it."
+  }
+ ],
+ "word": {
+  "ja": "北京原人",
+  "zh": "二十年代起在周口店出土的古人类化石，战前由北京协和医学院保管，1941 年运往美国途中失踪，至今没有找到。历史自己留下的一个谜。",
+  "en": "Fossils of early humans dug up at Zhoukoudian from the 1920s and kept at the Peking Union Medical College. They vanished in 1941 on the way to the United States and have never been found. History left this mystery by itself."
+ },
+ "screen": [],
+ "places": [
+  {
+   "ja": "北京",
+   "x": 116.41,
+   "y": 39.91,
+   "k": "book",
+   "pref": "海外",
+   "zh": "原作 · 化石失踪的地方",
+   "en": "Novel · where the fossils disappear"
+  }
+ ],
+ "author": {
+  "life": "1936–2004",
+  "zh": [
+   "生于爱媛县松山，东京外国语大学中文科毕业。《朝日新闻》记者，跑过印度支那，当过上海支局长。",
+   "写中国的谍报与历史，也是日本冒险作家俱乐部的发起人之一。"
+  ],
+  "en": [
+   "Born in Matsuyama, he studied Chinese at the Tokyo University of Foreign Studies. As an Asahi reporter he covered Indochina and headed the Shanghai bureau.",
+   "He wrote of spies and of history in China, and helped found the Japan Adventure Writers’ Club."
+  ],
+  "after": [
+   {
+    "y": 1984,
+    "zh": "日本推理作家协会奖",
+    "en": "Mystery Writers of Japan Award"
+   }
+  ]
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20221",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『五十万年の死角』",
+   "o": "BOOK☆WALKER",
+   "u": "https://bookwalker.jp/de603a6b80-7a8b-4a9e-bfe7-f7b5076459e5/",
+   "zh": "日文原著，可试读电子版。",
+   "en": "The Japanese original as an e-book, with a sample."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第22回",
+   "http://www.mystery.or.jp/prize/detail/20221"
+  ],
+  [
+   "BOOK☆WALKER：五十万年の死角",
+   "https://bookwalker.jp/de603a6b80-7a8b-4a9e-bfe7-f7b5076459e5/"
+  ],
+  [
+   "日文维基百科：伴野朗",
+   "https://ja.wikipedia.org/wiki/伴野朗"
+  ],
+  [
+   "日文维基百科：1976年の日本",
+   "https://ja.wikipedia.org/wiki/1976年の日本"
+  ]
+ ],
+ "born": {
+  "pref": "愛媛県",
+  "ja": "松山",
+  "x": 132.77,
+  "y": 33.84
+ }
+}

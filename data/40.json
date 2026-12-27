@@ -1,0 +1,110 @@
+{
+ "case": {
+  "zh": [
+   "横滨的高级住宅区里，一位大律师遭人残忍杀害。横滨地检的年轻检察官岩崎纪美子接手，发现检察厅和律师协会都不希望她查得太深。",
+   "写这本书的人就在横滨当律师。"
+  ],
+  "en": [
+   "In a wealthy quarter of Yokohama a powerful lawyer is savagely murdered. Kimiko Iwasaki, a young prosecutor, takes the case, and finds that neither her own office nor the bar association wants her to go too far.",
+   "The man who wrote it was practising law in Yokohama."
+  ]
+ },
+ "path": [
+  {
+   "y": 1994,
+   "ja": "検察捜査",
+   "win": true,
+   "zh": "第 40 回，获奖。",
+   "en": "The 40th prize."
+  }
+ ],
+ "year": [
+  {
+   "d": "6.27",
+   "ja": "松本サリン事件",
+   "zh": "长野县松本市有人释放沙林毒气，造成多人死伤。最先报案的居民一度被当成嫌疑人。",
+   "en": "Sarin is released in Matsumoto, Nagano, killing and injuring many. The resident who raised the alarm is for a time treated as a suspect."
+  },
+  {
+   "d": "6.28",
+   "ja": "選考会",
+   "zh": "从 296 篇应征作品中，评委从 5 部入围作品里选出一部。",
+   "en": "From 296 entries and a shortlist of five, the judges choose one."
+  },
+  {
+   "d": "9.4",
+   "ja": "関西国際空港",
+   "zh": "关西国际机场在大阪湾的人工岛上启用。",
+   "en": "Kansai International Airport opens on an artificial island in Osaka Bay."
+  }
+ ],
+ "word": {
+  "ja": "ヤメ検",
+  "zh": "辞去检察官、改当律师的人。他们熟悉检方的做法，也有旧日同事，大案的辩护席上常能见到。法庭两边坐着的，可能是从前的同僚。",
+  "en": "A prosecutor who has resigned and turned defence lawyer. They know how the prosecution works and have old colleagues there, and are often seen in big cases. The two sides of a courtroom may once have shared an office."
+ },
+ "screen": [],
+ "places": [
+  {
+   "ja": "横浜",
+   "x": 139.642,
+   "y": 35.448,
+   "k": "book",
+   "pref": "神奈川県",
+   "zh": "原作 · 横滨地检",
+   "en": "Novel · the Yokohama prosecutors’ office"
+  }
+ ],
+ "author": {
+  "life": "1955–",
+  "zh": [
+   "生于茨城县下馆，早稻田大学毕业，1985 年通过司法考试，在横滨开业。作品以法律悬疑为主，也为漫画写原作。",
+   "长期参与援助犯罪被害人的工作。"
+  ],
+  "en": [
+   "Born in Shimodate, Ibaraki, he went to Waseda, passed the bar in 1985 and set up practice in Yokohama. He writes legal suspense, and stories for manga.",
+   "He has long worked on behalf of the victims of crime."
+  ],
+  "after": []
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20401",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『検察捜査』",
+   "o": "講談社",
+   "u": "https://www.kodansha.co.jp/book/products/0000212152",
+   "zh": "日文原著的出版社页面。",
+   "en": "The publisher’s page for the Japanese original."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第40回",
+   "http://www.mystery.or.jp/prize/detail/20401"
+  ],
+  [
+   "講談社：検察捜査",
+   "https://www.kodansha.co.jp/book/products/0000212152"
+  ],
+  [
+   "日文维基百科：中嶋博行",
+   "https://ja.wikipedia.org/wiki/中嶋博行"
+  ],
+  [
+   "日文维基百科：1994年の日本",
+   "https://ja.wikipedia.org/wiki/1994年の日本"
+  ]
+ ],
+ "born": {
+  "pref": "茨城県",
+  "ja": "下館",
+  "x": 139.98,
+  "y": 36.3
+ }
+}

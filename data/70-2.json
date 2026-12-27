@@ -1,0 +1,128 @@
+{
+ "case": {
+  "zh": [
+   "偶像大峰飒太只练了三个月，就在健美比赛里拿到名次。网上都说那是假肌肉，是用了药。他一笑置之，还在六本木开了健身房。",
+   "周刊的新人记者松村奉命去当会员，想办法弄到他的尿样。一个文弱的年轻人，不得不认真地练起了肌肉。"
+  ],
+  "en": [
+   "The pop idol Sōta Ōmine trains for three months and places in a bodybuilding contest. Online they call it fake muscle, made with drugs. He laughs it off and opens a gym in Roppongi.",
+   "A new reporter on a weekly is sent to join, and to get a sample for testing. The unathletic young man finds that he has to train in earnest."
+  ]
+ },
+ "path": [
+  {
+   "y": 2021,
+   "ja": "キッドナップ・ショウ",
+   "zh": "第 67 回入围，落选。",
+   "en": "Shortlisted for the 67th prize, and loses."
+  },
+  {
+   "y": 2022,
+   "ja": "二〇四五年",
+   "zh": "第 68 回入围，落选。",
+   "en": "Shortlisted for the 68th prize, and loses."
+  },
+  {
+   "y": 2023,
+   "ja": "籠城オンエア",
+   "zh": "第 69 回入围，落选。",
+   "en": "Shortlisted for the 69th prize, and loses."
+  },
+  {
+   "y": 2024,
+   "ja": "フェイク・マッスル",
+   "win": true,
+   "zh": "第 70 回，与霜月流的《游廓岛殉情谭》同时获奖。",
+   "en": "The 70th prize, shared with A Tale of Love Suicide on Brothel Island by Ryū Shimotsuki."
+  }
+ ],
+ "year": [
+  {
+   "d": "1.1",
+   "ja": "能登半島地震",
+   "zh": "元旦傍晚，能登半岛发生大地震。",
+   "en": "A major earthquake strikes the Noto Peninsula on New Year’s Day."
+  },
+  {
+   "d": "5.9",
+   "ja": "選考会",
+   "zh": "从 395 篇应征作品中，评委从 6 部入围作品里选出两部。",
+   "en": "From 395 entries and a shortlist of six, the judges choose two."
+  },
+  {
+   "d": "7.3",
+   "ja": "新紙幣",
+   "zh": "涩泽荣一、津田梅子、北里柴三郎登上新版纸币。",
+   "en": "New banknotes carry Shibusawa Eiichi, Tsuda Umeko and Kitasato Shibasaburō."
+  }
+ ],
+ "word": {
+  "ja": "ナチュラル",
+  "zh": "健美圈里指不用药物练出来的身体。能不能相信自己看见的东西，是这句话背后的问题，也是推理小说的老问题。",
+  "en": "Among bodybuilders, a physique made without drugs. Behind the word is the question whether you can believe your eyes, which is an old one in detective fiction."
+ },
+ "screen": [],
+ "places": [
+  {
+   "ja": "六本木",
+   "x": 139.731,
+   "y": 35.663,
+   "k": "book",
+   "pref": "東京都",
+   "zh": "原作 · 大峰开的健身房",
+   "en": "Novel · the idol’s gym"
+  }
+ ],
+ "author": {
+  "life": "1985–",
+  "zh": [
+   "生于茨城县，东京大学工学部硕士毕业。写过一个抱怨上班的博客，大受欢迎，由此出书、自立。",
+   "连续三年落选，第四年获奖。连续四年进入最终评选，在乱步奖历史上是第一次。"
+  ],
+  "en": [
+   "Born in Ibaraki, he took a master’s degree in engineering at the University of Tokyo. A blog about the misery of office life was a hit, and led to books and to freedom.",
+   "He lost three years in a row and won in the fourth. No one had reached the final round four years running before."
+  ],
+  "after": []
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20701",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『フェイク・マッスル』",
+   "o": "BOOK☆WALKER",
+   "u": "https://bookwalker.jp/de0a9157ae-07ea-4801-b998-b60d5afc8cdc/",
+   "zh": "日文原著，可试读电子版。",
+   "en": "The Japanese original as an e-book, with a sample."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第70回",
+   "http://www.mystery.or.jp/prize/detail/20701"
+  ],
+  [
+   "BOOK☆WALKER：フェイク・マッスル",
+   "https://bookwalker.jp/de0a9157ae-07ea-4801-b998-b60d5afc8cdc/"
+  ],
+  [
+   "日文维基百科：日野瑛太郎",
+   "https://ja.wikipedia.org/wiki/日野瑛太郎"
+  ],
+  [
+   "日文维基百科：2024年の日本",
+   "https://ja.wikipedia.org/wiki/2024年の日本"
+  ]
+ ],
+ "born": {
+  "pref": "茨城県",
+  "ja": "茨城県",
+  "x": 140.35,
+  "y": 36.35
+ }
+}

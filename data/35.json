@@ -1,0 +1,116 @@
+{
+ "case": {
+  "zh": [
+   "昭和十二年的浅草。喜剧之王榎本健一，人称“榎健”，正红得发紫。剧团里却接连死人，而嫌疑落到了他自己头上。",
+   "真名实姓的艺人们在后台进进出出，战争的脚步声也越来越近。"
+  ],
+  "en": [
+   "Asakusa in the 1930s. The king of comedy Ken’ichi Enomoto, “Enoken” to all, is at the height of his fame. Then people around his troupe begin to die, and suspicion falls on Enoken himself.",
+   "Entertainers with their real names go in and out of the dressing rooms, and the sound of war comes nearer."
+  ]
+ },
+ "path": [
+  {
+   "y": 1966,
+   "ja": "ものを言う犬",
+   "zh": "获 NHK 剧本征集佳作，次年起走上编剧之路。",
+   "en": "Commended in NHK’s script contest, the start of his life as a writer."
+  },
+  {
+   "y": 1989,
+   "ja": "浅草エノケン一座の嵐",
+   "win": true,
+   "zh": "第 35 回，获奖。",
+   "en": "The 35th prize."
+  }
+ ],
+ "year": [
+  {
+   "d": "1.7",
+   "ja": "昭和の終わり",
+   "zh": "昭和天皇去世，次日改元平成。",
+   "en": "Emperor Shōwa dies. The next day the Heisei era begins."
+  },
+  {
+   "d": "4.1",
+   "ja": "消費税 3%",
+   "zh": "日本第一次征收消费税。",
+   "en": "Japan’s first consumption tax, at three per cent."
+  },
+  {
+   "d": "6.29",
+   "ja": "選考会",
+   "zh": "从 287 篇应征作品中，评委从 4 部入围作品里选出一部。",
+   "en": "From 287 entries and a shortlist of four, the judges choose one."
+  }
+ ],
+ "word": {
+  "ja": "エノケン",
+  "zh": "榎本健一，1904 年生，在浅草的轻喜剧团“Casino Folies”成名，后来自组剧团，歌、舞、翻跟头样样都来，被称为“日本的喜剧之王”。",
+  "en": "Ken’ichi Enomoto, born in 1904, made his name in Asakusa with the Casino Folies revue and then led his own troupe. Singer, dancer and acrobat, he was called Japan’s king of comedy."
+ },
+ "screen": [],
+ "places": [
+  {
+   "ja": "浅草",
+   "x": 139.793,
+   "y": 35.713,
+   "k": "book",
+   "pref": "東京都",
+   "zh": "原作 · 六区的剧场",
+   "en": "Novel · the theatres of Rokku"
+  }
+ ],
+ "author": {
+  "life": "1941–",
+  "zh": [
+   "生于爱知县丰川，高中毕业后到东京，从东宝制片厂的美术助手做到编剧。《特搜最前线》一部剧就写了一百零九集。",
+   "四十七岁获奖。后来又写了声音小说游戏《弟切草》和《街》，另一代人是从那里认识他的。"
+  ],
+  "en": [
+   "Born in Toyokawa, he came to Tokyo after high school and rose from art assistant at Toho to scriptwriter. For one police series alone he wrote 109 episodes.",
+   "He won at forty-seven. Another generation knows him for the sound-novel games Otogirisō and Machi."
+  ],
+  "after": []
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20351",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『浅草エノケン一座の嵐』",
+   "o": "BOOK☆WALKER",
+   "u": "https://bookwalker.jp/de61d36b1e-eef5-4d81-a514-29536b11058b/",
+   "zh": "日文原著，可试读电子版。",
+   "en": "The Japanese original as an e-book, with a sample."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第35回",
+   "http://www.mystery.or.jp/prize/detail/20351"
+  ],
+  [
+   "BOOK☆WALKER：浅草エノケン一座の嵐",
+   "https://bookwalker.jp/de61d36b1e-eef5-4d81-a514-29536b11058b/"
+  ],
+  [
+   "日文维基百科：長坂秀佳",
+   "https://ja.wikipedia.org/wiki/長坂秀佳"
+  ],
+  [
+   "日文维基百科：1989年の日本",
+   "https://ja.wikipedia.org/wiki/1989年の日本"
+  ]
+ ],
+ "born": {
+  "pref": "愛知県",
+  "ja": "豊川",
+  "x": 137.38,
+  "y": 34.83
+ }
+}

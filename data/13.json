@@ -1,0 +1,116 @@
+{
+ "case": {
+  "zh": [
+   "明治二十一年的冬天，柏林。留学的青年军医森林太郎，也就是后来的森鸥外，正为一段恋情烦恼。伯爵的古城里发生了枪击，房门上着锁，雪地上没有脚印。",
+   "碰巧在场的还有铁血宰相俾斯麦。两个人各自推理，看谁先走到真相。"
+  ],
+  "en": [
+   "Berlin, the winter of 1888. The young army doctor Rintarō Mori, later the writer Ōgai, is troubled by a love affair. In a count’s old castle a man is shot behind a locked door, and the snow outside shows no footprints.",
+   "The Iron Chancellor, Bismarck, happens to be there too. The two of them reason side by side, to see who will reach the truth first."
+  ]
+ },
+ "path": [
+  {
+   "y": 1961,
+   "ja": "極東特派員",
+   "zh": "第一部小说出版。",
+   "en": "His first novel."
+  },
+  {
+   "y": 1967,
+   "ja": "伯林－一八八八年",
+   "win": true,
+   "zh": "第 13 回，获奖。",
+   "en": "The 13th prize."
+  }
+ ],
+ "year": [
+  {
+   "d": "4.15",
+   "ja": "美濃部都政",
+   "zh": "美浓部亮吉当选东京都知事，首都第一次有了革新派的长官。",
+   "en": "Ryōkichi Minobe is elected governor of Tokyo, the capital’s first from the left."
+  },
+  {
+   "d": "6.28",
+   "ja": "選考会",
+   "zh": "从 136 篇应征作品中，评委从 4 部入围作品里选出一部。",
+   "en": "From 136 entries and a shortlist of four, the judges choose one."
+  },
+  {
+   "d": "10.18",
+   "ja": "ツイッギー",
+   "zh": "模特崔姬到访日本，迷你裙大流行。",
+   "en": "The model Twiggy visits Japan and miniskirts sweep the country."
+  }
+ ],
+ "word": {
+  "ja": "洋行",
+  "zh": "明治时代说“出洋”。官费留学生带着国家的期待去欧洲，几年后回来主持医院、军队和大学。森鸥外 1884 年赴德，四年后回国，后来写了《舞姬》。",
+  "en": "“Going abroad”, in the language of Meiji. Students went to Europe at the state’s expense and with its hopes, and came back to run hospitals, armies and universities. Ōgai left for Germany in 1884, returned four years later, and wrote The Dancing Girl."
+ },
+ "screen": [],
+ "places": [
+  {
+   "ja": "ベルリン",
+   "x": 13.4,
+   "y": 52.52,
+   "k": "book",
+   "pref": "海外",
+   "zh": "原作 · 留学时代的森鸥外",
+   "en": "Novel · Mori Ōgai in his student years"
+  }
+ ],
+ "author": {
+  "life": "1934–",
+  "zh": [
+   "本名广江纯一。童年在满洲度过，1946 年回国，在青森长大，高中同学里有寺山修司。东京大学法学部毕业后，帮高木彬光查资料，由此走上写作。",
+   "笔名来自“源义经渡海成了成吉思汗”的传说：渡过大海的英雄。"
+  ],
+  "en": [
+   "Born Jun’ichi Hiroe. He spent his childhood in Manchuria, came back in 1946 and grew up in Aomori, where Shūji Terayama was a schoolmate. After law at the University of Tokyo he did research for the novelist Akimitsu Takagi, and so came to writing.",
+   "His pen name, “the hero who crossed the sea”, comes from the legend that Yoshitsune sailed away to become Genghis Khan."
+  ],
+  "after": []
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20131",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『伯林－一八八八年』",
+   "o": "講談社",
+   "u": "https://bookclub.kodansha.co.jp/product?item=0000198504",
+   "zh": "日文原著的出版社页面。",
+   "en": "The publisher’s page for the Japanese original."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第13回",
+   "http://www.mystery.or.jp/prize/detail/20131"
+  ],
+  [
+   "講談社：伯林－一八八八年",
+   "https://bookclub.kodansha.co.jp/product?item=0000198504"
+  ],
+  [
+   "日文维基百科：海渡英祐",
+   "https://ja.wikipedia.org/wiki/海渡英祐"
+  ],
+  [
+   "日文维基百科：1967年の日本",
+   "https://ja.wikipedia.org/wiki/1967年の日本"
+  ]
+ ],
+ "born": {
+  "pref": "東京都",
+  "ja": "目黒",
+  "x": 139.7,
+  "y": 35.64
+ }
+}

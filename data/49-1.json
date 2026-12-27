@@ -1,0 +1,112 @@
+{
+ "case": {
+  "zh": [
+   "职业摔角团体的总帅“大流士佐佐木”，比赛刚结束就死了。额头的伤口里有蛇毒，而几千名观众都在看着。",
+   "新人山田聪和同期的本庄想弄明白发生了什么。他们一边挨打一边学规矩，慢慢懂得这一行里有些话是不能说的。"
+  ],
+  "en": [
+   "Darius Sasaki, who runs a wrestling company, dies just after a match. There is snake venom in the cut on his forehead, and thousands were watching.",
+   "The rookie Satoshi Yamada and his friend Honjō want to know what happened. Taking their falls and learning the rules, they come to see that in this trade some things are not said."
+  ]
+ },
+ "path": [
+  {
+   "y": 2003,
+   "ja": "マッチメイク",
+   "win": true,
+   "zh": "第 49 回，与赤井三寻的《渐暗的夏天》同时获奖。",
+   "en": "The 49th prize, shared with The Darkening Summer by Mihiro Akai."
+  }
+ ],
+ "year": [
+  {
+   "d": "4.25",
+   "ja": "六本木ヒルズ",
+   "zh": "六本木新城开业。",
+   "en": "Roppongi Hills opens."
+  },
+  {
+   "d": "5.23",
+   "ja": "選考会",
+   "zh": "从 356 篇应征作品中，评委从 5 部入围作品里选出两部。",
+   "en": "From 356 entries and a shortlist of five, the judges choose two."
+  },
+  {
+   "d": "12.1",
+   "ja": "地上デジタル放送",
+   "zh": "东京、大阪、名古屋开始数字地面电视广播。",
+   "en": "Digital terrestrial television begins in Tokyo, Osaka and Nagoya."
+  }
+ ],
+ "word": {
+  "ja": "マッチメイク",
+  "zh": "编排对阵。谁和谁打，打成什么样子，由“对阵编排人”决定。综合格斗大热的 2003 年前后，摔角界正为“真打还是假打”的追问苦恼。",
+  "en": "Arranging the bouts. Who meets whom, and how it is to go, is the matchmaker’s business. Around 2003, with mixed martial arts at its height, pro wrestling was hard pressed by the question of what was real."
+ },
+ "screen": [],
+ "places": [
+  {
+   "ja": "新大阪プロレス",
+   "x": 135.5,
+   "y": 34.68,
+   "k": "fict",
+   "pref": "大阪府",
+   "zh": "原作 · 虚构的摔角团体，位置仅示意",
+   "en": "Novel · an invented wrestling company, position only a guess"
+  }
+ ],
+ "author": {
+  "life": "1967–",
+  "zh": [
+   "生于京都府八木町，大阪大学经济学部毕业。辞掉会计师事务所的工作以后，做过饲料厂工人、旅馆服务员、补习班讲师和森林工会职员，然后获奖。"
+  ],
+  "en": [
+   "Born in Yagi, Kyoto, he read economics at Osaka University. After leaving an audit firm he worked in a feed mill, an inn, a cram school and a forestry co-operative, and then won this prize."
+  ],
+  "after": []
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20491",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『マッチメイク』",
+   "o": "BOOK☆WALKER",
+   "u": "https://bookwalker.jp/de24e6f8df-bb78-4e39-8875-196316a6be51/",
+   "zh": "日文原著，可试读电子版。",
+   "en": "The Japanese original as an e-book, with a sample."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第49回",
+   "http://www.mystery.or.jp/prize/detail/20491"
+  ],
+  [
+   "BOOK☆WALKER：マッチメイク",
+   "https://bookwalker.jp/de24e6f8df-bb78-4e39-8875-196316a6be51/"
+  ],
+  [
+   "日文维基百科：マッチメイク",
+   "https://ja.wikipedia.org/wiki/マッチメイク"
+  ],
+  [
+   "日文维基百科：不知火京介",
+   "https://ja.wikipedia.org/wiki/不知火京介"
+  ],
+  [
+   "日文维基百科：2003年の日本",
+   "https://ja.wikipedia.org/wiki/2003年の日本"
+  ]
+ ],
+ "born": {
+  "pref": "京都府",
+  "ja": "八木",
+  "x": 135.53,
+  "y": 35.07
+ }
+}

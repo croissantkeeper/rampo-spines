@@ -1,0 +1,100 @@
+{
+ "case": {
+  "zh": [
+   "搞笑艺人笠原雄二因为一桩强暴丑闻退出了演艺圈，一个人过日子。五年后，从前的搭档立川突然来访，说自己得了癌症，随后失踪。",
+   "当年写那篇丑闻的记者又被人杀了。笠原只好回到他离开的那个世界去。"
+  ],
+  "en": [
+   "The comedian Yūji Kasahara left show business over a rape scandal and lives alone. Five years on, his old partner Tachikawa turns up without warning, and then disappears.",
+   "The reporter who wrote up the scandal is murdered. Kasahara has no choice but to go back into the world he left."
+  ]
+ },
+ "path": [
+  {
+   "y": 1999,
+   "ja": "八月のマルクス",
+   "win": true,
+   "zh": "第 45 回，获奖。",
+   "en": "The 45th prize."
+  }
+ ],
+ "year": [
+  {
+   "d": "2.22",
+   "ja": "iモード",
+   "zh": "手机上网服务 i-mode 开通。",
+   "en": "The mobile internet service i-mode begins."
+  },
+  {
+   "d": "6.22",
+   "ja": "選考会",
+   "zh": "从 289 篇应征作品中，评委从 5 部入围作品里选出一部。",
+   "en": "From 289 entries and a shortlist of five, the judges choose one."
+  },
+  {
+   "d": "9.30",
+   "ja": "東海村JCO",
+   "zh": "茨城县东海村的核燃料工厂发生临界事故，两名作业员死亡。",
+   "en": "A criticality accident at a nuclear fuel plant in Tōkai, Ibaraki, kills two workers."
+  }
+ ],
+ "word": {
+  "ja": "漫才ブーム",
+  "zh": "1980 年前后，双人相声突然成了电视的主角，年轻搭档一夜成名，几年后又大多消失。两个人在台上的关系，比夫妻更难说清。",
+  "en": "Around 1980 stand-up duos suddenly took over television. Young pairs became famous overnight, and most were gone in a few years. What binds two people on that stage is harder to explain than a marriage."
+ },
+ "screen": [],
+ "places": [],
+ "author": {
+  "life": "1965–",
+  "zh": [
+   "立教大学毕业后进旅行社，在成田机场接送旅客。忽然有一天离开公司，也离开了家，在始发电车和胶囊旅馆之间过了两年多，写成这部小说。",
+   "机场的经历后来写成《あぽやん》，入围直木奖，也拍成了电视剧。"
+  ],
+  "en": [
+   "After Rikkyō University he worked for a travel company, seeing tourists off at Narita. One day he walked out on job and home, and for more than two years slept in first trains and capsule hotels while he wrote this.",
+   "The airport years became Apoyan, shortlisted for the Naoki Prize and made into a television serial."
+  ],
+  "after": []
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20451",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『八月のマルクス』",
+   "o": "BOOK☆WALKER",
+   "u": "https://bookwalker.jp/de64c721af-0421-4e10-b869-00f60c37afd9/",
+   "zh": "日文原著，可试读电子版。",
+   "en": "The Japanese original as an e-book, with a sample."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第45回",
+   "http://www.mystery.or.jp/prize/detail/20451"
+  ],
+  [
+   "BOOK☆WALKER：八月のマルクス",
+   "https://bookwalker.jp/de64c721af-0421-4e10-b869-00f60c37afd9/"
+  ],
+  [
+   "日文维基百科：新野剛志",
+   "https://ja.wikipedia.org/wiki/新野剛志"
+  ],
+  [
+   "日文维基百科：1999年の日本",
+   "https://ja.wikipedia.org/wiki/1999年の日本"
+  ]
+ ],
+ "born": {
+  "pref": "神奈川県",
+  "ja": "神奈川県",
+  "x": 139.45,
+  "y": 35.42
+ }
+}

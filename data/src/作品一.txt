@@ -1,0 +1,388 @@
+@1
+z: 这不是小说。中岛河太郎从 1952 年起在《宝石》杂志上连载条目，把日本与外国侦探小说的作家、作品、术语一条条写成辞典。
+z: 第一回的宗旨是表彰对侦探小说有功的人，还没有公开征稿这回事。
+e: Not a novel. Kawatarō Nakajima wrote these entries for the magazine Hōseki, setting down the writers, books and terms of detective fiction, Japanese and foreign, one by one.
+e: The first prize was meant to honour service to the genre. There was as yet no open call for manuscripts.
+w: 探偵小説|1946 年公布的当用汉字表没有“偵”字，报刊只好写成“探てい小説”。“推理小说”这个说法趁势传开，慢慢取代了旧名。这部辞典的书名留着旧名。|The list of characters approved for general use in 1946 left out 偵, so newspapers had to print the word half in kana. A newer term, suiri shōsetsu, spread and slowly took its place. This dictionary keeps the old name.
+p: —|0|0|none|—|这是一部辞典，没有舞台|A dictionary has no setting
+b: 鹿児島県|鹿児島市|130.55|31.59
+l: 1917–1999
+a: 本名中岛馨，生于鹿儿岛，东京帝国大学国文科毕业，做过中学教师，师从柳田国男与正宗白鸟。1947 年在《侦探新闻》上连载的推理小说史引起了乱步的注意。
+a: 此后半个世纪，他替日本推理小说编书目、写历史，当过日本推理作家协会理事长，也是这个奖任职最久的评委之一。
+A: Born Kaoru Nakajima in Kagoshima, he read Japanese literature at Tokyo Imperial University, taught school, and studied under Kunio Yanagita and Hakuchō Masamune. A history of the genre he serialised in 1947 caught Rampo’s eye.
+A: For the next half-century he was its bibliographer and historian. He chaired the Mystery Writers of Japan and was among this prize’s longest-serving judges.
+-: 1947|日本推理小説略史|在《侦探新闻》上连载，引起乱步注意。|Serialised in Tantei Shimbun, it catches Rampo’s attention.
++: 1966|日本推理作家协会奖|Mystery Writers of Japan Award
++: 1985|出任日本推理作家协会理事长|President of the Mystery Writers of Japan
+@2
+z: 获奖的是一套书，也是一家出版社。早川书房从 1953 年开始出版口袋本推理丛书，黄色书口，瘦长开本，把战争中断了的外国推理小说重新送到日本读者手里。
+e: The winner is a series, and a publisher. From 1953 Hayakawa Shobō brought out tall, narrow paperbacks with yellow edges, and put foreign mysteries back in the hands of Japanese readers after the war had cut them off.
+w: ポケミス|“口袋推理”的简称，读者对这套丛书的昵称。它至今还在出，已经有一千九百多种。|Short for “pocket mystery”, the readers’ nickname for the series. It is still going, with more than nineteen hundred titles.
+p: 神田多町|139.77|35.693|book|東京都|早川书房所在地|Where Hayakawa Shobō stands
+b: 東京都|東京|139.77|35.693
+l: 1945–
+a: 早川清创办的出版社，起初专出戏剧书。口袋推理之后，1959 年底又创刊《SF 杂志》，把科幻小说也带进了日本。
+A: Founded by Kiyoshi Hayakawa, at first as a publisher of books on theatre. After the pocket mysteries came S-F Magazine at the end of 1959, which did the same for science fiction.
+-: 1953|ハヤカワ・ミステリ|口袋推理丛书开始出版。|The pocket mystery series begins.
++: 1959|《SF 杂志》创刊|S-F Magazine founded
+@4
+z: 两个女高中生相爱，把心事写在各自的日记里。内向的典子，活泼的寿利，还有围在她们身边的教师、家人和同学。然后有人死了。
+z: 全书由日记和手记拼成。读者只能从每个人愿意写下的话里，猜他们没有写的。
+e: Two high-school girls are in love, and each confides it to a diary. Around shy Noriko and lively Juri stand teachers, family and classmates. Then someone dies.
+e: The whole book is made of diaries and notes. The reader has only what each of them chose to write down, and must guess the rest.
+w: エス|取自 sister 的首字母。大正到昭和前期的女校里，学生用它称呼两个女孩之间特别亲密的关系。|From the first letter of “sister”. In girls’ schools of the 1910s to 1930s it was the students’ word for an especially close bond between two girls.
+b: 福岡県|八幡|130.80|33.86
+l: 1920–1994
+a: 本名松尾舜吉。东京大学经济学部毕业后进银行，又回九州当报社记者。用笔名白家太郎投稿《宝石》，1954 年以《蜜柑山》出道。
+a: 获得乱步奖的同一年，又以短篇集《坠落》拿下直木奖。后来也写了大量时代小说。
+A: Born Shunkichi Matsuo. After economics at the University of Tokyo he worked in a bank, then as a newspaperman in Kyushu. He first appeared in Hōseki in 1954 under the name Tarō Shiroie.
+A: In the same year as this prize, his story collection Ochiru won the Naoki Prize. He later wrote a great deal of historical fiction.
+-: 1954|みかん山|《宝石》征文佳作，由此出道。|A commended entry in Hōseki, and his debut.
+-: 1957|氷柱|投给第 3 回，落选。官方公布的候补名单里没有它。|Entered for the 3rd prize, and loses. The official shortlist does not include it.
++: 1958|直木奖|Naoki Prize
+s: 1981.4.18|テレビ|濡れた心～レズビアン殺人事件～|单集电视剧。|A single-episode television drama.
+@5
+z: 大学生世良高行身边怪事不断：常吃的药里混进了毒药，一封信揭开他的身世并预言他的末路，父亲突然死去，遗嘱把全部财产留给他一个人。
+z: 为了找出凶手，他决定假装自杀，把所有相关的人聚到一处。
+e: Strange things gather round the student Takayuki Sera. There is poison in his usual medicine. A letter reveals the secret of his birth and foretells his end. His father dies suddenly and leaves everything to him alone.
+e: To find the killer he decides to stage his own suicide, and brings everyone concerned together.
+w: ドライ|五十年代的流行语，来自英语 dry。大人用它说年轻一代：算得清楚，不讲情面。与它相对的是“ウェット”。|A vogue word of the 1950s, from English “dry”. Older people used it of the young, who seemed to calculate and feel no obligation. Its opposite was “wet”.
+p: 京都|135.768|35.01|book|京都府|原作 · 选评称赞书中的京都话|Novel · the judges praised its Kyoto speech
+b: 京都府|京都|135.76|35.03
+l: 1922–2015
+a: 本名中岛光子，生于京都。1941 年以“京千铃”的艺名在宝冢歌剧团登台，战时退团，回京都市政府做职员，还出过童话集。
+a: 这部小说进入直木奖候选，是乱步奖获奖作里的第一部。后来转而写占卜书。
+A: Born Mitsuko Nakajima in Kyoto. She went on stage with the Takarazuka Revue in 1941 as Kyō Chisuzu, left during the war, worked for the city of Kyoto, and published a book of children’s stories.
+A: This novel was the first Rampo Prize winner to be shortlisted for the Naoki Prize. Later she turned to books on fortune-telling.
+-: 1948|子りすちゃんとあかいてぶくろ|以本名出版童话集。|A book of children’s stories, under her own name.
+@7
+z: 神户的中国人陶展文开着一家小菜馆，也会看病，会拳法。相识的老人在自己屋里被人杀害，他便动手去查。
+z: 陈舜臣把一个华侨侦探写进了日本推理小说，写得从容、幽默，不急着说教。
+e: Tō Tenbun, a Chinese man in Kobe, runs a small restaurant and knows medicine and martial arts. When an old acquaintance is murdered in his room, he sets about finding out why.
+e: Chin Shunshin brought a Chinese detective into Japanese crime fiction, with ease and humour and no hurry to lecture.
+w: 華僑|1868 年神户开港之后，广东、福建、浙江等地的商人陆续来此定居。南京町和海岸通一带的商行、菜馆与会馆，就是这部小说的世界。|After Kobe opened as a port in 1868, merchants from Guangdong, Fujian and Zhejiang settled there. Their trading houses, restaurants and clubs are the world of this novel.
+p: 神戸|135.19|34.688|book|兵庫県|原作 · 陶展文与华侨们生活的港城|Novel · the port city of Tō Tenbun and his friends
+b: 兵庫県|神戸・元町|135.188|34.69
+l: 1924–2015
+a: 生于神户元町，祖籍台湾。在大阪外国语学校学印地语和波斯语，司马辽太郎低他一年级，两人是一生的朋友。
+a: 获奖后转向中国历史，写下《鸦片战争》《小说十八史略》等书。三十七岁的这部处女长篇，是他的起点。
+A: Born in Motomachi, Kobe, to a family from Taiwan. He studied Hindi and Persian at the Osaka School of Foreign Languages, where Ryōtarō Shiba, a lifelong friend, was a year below him.
+A: He later turned to Chinese history and wrote The Opium War and many other books. It began with this first novel, at thirty-seven.
+-: 1960|風のなか|以陈左其之名入围文学界新人奖。|Shortlisted for the Bungakukai prize as Chin Saki.
++: 1969|直木奖|Naoki Prize
+@8-1
+z: 一栋五层的红砖女子公寓，男人不得入内。住在里面的老小姐们互不往来，各自守着过去。
+z: 为了让路，整栋楼要在地面上平移。施工一开始，怪事就接连发生，那些沉在底下的旧事也被一件件翻了上来。
+e: A five-storey red-brick apartment house for women, where no man may enter. The ageing tenants keep apart, each guarding her own past.
+e: The whole building is to be moved bodily to make way for a road. As the work begins, strange things follow one upon another, and what lay at the bottom of those lives is stirred up.
+w: 同潤会アパート|关东大地震之后，同润会在东京和横滨建造的钢筋混凝土公寓。1930 年落成的大冢女子公寓专供单身职业女性居住，有电梯、食堂和日光室，2003 年拆除。作者自己就住过。|Reinforced-concrete flats built in Tokyo and Yokohama by the Dōjunkai foundation after the 1923 earthquake. The Ōtsuka Women’s Apartments of 1930, for single working women, had a lift, a dining hall and a solarium. The author lived there. It was pulled down in 2003.
+p: 大塚女子アパート|139.735|35.718|book|東京都|原作 · 公寓的原型，在文京区|Novel · the model for the building, in Bunkyō ward
+b: 東京都|東京|139.75|35.70
+l: 1931–2016
+a: 生于东京，战争中失去父亲和哥哥，战后与母亲住进大冢女子公寓。做过英文打字员，1957 年前后开始在银座的“银巴里”唱香颂。
+a: 这部小说是在演出间隙，在后台写成的。次年的《猎人日记》进入直木奖候选，拍成电影时本人也参加了演出。
+A: Born in Tokyo, she lost her father and brother in the war and moved with her mother into the Ōtsuka Women’s Apartments. She was an English typist, and from about 1957 sang chanson at the Gin-Paris in Ginza.
+A: She wrote this novel backstage between her sets. The next year’s The Lady Killer was shortlisted for the Naoki Prize, and she acted in the film of it.
+-: 1957|銀巴里|开始在银巴里登台唱香颂。|She begins to sing at the Gin-Paris.
++: 1963|《猎人日记》入围直木奖|The Lady Killer shortlisted for the Naoki Prize
+s: 1989|テレビ東京|大いなる幻影|“月曜·女性悬疑”剧场的单集电视剧。|A single-episode television drama.
+@8-2
+z: 大食品公司的社长被人杀害，遗体旁摆着白菊与彼岸花。是为了遗产，还是公司里的权力之争？
+z: 年轻检事城户怀疑美丽的遗孀与前社长秘书，对面坐着的是一位老练的律师。写办案的人自己当过检事，侦查的每一步都有实感。
+e: The president of a big food company is found murdered among white chrysanthemums and red spider lilies. Was it the inheritance, or a struggle within the firm?
+e: The young prosecutor Kido suspects the beautiful widow and the president’s former secretary. Facing him is a wily defence lawyer. The author had been a prosecutor himself, and every step of the case feels real.
+w: カッパの本|光文社的廉价新书丛书，六十年代的畅销书工厂。佐贺潜的《民法入门》《刑法入门》就出在这里，让上班族第一次读起了法律。|Kōbunsha’s cheap paperbacks, a bestseller factory of the 1960s. Saga’s introductions to civil and criminal law came out here, and set office workers reading about the law.
+b: 東京都|東京|139.77|35.68
+l: 1909–1970
+a: 本名松下幸德。祖上是佐贺藩人，笔名既指家乡，也谐音“探せん”。中央大学在学时通过司法考试，先当检事，后开律师事务所。
+a: 听一位作家说靠采访就能写小说，他便自己动起笔来。获奖后写的法律入门书大卖。
+A: Born Yukinori Matsushita to a family from the Saga domain, which gave him his pen name, with a pun on searching. He passed the bar while at Chūō University, and was first a prosecutor and then a lawyer.
+A: He took up fiction after a novelist who had interviewed him turned the talk into a book. His later introductions to the law sold in huge numbers.
+-: 1959|ある殺意|出版第一部短篇集。|His first collection of stories.
+@9
+z: 玉川上水边，一家玻璃棉工厂的常务被杀。嫌疑落在东北来的少年田代身上：他想换工作，和死者起过争执；他因为口音被人笑话，在厂里没有朋友。
+z: 凶器又是厂里的东西。一个不会替自己辩解的人，在大城市里越陷越深。
+e: A director of a glass-wool factory is killed beside the Tamagawa Canal. Suspicion falls on Tashiro, a boy from the northeast. He had quarrelled with the dead man over leaving his job, and, mocked for his accent, he has no friends at work.
+e: The weapon too came from the factory. A boy who cannot speak up for himself sinks deeper into the big city.
+w: 集団就職|高度成长期，农村的初中毕业生由学校和职业介绍所组织起来，坐专列到城里的工厂、商店上班。人称“金蛋”。|In the boom years, school-leavers from the countryside were taken by special train to jobs in city factories and shops, placed by their schools and labour offices. People called them “golden eggs”.
+p: 玉川上水|139.50|35.72|book|東京都|原作 · 发现遗体的水渠，区域示意|Novel · the canal where the body is found, area only
+b: 海外|京城（ソウル）|126.98|37.57
+l: 1924–1977
+a: 本名川岛郁夫，生于当时的京城，即今天的首尔。东京大学法学部毕业那年，在肺结核疗养中写的短篇入选《宝石》百万元征文。
+a: 给 NHK 的猜凶手节目写过剧本。获奖后写社会派推理，五十三岁死于旧疾。
+A: Born Ikuo Kawashima in what was then Keijō, now Seoul. In the year he graduated in law from the University of Tokyo, a story written while he was being treated for tuberculosis won a place in Hōseki’s million-yen contest.
+A: He wrote scripts for an NHK whodunit show. After the prize came social mysteries, until the old illness killed him.
+-: 1949|黄色の輪|以本名入选《宝石》百万元征文。|A prize story in Hōseki, under his own name.
+@10
+z: 井之头公园的棕熊笼前躺着一个男人，身上有熊的爪痕，旁边掉着一枚新兴宗教的徽章。
+z: 死者当年的战友、如今的小工厂主池见，和一个周刊记者一起追查，线索一直伸到战场上去。
+e: A man lies dead before the brown bear’s cage in Inokashira Park, marked by claws, with the badge of a new religion beside him.
+e: Ikemi, once his comrade in arms and now owner of a small workshop, goes after the truth with a magazine reporter. The trail runs back to the battlefield.
+w: 新興宗教|战后宗教自由，教团大量出现，在失去依靠的人中间迅速扩大。报纸用“新兴宗教”称呼它们，语气里常带着怀疑。|With freedom of religion after the war, new sects sprang up and grew fast among people who had lost their bearings. The press called them “newly risen religions”, often with suspicion.
+p: 井の頭公園|139.573|35.70|book|東京都|原作 · 熊笼前的遗体|Novel · the body before the bear’s cage
+b: 東京都|下谷|139.78|35.717
+l: 1917–1980
+a: 本名齐藤五郎，生于东京下谷，在北京念完研究科。当过《电影旬报》记者，又去拍宣传片。
+a: 他常让动物和昆虫参与谜题。这部小说因为要求修改才通过，评委坦白说犹豫了很久。
+A: Born Gorō Saitō in Shitaya, Tokyo, he finished his studies in Beijing. He was a reporter for the film magazine Kinema Junpo and then made publicity films.
+A: Animals and insects often have a part in his puzzles. The judges passed this novel on condition that it be revised, and admitted to long hesitation.
+@12
+z: 将棋八段河边真吾的女儿被人绑走。犯人要一千万日元，而且要从小飞机上投下来。
+z: 偏偏这时，河边正要向从未输过的名人挑战最高位。棋盘上的胜负和追捕同时进行，一步都不能错。
+e: The daughter of Shingo Kawabe, a shōgi master of the eighth rank, is kidnapped. The ransom is ten million yen, to be dropped from a light aircraft.
+e: At that very moment he must play an unbeaten champion for the highest title. The match and the manhunt run side by side, and neither allows a wrong move.
+w: 身代金|1963 年的吉展案之后，刑法在次年加进了“以勒索赎金为目的的绑架罪”。电话、赎金、交接地点，从此成了小说和现实共同的题目。|After the Yoshinobu case of 1963, kidnapping for ransom was written into the criminal code the next year. The telephone call, the money and the place of handover became a subject for novels and newspapers alike.
+b: 東京都|大田|139.72|35.56
+l: 1933–2024
+a: 生于东京，高中时与石原慎太郎等人办过同人杂志。东京大学法学部毕业后在横滨市政府上班，边工作边写作。
+a: 1972 年起专职写作，留下“魔法阵”三部曲和许多旅情推理。他爱将棋，写过不少关于将棋的书，还委托学者开发了早期的将棋程序。
+A: Born in Tokyo, he ran a school literary magazine with Shintarō Ishihara and others. After law at the University of Tokyo he worked for the city of Yokohama and wrote in his spare time.
+A: From 1972 he wrote full time, leaving the Magic Square trilogy and many travel mysteries. He loved shōgi, wrote about it often, and once asked a group of scholars for what became an early shōgi program.
+-: 1963|機密|获《宝石》中篇奖。|Wins Hōseki’s novella prize.
+@13
+z: 明治二十一年的冬天，柏林。留学的青年军医森林太郎，也就是后来的森鸥外，正为一段恋情烦恼。伯爵的古城里发生了枪击，房门上着锁，雪地上没有脚印。
+z: 碰巧在场的还有铁血宰相俾斯麦。两个人各自推理，看谁先走到真相。
+e: Berlin, the winter of 1888. The young army doctor Rintarō Mori, later the writer Ōgai, is troubled by a love affair. In a count’s old castle a man is shot behind a locked door, and the snow outside shows no footprints.
+e: The Iron Chancellor, Bismarck, happens to be there too. The two of them reason side by side, to see who will reach the truth first.
+w: 洋行|明治时代说“出洋”。官费留学生带着国家的期待去欧洲，几年后回来主持医院、军队和大学。森鸥外 1884 年赴德，四年后回国，后来写了《舞姬》。|“Going abroad”, in the language of Meiji. Students went to Europe at the state’s expense and with its hopes, and came back to run hospitals, armies and universities. Ōgai left for Germany in 1884, returned four years later, and wrote The Dancing Girl.
+p: ベルリン|13.40|52.52|book|海外|原作 · 留学时代的森鸥外|Novel · Mori Ōgai in his student years
+b: 東京都|目黒|139.70|35.64
+l: 1934–
+a: 本名广江纯一。童年在满洲度过，1946 年回国，在青森长大，高中同学里有寺山修司。东京大学法学部毕业后，帮高木彬光查资料，由此走上写作。
+a: 笔名来自“源义经渡海成了成吉思汗”的传说：渡过大海的英雄。
+A: Born Jun’ichi Hiroe. He spent his childhood in Manchuria, came back in 1946 and grew up in Aomori, where Shūji Terayama was a schoolmate. After law at the University of Tokyo he did research for the novelist Akimitsu Takagi, and so came to writing.
+A: His pen name, “the hero who crossed the sea”, comes from the legend that Yoshitsune sailed away to become Genghis Khan.
+-: 1961|極東特派員|第一部小说出版。|His first novel.
+@16
+z: 当红主持人死在自己房里，门从里面锁着，死因是煤气中毒。桌上有一本用暗号写的日记，警方解读之后认定是自杀，就此结案。
+z: 可是那套暗号还有第二层。多年以后，有人重新把它打开。
+e: A popular master of ceremonies lies dead of gas in a room locked from within. On the desk is a diary in cipher. The police read it, call it suicide and close the case.
+e: But the cipher has a second layer, and years later someone opens it again.
+w: ジャズ喫茶|五六十年代，乐队在“爵士咖啡馆”里现场演奏，偶像歌手也从那里走红。作者弹着钢棒吉他在这一行混过多年，舞台后面的事他都见过。|In the 1950s and 60s bands played live in “jazz coffee houses”, and pop idols were made there. The author spent years in that trade as a steel guitarist and knew what went on behind the stage.
+p: 大阪市都島区|135.527|34.70|book|大阪府|原作 · 故事开头的城市|Novel · where the story begins
+p: 東京|139.75|35.68|book|東京都|原作 · 十年后|Novel · ten years later
+b: 大阪府|東大阪|135.60|34.68
+l: 1931–2022
+a: 本名大谷一夫，生于大阪，长在浦和。念庆应大学时迷上美国音乐，中途退学，做了乐手，又做过歌手的经纪人。
+a: 第四次入围才获奖。社会派当道的年代，他和森村诚一、斋藤荣一起坚持写诡计。
+A: Born Kazuo Ōtani in Osaka and raised in Urawa. At Keiō University he fell for American music, dropped out to play in bands, and later managed a singer.
+A: He won at his fourth time on the shortlist. When social mysteries ruled, he, Seiichi Morimura and Sakae Saitō went on writing puzzles.
+@18
+z: 琵琶湖边一块能望见湖面的高地，时价十亿日元。围绕这笔买卖，中间的律师和地产商先后被杀，一个来历不明的女人在暗处走动。
+z: 合同、登记、保全、诉讼，民事法庭上的每一道手续都可能是陷阱。
+e: A hilltop with a view of Lake Biwa is worth a thousand million yen. Over its sale a lawyer and an estate agent are killed, while a woman no one can place moves in the shadows.
+e: Contracts, registers, injunctions, suits: every step of a civil case may hide a trap.
+w: 地面師|冒充地主、伪造文件，把别人的土地卖掉的骗子。列岛改造带来的地价狂涨，让这一行格外兴旺。|A swindler who poses as the owner, forges the papers and sells land that is not his. The land boom of the early 1970s was a good time for the trade.
+p: 琵琶湖畔|135.95|35.12|book|滋賀県|原作 · 那块高地，区域示意|Novel · the hilltop, area only
+b: 大阪府|大阪|135.50|34.69
+l: 1930–2018
+a: 本名古屋峻三，生于大阪。京都大学法学部毕业后当报社记者，1960 年在《宝石》上出道。为了给写作积累经验，他去考司法考试，考上以后真的开了律师事务所。
+a: “赤かぶ检事”系列写了几十年。也出过摄影集。
+A: Born Shunzō Furuya in Osaka. After law at Kyoto University he was a newspaper reporter, and first published in Hōseki in 1960. He sat the bar examination to gather material for fiction, passed, and really did open a practice.
+A: His series about the prosecutor nicknamed Red Turnip ran for decades. He was also a published photographer.
+-: 1960|紅い月|短篇登上《宝石》，出道。|A story in Hōseki, his debut.
+-: 1969|弁護士|在京都开业做律师。|He opens a law practice in Kyoto.
++: 1989|日本推理作家协会奖|Mystery Writers of Japan Award
+s: 1987|テレビ朝日|仮面法廷|“土曜 Wide 剧场”的单集电视剧。|A single-episode drama in the Saturday Wide Theatre slot.
+@19
+z: 高中女生美雪死前只留下一个词：“阿基米德”。接着，同班同学在教室里吃便当中毒，又有人下落不明。
+z: 大人们追问，学生们不肯说。对他们来说，要守住的东西比真相更重要。
+e: Miyuki, a high-school girl, dies leaving a single word: “Archimedes”. Then a classmate is poisoned by a lunch box in the classroom, and someone goes missing.
+e: The adults ask and the students will not say. To them there is something to protect that matters more than the truth.
+w: 三無主義|无气力、无关心、无责任。学生运动退潮之后，大人这样形容七十年代初的高中生。小说里的少年们，偏偏不是这样。|“No energy, no interest, no responsibility”: how adults described high-school students of the early 1970s once the student movement had ebbed. The boys in this novel are not like that at all.
+p: 豊能高校|135.46|34.85|fict|大阪府|原作 · 虚构的学校，位置仅示意|Novel · an invented school, position only a guess
+p: 琵琶湖|136.08|35.25|book|滋賀県|原作 · 学生们旅行去过|Novel · where the students went on a trip
+b: 兵庫県|神戸|135.19|34.69
+l: 1921–1994
+a: 本名广冈澄夫，生于神户，大阪外国语学校西班牙语科毕业，进每日新闻社，一直做到编辑委员。早年写过短篇和少年小说。
+a: 五十二岁写出这部作品，打开了“青春推理”的路。此后的书名里总有一位古代的学者。
+A: Born Sumio Hirooka in Kobe, he studied Spanish at the Osaka School of Foreign Languages and spent his career at the Mainichi newspaper. Early on he wrote short stories and boys’ fiction.
+A: At fifty-two he wrote this book and opened the way for mysteries about the young. Most of his later titles carry the name of some ancient thinker.
+-: 1948|仮面の花嫁|第一篇小说发表。|His first story.
+@20
+z: 明治四十年的栃木县谷中村。足尾铜山的矿毒毁了河与田，政府要把整个村子收走，十几户农民不肯离开。
+z: 留下来的人当中有一个被杀，凶器是田中正造的手杖。是这位为农民奔走了一生的老人动的手，还是有人要借此除掉他？
+e: Yanaka village, Tochigi, 1907. Poison from the Ashio copper mine has ruined river and fields, and the state wants to clear the village. A handful of farmers refuse to go.
+e: One of them is murdered, and the weapon is the walking stick of Shōzō Tanaka, the old man who has spent his life on their cause. Did he do it, or does someone want him out of the way?
+w: 鉱毒|日本第一次大规模的公害。1901 年，田中正造辞去议员，拦住天皇的马车上书。谷中村在 1906 年被并入邻村，后来沉到了渡良濑蓄水池下面。|Japan’s first great case of industrial pollution. In 1901 Shōzō Tanaka gave up his seat in parliament and tried to hand a petition to the emperor’s carriage. Yanaka was abolished in 1906 and now lies under the Watarase reservoir.
+p: 谷中村|139.68|36.235|book|栃木県|原作 · 今天的渡良濑蓄水池|Novel · now the Watarase reservoir
+b: 茨城県|古河|139.70|36.18
+l: 1935–2006
+a: 生于茨城县古河，离谷中村的旧址只有几公里。东北大学毕业后进松竹大船制片厂当副导演，《吸血鬼ゴケミドロ》等片的编剧栏里有他的名字。
+a: 1970 年以写制片厂的短篇出道，笔下的《没有皇帝的八月》后来拍成了电影。
+A: Born in Koga, Ibaraki, only a few kilometres from where Yanaka stood. After Tōhoku University he joined Shochiku’s Ōfuna studio as an assistant director, and is credited on the script of Goke, Body Snatcher from Hell.
+A: He made his debut in 1970 with a story set in the studio. His novel The August Without the Emperor was later filmed.
+-: 1970|零号試写室|以短篇出道。|His first published story.
+@21
+z: 旅行途中拿错了包，里面有一封女人写给男人的信。去找寄信人还包，才知道她三年前就死了。收信人也不在人世。
+z: 两个死去的人怎么会通信？两个大学生绕着远路，一点一点走近答案。
+e: On a trip someone picks up the wrong bag. In it is a letter from a woman to a man. Going to return it, he learns that she died three years ago. The man it was written to is dead as well.
+e: How can two dead people write to each other? A pair of students, by many detours, come closer to the answer.
+w: ディスカバー・ジャパン|国铁从 1970 年开始的旅行宣传。年轻人，尤其是年轻女性，背着包去小站和老街。旅途中的偶然相遇，成了那个年代小说的好开头。|The national railways’ travel campaign, begun in 1970. The young, women above all, set out with a bag for small stations and old streets. Chance meetings on the road made good openings for the novels of the time.
+b: 和歌山県|和歌山県|135.3|33.95
+l: 1940–2006
+a: 本名户羽真一，生于和歌山县，早稻田大学毕业。应征时是《朝日新闻》整理部的记者。
+a: 1984 年起专职写作，后来多写昭和初年的历史谜案，《追击黄金机关车》《射杀卓别林》都是。
+A: Born Shin’ichi Toba in Wakayama and educated at Waseda. When he entered he was a sub-editor on the Asahi newspaper.
+A: He wrote full time from 1984, later choosing puzzles from the history of the early Shōwa years, with gold locomotives and a plot against Chaplin.
++: 1982|日本推理作家协会奖短篇奖|Mystery Writers of Japan Award, short stories
+@22
+z: 1941 年 12 月 8 日，太平洋战争打响的当天，日军闯进北京的一所医学研究机构，要接收北京人的头盖骨化石。保险柜打开，里面已经空了。
+z: 日本军队、国民党、共产党，各方都在找那只箱子。
+e: On 8 December 1941, the day the Pacific War begins, Japanese troops enter a medical institute in Beijing to seize the fossil skulls of Peking Man. The safe is opened. It is already empty.
+e: The Japanese army, the Nationalists and the Communists all go looking for the missing case.
+w: 北京原人|二十年代起在周口店出土的古人类化石，战前由北京协和医学院保管，1941 年运往美国途中失踪，至今没有找到。历史自己留下的一个谜。|Fossils of early humans dug up at Zhoukoudian from the 1920s and kept at the Peking Union Medical College. They vanished in 1941 on the way to the United States and have never been found. History left this mystery by itself.
+p: 北京|116.41|39.91|book|海外|原作 · 化石失踪的地方|Novel · where the fossils disappear
+b: 愛媛県|松山|132.77|33.84
+l: 1936–2004
+a: 生于爱媛县松山，东京外国语大学中文科毕业。《朝日新闻》记者，跑过印度支那，当过上海支局长。
+a: 写中国的谍报与历史，也是日本冒险作家俱乐部的发起人之一。
+A: Born in Matsuyama, he studied Chinese at the Tokyo University of Foreign Studies. As an Asahi reporter he covered Indochina and headed the Shanghai bureau.
+A: He wrote of spies and of history in China, and helped found the Japan Adventure Writers’ Club.
++: 1984|日本推理作家协会奖|Mystery Writers of Japan Award
+@23-1
+z: 战争末期的东京。绰号“ポケゴリ”的配属军官在学校里横行，有一天他被人开枪打死了。中学生高志心里暗暗叫好。
+z: 然后他见到了军官的妻子，美丽的薰。少年的爱慕和战争最后的日子缠在一起。
+e: Tokyo, near the end of the war. The army officer posted to the school, nicknamed Pokegori, has bullied everyone. One day he is shot dead, and Takashi, a schoolboy, is secretly glad.
+e: Then he meets the officer’s wife, the lovely Kaoru. A boy’s first longing is tangled up with the last days of the war.
+w: 配属将校|1925 年起派驻中学以上学校的现役军官，负责军事训练。教练不及格，升学和参军都会吃亏，校长也要看他的脸色。|From 1925 serving officers were posted to middle schools and above to teach military drill. A bad mark from them could harm a boy’s schooling and his service, and even headmasters were wary.
+p: 根津|139.766|35.718|book|東京都|原作 · 少年住的街区|Novel · the boy’s part of town
+b: 岐阜県|岐阜県|136.76|35.42
+l: 1928–1990
+a: 本名可儿秀夫，生于岐阜县，庆应大学英文科毕业后进小学馆。写儿童小说，也做翻译。
+a: 获奖后写了一系列旧制高中的本格推理。旧作近年陆续复刊，重新有了读者。
+A: Born Hideo Kani in Gifu. After English at Keiō he worked at the publisher Shōgakukan, wrote for children and translated.
+A: After the prize came a run of puzzle novels set in the old higher schools. Long out of print, they have lately been reissued and found new readers.
+-: 1952|白い路|短篇登上《宝石》。|A story in Hōseki.
+s: 1982.8.14|テレビ朝日|透明な季節|“土曜 Wide 剧场”。导演藤田敏八，编剧柴英三郎，中野良子饰军官之妻，泉谷茂饰军官。|Saturday Wide Theatre. Directed by Toshiya Fujita from a script by Eizaburō Shiba, with Ryōko Nakano as the wife and Shigeru Izumiya as the officer.
+@23-2
+z: 三陆偏僻的海岸上，一辆车里发现了两具年轻的遗体，像是一对双胞胎。同一个警署还接到另一个学生的寻人请求。刑警高馆直觉两件事有关。
+z: 线索指向白蟹村。那里守着古老的传说和规矩，不欢迎外人。
+e: On a remote shore of Sanriku the bodies of two students, twins by the look of them, are found in a car. The same police station has been asked to look for another student, and Detective Takadate feels that the two are linked.
+e: The trail leads to Shirakani, a village that keeps old legends and old rules and has no welcome for strangers.
+w: 陸の孤島|“陆上的孤岛”。三陆海岸山崖直落到海，铁路长年不通，一些村子只能靠船来往。纵贯海岸的三陆铁道，1984 年才全线开通。|“An island on land.” On the Sanriku coast cliffs fall straight to the sea, and for years some villages could be reached only by boat. The Sanriku Railway did not open until 1984.
+p: 白蟹村|141.95|39.75|fict|岩手県|原作 · 虚构的村子，位置仅示意|Novel · an invented village, position only a guess
+b: 東京都|東京|139.75|35.69
+l: 1923–
+a: 生于东京，日本大学国文科毕业。1966 年与五木宽之同时获小说现代新人奖。1971 年第一次入围乱步奖，因为题材触及部落问题而落选，后来改名《地图上没有的山谷》出版。
+a: 她反复写东北深处不服从中央的村落，也主张《源氏物语》出自多人之手。晚年在欧洲旅居时失去音讯。
+A: Born in Tokyo, she studied Japanese literature at Nihon University. In 1966 she shared the Shōsetsu Gendai prize with Hiroyuki Itsuki. Her first shortlisted novel, in 1971, touched on discrimination against outcaste communities and was passed over. It appeared later under another title.
+A: Again and again she wrote of villages deep in the northeast that never bowed to the centre. She also argued that The Tale of Genji had several authors.
+-: 1966|媼繁盛記|获小说现代新人奖，出道。|Wins the Shōsetsu Gendai new writers’ prize, her debut.
+@24
+z: 二十二岁的大学生栗本薰在电视台打工。演播厅里，追星的女高中生一个接一个被杀。他和乐队伙伴阿信、康彦决定自己查。
+z: 作者让叙述者用了自己的名字，写的是“像我们这样的人”说的话。
+e: Kaoru Kurimoto, a student of twenty-two, has a part-time job at a television station, where schoolgirl fans are killed one after another. He and his bandmates Shin and Yasuhiko decide to look into it themselves.
+e: The author gave the narrator her own pen name, and wrote in the voice of people their age.
+w: ザ・ベストテン|1978 年 1 月开播的歌曲排行节目。每周四晚上全国守在电视机前，偶像、观众席和追星少女一起成了时代的风景。|A chart show that began in January 1978. Every Thursday night the country sat down to watch. Idols, studio audiences and the girls who followed them became part of the age.
+p: テレビ局|139.735|35.67|fict|東京都|原作 · 虚构的电视台，位置仅示意|Novel · an invented television station, position only a guess
+b: 東京都|葛飾|139.85|35.74
+l: 1953–2009
+a: 生于东京葛饰，早稻田大学文艺科毕业。以中岛梓之名写评论，以栗本薰之名写小说，二十五岁获乱步奖。
+a: 此后三十年写了约四百本书。《豹头王传说》正传写到一百三十卷，没有写完。
+A: Born in Katsushika, Tokyo, she studied writing at Waseda. She was a critic as Azusa Nakajima and a novelist as Kaoru Kurimoto, and won this prize at twenty-five.
+A: In the next thirty years she wrote about four hundred books. The Guin Saga reached a hundred and thirty volumes and was still unfinished.
+-: 1977|文学の輪郭|以中岛梓之名获群像新人文学奖评论部门奖。|Wins the Gunzō prize for criticism as Azusa Nakajima.
+@25
+z: 1968 年 8 月，苏军坦克开进布拉格。同一个月，一个日本人在西德雷根斯堡的医院里自杀。
+z: 他的妻弟川村不相信。追查下去，他遇到的是逃亡者、间谍，和一个民族对自由的渴望。
+e: In August 1968 Soviet tanks roll into Prague. That month a Japanese man takes his own life in a hospital in Regensburg, West Germany.
+e: His brother-in-law Kawamura does not believe it. Looking for the reason he meets fugitives and spies, and a people’s longing for freedom.
+w: プラハの春|1968 年捷克斯洛伐克的改革，当时的口号是“带着人的面孔的社会主义”。八月，华约军队进入，春天结束。作者那几年正在德国做外交官。|The reforms of 1968 in Czechoslovakia, under the slogan “socialism with a human face”. In August the armies of the Warsaw Pact ended it. The author had served in Germany as a diplomat.
+p: プラハ|14.42|50.09|book|海外|原作 · 1968 年的占领|Novel · the occupation of 1968
+p: レーゲンスブルク|12.10|49.02|book|海外|原作 · 事情开始的医院|Novel · the hospital where it begins
+b: 栃木県|宇都宮|139.88|36.56
+l: 1931–2023
+a: 生于宇都宫，京都大学德文科毕业后进外务省，在驻德使馆和柏林总领事馆任职。1973 年的落选作由松本清张推荐出版，他也因此被调离，后来辞职。
+a: 第三次入围获奖。1990 年宣布不再写小说，以教德语为业。
+A: Born in Utsunomiya. After German at Kyoto University he joined the foreign ministry and served in West Germany and Berlin. Seichō Matsumoto had his losing entry of 1973 published. The ministry moved him to a lesser post, and he later resigned.
+A: He won at his third time on the shortlist. In 1990 he gave up fiction and went on teaching German.
+-: 1971|「黒い森」の宿|获 ALL读物推理小说新人奖。|Wins the All Yomimono new writers’ prize for mystery fiction.
+@26
+z: “奥山に紅葉踏み分け鳴く鹿の”，百人一首里人人会背的一首歌，作者猿丸大夫却没有人知道是谁。
+z: 一个研究生借助新药，意识回到明治末年，进入年轻的折口信夫的头脑。折口正为朋友的死和一块歌匾上的暗号苦思，而暗号通向《伊吕波歌》。
+e: Every Japanese schoolchild knows the poem about the stag crying in the autumn hills. No one knows who its poet, Sarumaru, really was.
+e: Through a new drug a graduate student’s mind is carried back to the last years of Meiji, into the head of the young Shinobu Orikuchi, who is wrestling with a friend’s death and a cipher on a votive tablet. The cipher leads to the Iroha poem.
+w: いろは歌|四十七个假名各用一次写成的歌，从前的孩子靠它学字，字典靠它排序。它是谁写的，里面有没有藏着别的话，人们猜了几百年。|A poem that uses each of the forty-seven kana once. Children learned their letters from it and dictionaries were ordered by it. Who wrote it, and whether it hides a message, has been guessed at for centuries.
+p: 猿丸の里|135.87|34.87|fict|京都府|原作 · 宇治川上游的村子，位置仅示意|Novel · a village on the upper Uji river, position only a guess
+b: 愛知県|名古屋|136.90|35.18
+l: 1954–
+a: 生于名古屋，早稻田大学法学部毕业。二十一岁第一次入围，获奖时是 TBS 政治部的记者，二十六岁。
+a: 1985 年辞职写作。1992 年开始连载的《逆说的日本史》写了三十多年。
+A: Born in Nagoya, he read law at Waseda. He was first shortlisted at twenty-one, and won at twenty-six while a political reporter at TBS.
+A: He left in 1985 to write. His Paradoxical History of Japan has been running since 1992.
+@27
+z: 九十九里滨的核电站里，据说有人受了一整夜的大剂量辐射而死，尸体被封进铁桶处理掉了。报社抢到独家，转眼却被说成捏造。
+z: 反应堆本身就是一间密室：穿防护服，过层层关卡，没有人肯说话。
+e: In a nuclear plant on Kujūkuri beach, they say, a man was left all night under heavy radiation, and his body was sealed in a drum and disposed of. A newspaper has the story, and then is accused of making it up.
+e: The reactor is a locked room in itself, with protective suits, gate after gate, and no one willing to speak.
+w: 原発ジプシー|1979 年，堀江邦夫写了自己在几座核电站打零工的记录，书名用了这个词：随定期检修辗转各地的转包工人。小说里失踪的，也是一家转包公司的社长。|In 1979 Kunio Horie published an account of working as a casual labourer in several nuclear plants, with this phrase as its title. It meant subcontracted men who moved from plant to plant with the inspections. The man who vanishes in the novel runs such a subcontractor.
+p: 九十九里浜原発|140.42|35.55|fict|千葉県|原作 · 虚构的核电站|Novel · an invented nuclear plant
+b: 和歌山県|田辺|135.38|33.73
+l: 1924–2002
+a: 生于和歌山县田边，东京大学哲学科毕业，在每日新闻社做到退休。小峰元是他在报社的前辈。
+a: 五十五岁退休以后才开始投稿，第一年落选，第二年获奖。后来爱写山。
+A: Born in Tanabe, Wakayama, he read philosophy at the University of Tokyo and worked for the Mainichi newspaper until he retired. Hajime Komine had been his senior there.
+A: Only then, at fifty-five, did he begin to enter. He lost the first year and won the second. Later he liked to write about mountains.
+s: 1987.11.17|日本テレビ|原子炉の蟹|“火曜悬疑剧场”。秋吉久美子主演，把主人公改成了千叶支社的女记者。|Tuesday Suspense Theatre. Kumiko Akiyoshi stars, and the hero becomes a woman reporter in the Chiba bureau.
+@28-1
+z: 源义经没有死在平泉，他悄悄逃往北方去了。一位有名的历史学者在盛冈的旅馆里被人杀害，事情似乎和这个传说有关。
+z: 年轻记者法愿总一郎追查此案，挡在面前的是一份用古代文字写成、谁也读不懂的文书。
+e: Yoshitsune did not die at Hiraizumi. He slipped away to the north. A well-known historian concerned with that legend is murdered in a Morioka hotel.
+e: Sōichirō Hōgan, a cub reporter, goes after the story, and finds his way barred by an old document in a script no one can read.
+w: 義経北行伝説|1189 年，源义经在平泉自尽。但东北到北海道的许多地方，都有他路过、投宿、留下东西的传说，甚至说他渡海成了成吉思汗。|In 1189 Yoshitsune killed himself at Hiraizumi. Yet all along the northeast and into Hokkaido places claim that he passed by, slept or left something behind. Some even have him cross the sea to become Genghis Khan.
+p: 盛岡|141.15|39.70|book|岩手県|原作 · 学者遇害的旅馆|Novel · the hotel where the scholar is killed
+p: 平泉|141.11|38.99|book|岩手県|原作 · 传说开始的地方|Novel · where the legend begins
+b: 岩手県|一関|141.13|38.93
+l: 1941–2012
+a: 本名广屿文彦，生于岩手县一关，学习院大学毕业，在《岩手日报》当记者。笔名来自家旁边的中津川。
+a: 获奖后辞职，终生住在盛冈写作。
+A: Born Fumihiko Hiroshima in Ichinoseki. After Gakushūin University he was a reporter on the Iwate Nippō. The Nakatsu river, which ran beside his house, gave him his pen name.
+A: He resigned after the prize, and lived and wrote in Morioka for the rest of his life.
++: 1985|角川小说奖|Kadokawa Novel Prize
+@28-2
+z: 东北的牧场里，牧场长和赛马评论家被枪杀，纯种马母子蒙帕蕾特和帕斯特尔也中了枪。
+z: 评论家的妻子香苗对赛马一窍不通，正打算离婚。她和做赛马记者的朋友一起，从零开始弄懂这个世界。
+e: On a stud farm in the northeast the manager and a racing critic are killed, and a thoroughbred mare and her foal, Mon Palette and Pastel, are shot as well.
+e: Kanae, the critic’s wife, knows nothing of racing and had been thinking of divorce. With a friend who writes for a racing magazine she sets out to learn that world from the beginning.
+w: ハイセイコー|1973 年从地方赛场杀进中央的赛马，带起了全民的赛马热。原先只有赌客关心的马，成了孩子也叫得出名字的明星。|The horse that came up from the provincial tracks in 1973 and set off a national craze. Racehorses, once the gamblers’ affair, became stars whom children knew by name.
+p: 幕良牧場|141.0|39.95|fict|東北|原作 · 虚构的牧场，位置仅示意|Novel · an invented stud farm, position only a guess
+p: 那須高原|140.0|37.12|tv|栃木県|电视剧|Drama
+l: 1982–1989
+a: 两个人合用的笔名，取自美国喜剧《おかしな二人》（天生冤家）的谐音。德山谆一与井上泉 1975 年搭档，专为乱步奖写作，第二次入围时获奖。
+a: 七年里写了二十多部。《克莱因壶》之后拆伙，井上改名井上梦人继续写，还回来当了这个奖的评委。
+A: One name for two people, a pun on the Japanese title of The Odd Couple. Jun’ichi Tokuyama and Izumi Inoue teamed up in 1975 to try for this very prize, and won at their second time on the shortlist.
+A: They wrote more than twenty books in seven years and parted after The Klein Bottle. Inoue went on as Yumehito Inoue, and came back to judge this prize.
+-: 1975|コンビ結成|两人搭档，开始投稿乱步奖。|The two team up and begin entering for this prize.
++: 1986|日本推理作家协会奖|Mystery Writers of Japan Award
++: 1989|吉川英治文学新人奖|Yoshikawa Eiji Prize for New Writers
+s: 1985.12.21|テレビ朝日|血液型殺人事件|“土曜 Wide 剧场”，中野良子主演，舞台移到了那须高原。|Saturday Wide Theatre, with Ryōko Nakano. It moves the setting to the Nasu highlands.
+@29
+z: 东洲斋写乐，只活动了十个月，留下约一百五十幅浮世绘，然后消失。他到底是谁？
+z: 大学助手津田得到一本秋田兰画的画集，里面有一行字，像是写乐的另一个名字。他去角馆求证，而研究浮世绘的人正一个个死去。
+e: Sharaku worked for ten months, left some hundred and fifty prints, and vanished. Who was he?
+e: Tsuda, a university assistant, comes by an album of Akita painting in the Dutch manner, with a line in it that seems to give Sharaku another name. He goes to Kakunodate to make sure, while scholars of ukiyo-e are dying one by one.
+w: 蔦屋重三郎|江户的出版商，捧红了歌麿，也是写乐全部作品的发行人。1794 年他为什么突然押宝在一个无名画师身上，是这个谜的另一半。|The Edo publisher who made Utamaro’s name and issued everything Sharaku ever drew. Why he staked so much on an unknown in 1794 is the other half of the riddle.
+p: 下閉伊郡沖|142.05|39.75|book|岩手県|原作 · 研究者的遗体在海上发现|Novel · a scholar’s body is found at sea
+p: 角館|140.56|39.60|book|秋田県|原作 · 寻找秋田兰画的线索|Novel · on the trail of the Akita painters
+b: 岩手県|釜石|141.88|39.27
+l: 1947–
+a: 生于岩手县釜石，住在盛冈。早稻田大学毕业后研究浮世绘，在短期大学任教，三十六岁以本行为题写成此书。
+a: 后来写历史、伝奇、恐怖小说，多以东北为舞台，两部 NHK 大河剧以他的作品为原作。
+A: Born in Kamaishi and living in Morioka. After Waseda he studied ukiyo-e and taught at a junior college. At thirty-six he turned his own field into this novel.
+A: He went on to history, fantasy and horror, mostly set in the northeast. Two of NHK’s year-long historical dramas are based on his books.
++: 1987|日本推理作家协会奖|Mystery Writers of Japan Award
++: 1992|直木奖|Naoki Prize
++: 2000|吉川英治文学奖|Yoshikawa Eiji Prize for Literature
+s: 1993.10.9|テレビ朝日|写楽殺人事件|“土曜 Wide 剧场”，西田敏行主演，走访仙台与角馆。|Saturday Wide Theatre, with Toshiyuki Nishida, travelling to Sendai and Kakunodate.
+@30
+z: 岐阜的深山里有一座禁止男人进入的山。巫女在那里生下一个女孩，孩子被一个来做民俗调查的学生带走；村里有个男人被杀，巫女因此入狱。
+z: 二十三年后，山里又有人死去。当年的孩子已经长大。
+e: Deep in the mountains of Gifu is a peak no man may climb. There a shrine maiden bore a girl, who was taken away by a student collecting folklore. A village man was killed, and the maiden went to prison for it.
+e: Twenty-three years later there is another death on the mountain. The child has grown up.
+w: 巫女|今天神社里的巫女多是帮忙的姑娘。从前在许多村子里，她是神附身说话的人，能预言，也被人惧怕。作者在研究生院学的正是文化人类学。|Today’s shrine maidens are mostly helpers. In many villages the miko was once the one through whom a god spoke, who foretold things and was feared. The author’s graduate work was in cultural anthropology.
+p: 王御滝郡神守地区|137.25|35.95|fict|岐阜県|原作 · 虚构的山村，位置仅示意|Novel · an invented mountain district, position only a guess
+b: 愛知県|祖父江|136.72|35.25
+l: 1953–2024
+a: 本名渡部章代，生于爱知县，在南山大学读完文化人类学硕士。三十岁获奖，后来把笔名的写法改成了“鸟井架南子”。
+A: Born Akiyo Watanabe in Aichi, she took a master’s degree in cultural anthropology at Nanzan University. She won at thirty, and later changed one character of her pen name.

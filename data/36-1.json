@@ -1,0 +1,110 @@
+{
+ "case": {
+  "zh": [
+   "两国的大讲堂里，全日本学生剑道大赛决赛。武南大学的副将石川在场上倒下，当着几千双眼睛被人刺死。",
+   "对手是京都体育大学的岸本。所有人都看见了，却没有人看见是怎么发生的。"
+  ],
+  "en": [
+   "The final of the all-Japan student kendo championship, in a great hall at Ryōgoku. Ishikawa of Bunan University falls during his bout, killed before a crowd.",
+   "His opponent was Kishimoto of Kyoto. Everyone was watching, and no one saw how it was done."
+  ]
+ },
+ "path": [
+  {
+   "y": 1990,
+   "ja": "剣の道殺人事件",
+   "win": true,
+   "zh": "第 36 回，与阿部阳一的《不死鸟的丧钟》同时获奖。",
+   "en": "The 36th prize, shared with A Knell for the Phoenix by Yōichi Abe."
+  }
+ ],
+ "year": [
+  {
+   "d": "4.1",
+   "ja": "花の万博",
+   "zh": "国际花与绿博览会在大阪开幕。",
+   "en": "The International Garden and Greenery Exposition opens in Osaka."
+  },
+  {
+   "d": "6.27",
+   "ja": "選考会",
+   "zh": "从 289 篇应征作品中，评委从 5 部入围作品里选出两部。",
+   "en": "From 289 entries and a shortlist of five, the judges choose two."
+  },
+  {
+   "d": "11.17",
+   "ja": "雲仙普賢岳",
+   "zh": "云仙普贤岳沉寂一百九十八年后重新喷发。",
+   "en": "Mount Unzen erupts after 198 quiet years."
+  }
+ ],
+ "word": {
+  "ja": "残心",
+  "zh": "击中之后不松懈，身体与心仍然面对着对手。剑道的“一本”要有残心才算数，得意忘形，得分就会被取消。",
+  "en": "After the blow, body and mind stay turned towards the opponent. In kendo a point counts only with zanshin. Celebrate too soon and it is taken away."
+ },
+ "screen": [],
+ "places": [
+  {
+   "ja": "両国",
+   "x": 139.793,
+   "y": 35.697,
+   "k": "book",
+   "pref": "東京都",
+   "zh": "原作 · 决赛的会场",
+   "en": "Novel · where the final is held"
+  }
+ ],
+ "author": {
+  "life": "1946–",
+  "zh": [
+   "生于埼玉县长瀞，小学教师，自己也练剑道。获奖以后仍然教了好几年书，做到教导主任。",
+   "1994 年前后转写时代小说，剑客一个接一个登场，《剑客春秋》等系列加起来有几百册。"
+  ],
+  "en": [
+   "Born in Nagatoro, Saitama, a primary-school teacher who practised kendo himself. He went on teaching for years after the prize and became a deputy head.",
+   "He then moved to historical fiction, with one swordsman after another. The series run to hundreds of volumes."
+  ],
+  "after": []
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20361",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『剣の道殺人事件』",
+   "o": "BOOK☆WALKER",
+   "u": "https://bookwalker.jp/defd1933c6-4221-4651-82d1-3b2f53d4e092/",
+   "zh": "日文原著，可试读电子版。",
+   "en": "The Japanese original as an e-book, with a sample."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第36回",
+   "http://www.mystery.or.jp/prize/detail/20361"
+  ],
+  [
+   "BOOK☆WALKER：剣の道殺人事件",
+   "https://bookwalker.jp/defd1933c6-4221-4651-82d1-3b2f53d4e092/"
+  ],
+  [
+   "日文维基百科：鳥羽亮",
+   "https://ja.wikipedia.org/wiki/鳥羽亮"
+  ],
+  [
+   "日文维基百科：1990年の日本",
+   "https://ja.wikipedia.org/wiki/1990年の日本"
+  ]
+ ],
+ "born": {
+  "pref": "埼玉県",
+  "ja": "長瀞",
+  "x": 139.11,
+  "y": 36.11
+ }
+}

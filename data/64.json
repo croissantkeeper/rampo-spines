@@ -1,0 +1,112 @@
+{
+ "case": {
+  "zh": [
+   "南极观光的包机出了故障，迫降在冰原上。导游望月和一位美国老人去找物资，目标是一座废弃的基地：到达不能极。",
+   "二战期间，纳粹在那里做过秘密实验。两条时间线，在世界最冷的地方会合。"
+  ],
+  "en": [
+   "A sightseeing charter over Antarctica breaks down and lands on the ice. The guide Mochizuki and an American passenger go to look for supplies at an abandoned base, the Pole of Inaccessibility.",
+   "During the war the Nazis carried out secret experiments there. Two lines of time meet in the coldest place on earth."
+  ]
+ },
+ "path": [
+  {
+   "y": 2018,
+   "ja": "到達不能極",
+   "win": true,
+   "zh": "第 64 回，获奖。",
+   "en": "The 64th prize."
+  }
+ ],
+ "year": [
+  {
+   "d": "4.26",
+   "ja": "選考会",
+   "zh": "从 348 篇应征作品中，评委从 4 部入围作品里选出一部。",
+   "en": "From 348 entries and a shortlist of four, the judges choose one."
+  },
+  {
+   "d": "7.6",
+   "ja": "西日本豪雨",
+   "zh": "西日本暴雨成灾，死者超过二百人。",
+   "en": "Torrential rain in western Japan kills more than two hundred."
+  },
+  {
+   "d": "9.6",
+   "ja": "北海道胆振東部地震",
+   "zh": "北海道胆振东部地震，几乎全岛停电。",
+   "en": "The Iburi earthquake blacks out almost all of Hokkaido."
+  }
+ ],
+ "word": {
+  "ja": "到達不能極",
+  "zh": "离海最远的地点。南极的那一处，苏联队在 1958 年到达，建了一座木屋，屋顶立着面向莫斯科的列宁半身像。如今房子埋在雪里，只有列宁还露在外面。",
+  "en": "The point farthest from any sea. A Soviet party reached the Antarctic one in 1958, built a hut, and set on its roof a bust of Lenin facing Moscow. The hut is under the snow now. Lenin still shows."
+ },
+ "screen": [],
+ "places": [
+  {
+   "ja": "南極・到達不能極",
+   "x": 54.97,
+   "y": -82.1,
+   "k": "book",
+   "pref": "海外",
+   "zh": "原作 · 废弃的基地",
+   "en": "Novel · the abandoned base"
+  }
+ ],
+ "author": {
+  "life": "1973–",
+  "zh": [
+   "生于东京，千叶大学物理系毕业，在公司上班，一边投稿，第五次应征获奖。前一年第 63 回没有获奖作，这部小说补上了那个空位。"
+  ],
+  "en": [
+   "Born in Tokyo, he read physics at Chiba University and worked for a company while he wrote. He won at his fifth entry. The year before no prize had been given, and this novel ended the gap."
+  ],
+  "after": []
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20641",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『到達不能極』",
+   "o": "BOOK☆WALKER",
+   "u": "https://bookwalker.jp/de42be9b31-7e3b-4dc8-84b2-2fb4d08ef83a/",
+   "zh": "日文原著，可试读电子版。",
+   "en": "The Japanese original as an e-book, with a sample."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第64回",
+   "http://www.mystery.or.jp/prize/detail/20641"
+  ],
+  [
+   "BOOK☆WALKER：到達不能極",
+   "https://bookwalker.jp/de42be9b31-7e3b-4dc8-84b2-2fb4d08ef83a/"
+  ],
+  [
+   "日文维基百科：到達不能極",
+   "https://ja.wikipedia.org/wiki/到達不能極"
+  ],
+  [
+   "日文维基百科：斉藤詠一",
+   "https://ja.wikipedia.org/wiki/斉藤詠一"
+  ],
+  [
+   "日文维基百科：2018年の日本",
+   "https://ja.wikipedia.org/wiki/2018年の日本"
+  ]
+ ],
+ "born": {
+  "pref": "東京都",
+  "ja": "東京",
+  "x": 139.75,
+  "y": 35.69
+ }
+}

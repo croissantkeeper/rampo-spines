@@ -1,0 +1,141 @@
+{
+ "case": {
+  "zh": [
+   "当红主持人死在自己房里，门从里面锁着，死因是煤气中毒。桌上有一本用暗号写的日记，警方解读之后认定是自杀，就此结案。",
+   "可是那套暗号还有第二层。多年以后，有人重新把它打开。"
+  ],
+  "en": [
+   "A popular master of ceremonies lies dead of gas in a room locked from within. On the desk is a diary in cipher. The police read it, call it suicide and close the case.",
+   "But the cipher has a second layer, and years later someone opens it again."
+  ]
+ },
+ "path": [
+  {
+   "y": 1966,
+   "ja": "四つのギター",
+   "zh": "第 12 回入围，落选。",
+   "en": "Shortlisted for the 12th prize, and loses."
+  },
+  {
+   "y": 1967,
+   "ja": "美談の報酬",
+   "zh": "第 13 回入围，落选。",
+   "en": "Shortlisted for the 13th prize, and loses."
+  },
+  {
+   "y": 1969,
+   "ja": "虚妄の残影",
+   "zh": "第 15 回入围，落选。",
+   "en": "Shortlisted for the 15th prize, and loses."
+  },
+  {
+   "y": 1970,
+   "ja": "殺意の演奏",
+   "win": true,
+   "zh": "第 16 回，获奖。",
+   "en": "The 16th prize."
+  }
+ ],
+ "year": [
+  {
+   "d": "3.14",
+   "ja": "大阪万博",
+   "zh": "日本万国博览会在大阪开幕，半年里有六千四百多万人次入场。",
+   "en": "Expo ’70 opens in Osaka and draws more than sixty-four million visits in six months."
+  },
+  {
+   "d": "7.2",
+   "ja": "選考会",
+   "zh": "从 82 篇应征作品中，评委从 5 部入围作品里选出一部。",
+   "en": "From 82 entries and a shortlist of five, the judges choose one."
+  },
+  {
+   "d": "11.25",
+   "ja": "三島由紀夫",
+   "zh": "三岛由纪夫闯入自卫队驻地演说，随后自尽。",
+   "en": "Yukio Mishima harangues troops at a Self-Defense Forces base, then kills himself."
+  }
+ ],
+ "word": {
+  "ja": "ジャズ喫茶",
+  "zh": "五六十年代，乐队在“爵士咖啡馆”里现场演奏，偶像歌手也从那里走红。作者弹着钢棒吉他在这一行混过多年，舞台后面的事他都见过。",
+  "en": "In the 1950s and 60s bands played live in “jazz coffee houses”, and pop idols were made there. The author spent years in that trade as a steel guitarist and knew what went on behind the stage."
+ },
+ "screen": [],
+ "places": [
+  {
+   "ja": "大阪市都島区",
+   "x": 135.527,
+   "y": 34.7,
+   "k": "book",
+   "pref": "大阪府",
+   "zh": "原作 · 故事开头的城市",
+   "en": "Novel · where the story begins"
+  },
+  {
+   "ja": "東京",
+   "x": 139.75,
+   "y": 35.68,
+   "k": "book",
+   "pref": "東京都",
+   "zh": "原作 · 十年后",
+   "en": "Novel · ten years later"
+  }
+ ],
+ "author": {
+  "life": "1931–2022",
+  "zh": [
+   "本名大谷一夫，生于大阪，长在浦和。念庆应大学时迷上美国音乐，中途退学，做了乐手，又做过歌手的经纪人。",
+   "第四次入围才获奖。社会派当道的年代，他和森村诚一、斋藤荣一起坚持写诡计。"
+  ],
+  "en": [
+   "Born Kazuo Ōtani in Osaka and raised in Urawa. At Keiō University he fell for American music, dropped out to play in bands, and later managed a singer.",
+   "He won at his fourth time on the shortlist. When social mysteries ruled, he, Seiichi Morimura and Sakae Saitō went on writing puzzles."
+  ],
+  "after": []
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20161",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『殺意の演奏』",
+   "o": "BOOK☆WALKER",
+   "u": "https://bookwalker.jp/de5fed2803-8e49-4f82-bd03-d34c8b2c371b/",
+   "zh": "日文原著，可试读电子版。",
+   "en": "The Japanese original as an e-book, with a sample."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第16回",
+   "http://www.mystery.or.jp/prize/detail/20161"
+  ],
+  [
+   "BOOK☆WALKER：殺意の演奏",
+   "https://bookwalker.jp/de5fed2803-8e49-4f82-bd03-d34c8b2c371b/"
+  ],
+  [
+   "日文维基百科：殺意の演奏",
+   "https://ja.wikipedia.org/wiki/殺意の演奏"
+  ],
+  [
+   "日文维基百科：大谷羊太郎",
+   "https://ja.wikipedia.org/wiki/大谷羊太郎"
+  ],
+  [
+   "日文维基百科：1970年の日本",
+   "https://ja.wikipedia.org/wiki/1970年の日本"
+  ]
+ ],
+ "born": {
+  "pref": "大阪府",
+  "ja": "東大阪",
+  "x": 135.6,
+  "y": 34.68
+ }
+}

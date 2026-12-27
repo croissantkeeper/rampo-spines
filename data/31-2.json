@@ -1,0 +1,154 @@
+{
+ "case": {
+  "zh": [
+   "前岛在一所女子高中教数学，兼任射箭部顾问。学生叫他“机器”，因为他上课之外一句话也不多说。最近，他觉得有人想杀他。",
+   "然后死的却是另一位老师。更衣室里，生活指导主任村桥中了氰化物，门从里面用木棍顶着。体育节那天，第二个人倒下了。"
+  ],
+  "en": [
+   "Maeshima teaches maths at a girls’ high school and looks after the archery club. The girls call him Machine, because he never says a word more than the lesson needs. Lately he thinks someone is trying to kill him.",
+   "The one who dies is another teacher. Murahashi, head of discipline, is found poisoned with cyanide in a changing room, the door barred from inside with a stick. On sports day there is a second death."
+  ]
+ },
+ "path": [
+  {
+   "y": 1974,
+   "ja": "アルキメデスは手を汚さない",
+   "zh": "高中二年级，偶然读到小峰元的第 19 回得奖作，从此迷上推理，也开始自己写。",
+   "en": "In the second year of high school, Higashino happens on the 19th prize winner, by Gen Komine, is hooked, and starts writing."
+  },
+  {
+   "y": 1984,
+   "ja": "魔球",
+   "zh": "投稿第 30 回，入围，落选。",
+   "en": "Shortlisted for the 30th prize, and loses."
+  },
+  {
+   "y": 1985,
+   "ja": "放課後",
+   "zh": "第 31 回，与森雅裕的《莫扎特不唱摇篮曲》同时获奖。",
+   "en": "The 31st prize, shared with Masahiro Mori’s Mozart Sings No Lullabies.",
+   "win": true
+  },
+  {
+   "y": 1988,
+   "ja": "魔球",
+   "zh": "四年前落选的那部小说出版，进了《周刊文春》年度十佳。",
+   "en": "The novel that lost four years earlier is published and makes the Shūkan Bunshun top ten."
+  }
+ ],
+ "year": [
+  {
+   "d": "5.17",
+   "ja": "男女雇用機会均等法",
+   "zh": "男女雇佣机会均等法通过。这些女高中生毕业时，招聘广告的写法会和以前不同。",
+   "en": "The Equal Employment Opportunity Act is passed. When these schoolgirls graduate, job advertisements will read differently."
+  },
+  {
+   "d": "7.2",
+   "ja": "選考会",
+   "zh": "五位评委选出两部作品。东野当时还在汽车零件厂日本电装上班。",
+   "en": "Five judges choose two books. Higashino is still working at Nippondenso, a car-parts maker."
+  },
+  {
+   "d": "8.12",
+   "ja": "日航123便",
+   "zh": "日航 123 航班在群马县坠毁，520 人遇难，4 人生还。",
+   "en": "Japan Airlines flight 123 crashes in Gunma. 520 people die and four survive."
+  }
+ ],
+ "word": {
+  "ja": "放課後",
+  "zh": "一天的课上完以后的时间。学生不再归老师管，也还没回到家里，社团、闲话和秘密都在这时候发生。书名其实另有来历：东野在金泽旅行时，车站附近有一家咖啡店叫这个名字。",
+  "en": "The time after the last lesson, when pupils are no longer the teachers’ and not yet their parents’. Clubs, gossip and secrets all belong to it. The title has another source: a café of that name near the station in Kanazawa, which Higashino noticed on a trip."
+ },
+ "screen": [
+  {
+   "date": "1986.3.27",
+   "net": "フジテレビ",
+   "ja": "木曜ドラマストリート 放課後",
+   "zh": "单集电视剧，山下真司饰前岛，志村香饰射箭部长惠子。",
+   "en": "A single-episode drama, with Shinji Yamashita as Maeshima and Kaori Shimura as Keiko, captain of the archery club."
+  }
+ ],
+ "places": [
+  {
+   "x": 136.65,
+   "y": 36.58,
+   "ja": "金沢",
+   "zh": "书名的来处 · 站前的咖啡店",
+   "en": "Source of the title · a café by the station",
+   "k": "tv",
+   "pref": "石川県"
+  }
+ ],
+ "author": {
+  "life": "1958–2026",
+  "zh": [
+   "生于大阪市生野区，父亲是钟表匠。大学读电气工学，当过射箭部部长，这段经历写进了《放学后》。",
+   "获奖后成为专职作家，写出加贺恭一郎和伽利略两个系列，在国内累计售出一亿册以上。2009 年至 2013 年任日本推理作家协会理事长。2026 年 7 月 23 日去世，六十八岁。"
+  ],
+  "en": [
+   "Born in Ikuno, Osaka, to a watchmaker’s family. Higashino studied electrical engineering and captained the university archery club, which is where After School comes from.",
+   "After the prize came a full-time career, the Kaga and Galileo series, and more than a hundred million copies sold in Japan. Higashino was president of the Mystery Writers of Japan from 2009 to 2013, and died on 23 July 2026, aged sixty-eight."
+  ],
+  "after": [
+   {
+    "y": 1999,
+    "zh": "日本推理作家协会奖，《秘密》",
+    "en": "Mystery Writers of Japan Award, for Naoko"
+   },
+   {
+    "y": 2006,
+    "zh": "直木奖，《嫌疑人X的献身》",
+    "en": "Naoki Prize, for The Devotion of Suspect X"
+   },
+   {
+    "y": 2014,
+    "zh": "吉川英治文学奖，《祈祷落幕时》",
+    "en": "Yoshikawa Eiji Prize for Literature, for The Final Curtain"
+   },
+   {
+    "y": 2024,
+    "zh": "日本推理文学大奖",
+    "en": "Japan Mystery Literature Award"
+   }
+  ]
+ },
+ "origin": [
+  {
+   "ja": "受賞のことば・選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20311",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第31回",
+   "http://www.mystery.or.jp/prize/detail/20311"
+  ],
+  [
+   "日文维基百科：放課後_(東野圭吾)",
+   "https://ja.wikipedia.org/wiki/放課後_(東野圭吾)"
+  ],
+  [
+   "日文维基百科：東野圭吾",
+   "https://ja.wikipedia.org/wiki/東野圭吾"
+  ],
+  [
+   "日文维基百科：1985年の日本",
+   "https://ja.wikipedia.org/wiki/1985年の日本"
+  ],
+  [
+   "KADOKAWA：東野圭吾さんご逝去に際して",
+   "https://www.kadokawa.co.jp/topics/17404/"
+  ]
+ ],
+ "born": {
+  "pref": "大阪府",
+  "ja": "大阪・生野",
+  "x": 135.53,
+  "y": 34.65
+ }
+}

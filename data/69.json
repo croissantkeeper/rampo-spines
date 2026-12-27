@@ -1,0 +1,116 @@
+{
+ "case": {
+  "zh": [
+   "大正十三年，鸟取。女作家田中古代子带着女儿千鸟去看《怪盗吉格玛》。戏院起火，浓烟里站着“真正的吉格玛”，当着母女的面杀了一个人。",
+   "母女两人都真有其人。千鸟会写诗，只活到七岁。"
+  ],
+  "en": [
+   "Tottori, 1924. The writer Kotoko Tanaka takes her daughter Chidori to see the film Zigomar. Fire breaks out, and in the smoke stands “the real Zigomar”, who kills a man before their eyes.",
+   "Mother and daughter both really lived. Chidori wrote poems, and died at seven."
+  ]
+ },
+ "path": [
+  {
+   "y": 1993,
+   "ja": "胸の振子",
+   "zh": "获 NHK 名古屋广播剧征集佳作。",
+   "en": "Commended in an NHK Nagoya radio-drama contest."
+  },
+  {
+   "y": 2023,
+   "ja": "蒼天の鳥",
+   "win": true,
+   "zh": "第 69 回，获奖。",
+   "en": "The 69th prize."
+  }
+ ],
+ "year": [
+  {
+   "d": "3.22",
+   "ja": "WBC 優勝",
+   "zh": "日本队时隔十四年再夺世界棒球经典赛冠军。",
+   "en": "Japan wins the World Baseball Classic for the first time in fourteen years."
+  },
+  {
+   "d": "5.8",
+   "ja": "新型コロナ 5類",
+   "zh": "新冠降为第五类传染病，口罩渐渐摘下。",
+   "en": "Covid-19 is downgraded in law, and masks begin to come off."
+  },
+  {
+   "d": "5.24",
+   "ja": "選考会",
+   "zh": "从 390 篇应征作品中，评委从 4 部入围作品里选出一部。",
+   "en": "From 390 entries and a shortlist of four, the judges choose one."
+  }
+ ],
+ "word": {
+  "ja": "ジゴマ",
+  "zh": "法国的怪盗电影，1911 年在浅草上映，轰动一时，孩子们纷纷模仿，第二年被警察禁演。少年时的江户川乱步也看得入迷。",
+  "en": "A French film about a master criminal. Shown in Asakusa in 1911 it was a sensation. Children played at Zigomar, and the next year the police banned it. The young Rampo was entranced too."
+ },
+ "screen": [],
+ "places": [
+  {
+   "ja": "鳥取",
+   "x": 134.235,
+   "y": 35.5,
+   "k": "book",
+   "pref": "鳥取県",
+   "zh": "原作 · 起火的戏院“鸟取座”",
+   "en": "Novel · the theatre that burns"
+  }
+ ],
+ "author": {
+  "life": "1967–",
+  "zh": [
+   "生于鸟取县米子，庆应大学毕业后写了三年程序，再上编剧学校。参与过《名侦探柯南》《特命系长》等许多电视剧和动画。",
+   "五十多岁写出第一部小说，写的是故乡的两个人。"
+  ],
+  "en": [
+   "Born in Yonago, Tottori. After Keiō he spent three years in software and went to scriptwriting school. He has written for a great deal of television drama and animation.",
+   "His first novel came in his fifties, about two people from his own prefecture."
+  ],
+  "after": []
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20691",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『蒼天の鳥』",
+   "o": "BOOK☆WALKER",
+   "u": "https://bookwalker.jp/dea9f33588-d5bd-423d-9e7e-8f8bd66f5cc7/",
+   "zh": "日文原著，可试读电子版。",
+   "en": "The Japanese original as an e-book, with a sample."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第69回",
+   "http://www.mystery.or.jp/prize/detail/20691"
+  ],
+  [
+   "BOOK☆WALKER：蒼天の鳥",
+   "https://bookwalker.jp/dea9f33588-d5bd-423d-9e7e-8f8bd66f5cc7/"
+  ],
+  [
+   "日文维基百科：三上幸四郎",
+   "https://ja.wikipedia.org/wiki/三上幸四郎"
+  ],
+  [
+   "日文维基百科：2023年の日本",
+   "https://ja.wikipedia.org/wiki/2023年の日本"
+  ]
+ ],
+ "born": {
+  "pref": "鳥取県",
+  "ja": "米子",
+  "x": 133.33,
+  "y": 35.43
+ }
+}

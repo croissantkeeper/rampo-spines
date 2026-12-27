@@ -1,0 +1,131 @@
+{
+ "case": {
+  "zh": [
+   "小城里接连发生恶作剧，每次都留下一句“某某课开始了”。然后一位陶艺家死了，墙上写着：“道德课开始了。杀人的是谁？”",
+   "影像记者伏见住在这里。他接下一部纪录片的摄影，拍的是多年前本地小学里的一桩杀人案，凶手只在法庭上说过一句话。"
+  ],
+  "en": [
+   "There is a run of nasty pranks in a small town, each with a note announcing a school lesson. Then a potter dies, and on the wall is written: “Ethics class will now begin. Who is the killer?”",
+   "Fushimi, a video journalist, lives there. He takes a job filming a documentary about a murder in a local school years before, whose culprit spoke only a single sentence."
+  ]
+ },
+ "path": [
+  {
+   "y": 2014,
+   "ja": "極星クラブ",
+   "zh": "第 60 回入围，落选。",
+   "en": "Shortlisted for the 60th prize, and loses."
+  },
+  {
+   "y": 2015,
+   "ja": "道徳の時間",
+   "win": true,
+   "zh": "第 61 回，获奖。",
+   "en": "The 61st prize."
+  }
+ ],
+ "year": [
+  {
+   "d": "3.14",
+   "ja": "北陸新幹線",
+   "zh": "北陆新干线通到金泽。",
+   "en": "The Hokuriku Shinkansen reaches Kanazawa."
+  },
+  {
+   "d": "4.3",
+   "ja": "選考会",
+   "zh": "从 316 篇应征作品中，评委从 5 部入围作品里选出一部。",
+   "en": "From 316 entries and a shortlist of five, the judges choose one."
+  },
+  {
+   "d": "6.17",
+   "ja": "選挙権 18歳",
+   "zh": "选举年龄由 20 岁降到 18 岁的法律通过。",
+   "en": "A law lowering the voting age from twenty to eighteen is passed."
+  }
+ ],
+ "word": {
+  "ja": "道徳の教科化",
+  "zh": "2015 年 3 月，文部科学省修改规则，把一直没有课本、不打分数的“道德时间”升为正式科目。这部小说，恰好就在那个春天获奖。",
+  "en": "In March 2015 the ministry of education changed its rules, turning “ethics time”, which had had no textbook and no marks, into a regular subject. This novel won in that same spring."
+ },
+ "screen": [],
+ "places": [
+  {
+   "ja": "鳴川市",
+   "x": 0.0,
+   "y": 0.0,
+   "k": "none",
+   "pref": "—",
+   "zh": "原作 · 虚构的城市，县名只写作“T 县”",
+   "en": "Novel · an invented town, in a prefecture called only “T”"
+  }
+ ],
+ "author": {
+  "life": "1981–",
+  "zh": [
+   "生于青森县八户，大阪艺术大学影像科毕业，住在大阪。打了十年零工，前一年以檎克比朗的笔名入围落选。",
+   "后来凭《Swan》获吉川英治文学新人奖和日本推理作家协会奖，《炸弹》成了大热作品，拍成电影。"
+  ],
+  "en": [
+   "Born in Hachinohe, Aomori, he studied film at Osaka University of Arts and lives in Osaka. After years of part-time work he was shortlisted under the name Katsuhirō Go in other characters, and lost, the year before.",
+   "Swan later won two major awards, and Bakudan, a great success, was filmed."
+  ],
+  "after": [
+   {
+    "y": 2018,
+    "zh": "大薮春彦奖",
+    "en": "Ōyabu Haruhiko Prize"
+   },
+   {
+    "y": 2020,
+    "zh": "吉川英治文学新人奖、日本推理作家协会奖（《Swan》）",
+    "en": "Yoshikawa Eiji Prize for New Writers and Mystery Writers of Japan Award, for Swan"
+   }
+  ]
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20611",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『道徳の時間』",
+   "o": "BOOK☆WALKER",
+   "u": "https://bookwalker.jp/de603819fb-dd62-4f88-8dbc-7f207f60f685/",
+   "zh": "日文原著，可试读电子版。",
+   "en": "The Japanese original as an e-book, with a sample."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第61回",
+   "http://www.mystery.or.jp/prize/detail/20611"
+  ],
+  [
+   "BOOK☆WALKER：道徳の時間",
+   "https://bookwalker.jp/de603819fb-dd62-4f88-8dbc-7f207f60f685/"
+  ],
+  [
+   "日文维基百科：道徳の時間",
+   "https://ja.wikipedia.org/wiki/道徳の時間"
+  ],
+  [
+   "日文维基百科：呉勝浩",
+   "https://ja.wikipedia.org/wiki/呉勝浩"
+  ],
+  [
+   "日文维基百科：2015年の日本",
+   "https://ja.wikipedia.org/wiki/2015年の日本"
+  ]
+ ],
+ "born": {
+  "pref": "青森県",
+  "ja": "八戸",
+  "x": 141.49,
+  "y": 40.51
+ }
+}

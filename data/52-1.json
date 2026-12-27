@@ -1,0 +1,129 @@
+{
+ "case": {
+  "zh": [
+   "京都府绫部的一位老人想自费出版一本句集，里面是他在西伯利亚战俘营写下的俳句。书还没有印，他就失踪了。同一个时候，舞鹤港发现了一具俄罗斯老妇的遗体。",
+   "六十年前的冻土上，一个中尉被斩首。答案藏在那些短短的句子里。"
+  ],
+  "en": [
+   "An old man in Ayabe, near Kyoto, wants to pay for the printing of his haiku, written in a prison camp in Siberia. Before the book can be made he vanishes. About the same time an old Russian woman is found dead at the port of Maizuru.",
+   "Sixty years before, on the frozen ground, a lieutenant was beheaded. The answer lies in those few short lines."
+  ]
+ },
+ "path": [
+  {
+   "y": 2004,
+   "ja": "黒い鶴",
+   "zh": "获立教·池袋猫头鹰文艺奖，那是纪念乱步的奖。",
+   "en": "Wins the Rikkyō Ikebukuro Fukurō prize, founded in connection with a Rampo exhibition."
+  },
+  {
+   "y": 2006,
+   "ja": "東京ダモイ",
+   "win": true,
+   "zh": "第 52 回，与早濑乱的《三年坂 火之梦》同时获奖。",
+   "en": "The 52nd prize, shared with Sannenzaka: Dream of Fire by Ran Hayase."
+  }
+ ],
+ "year": [
+  {
+   "d": "1.23",
+   "ja": "ライブドア事件",
+   "zh": "活力门社长堀江贵文被捕。",
+   "en": "Takafumi Horie, head of the internet company Livedoor, is arrested."
+  },
+  {
+   "d": "3.21",
+   "ja": "WBC 優勝",
+   "zh": "日本队夺得首届世界棒球经典赛冠军。",
+   "en": "Japan wins the first World Baseball Classic."
+  },
+  {
+   "d": "5.16",
+   "ja": "選考会",
+   "zh": "从 323 篇应征作品中，评委从 5 部入围作品里选出两部。",
+   "en": "From 323 entries and a shortlist of five, the judges choose two."
+  }
+ ],
+ "word": {
+  "ja": "ダモイ",
+  "zh": "俄语“回家”。战后约六十万日本军人被押往西伯利亚等地劳动，看守每次让他们上火车，都说“东京，达莫伊”。多数人被送往更远的营地。",
+  "en": "Russian for “homewards”. After the war some 600,000 Japanese soldiers were taken to labour in Siberia and beyond. Putting them on trains, the guards would say “Tokyo, damoi”. Most were going to another camp."
+ },
+ "screen": [],
+ "places": [
+  {
+   "ja": "綾部",
+   "x": 135.258,
+   "y": 35.3,
+   "k": "book",
+   "pref": "京都府",
+   "zh": "原作 · 写句集的老人",
+   "en": "Novel · the old man and his haiku"
+  },
+  {
+   "ja": "シベリア",
+   "x": 104.3,
+   "y": 52.3,
+   "k": "book",
+   "pref": "海外",
+   "zh": "原作 · 战俘营，区域示意",
+   "en": "Novel · the prison camp, area only"
+  }
+ ],
+ "author": {
+  "life": "1961–2023",
+  "zh": [
+   "本名石田和夫，生于京都。小学四年级读到乱步和清张，佛教大学的毕业论文写的就是江户川乱步。",
+   "当了多年广告文案，四十四岁获奖。后来的作品多写京都的刑警和听死者声音的“回忆侦探”。"
+  ],
+  "en": [
+   "Born Kazuo Ishida in Kyoto. He read Rampo and Seichō Matsumoto at ten, and wrote his thesis at Bukkyō University on Rampo.",
+   "He was a copywriter for years and won at forty-four. Later books follow Kyoto detectives, and an agency that looks for people’s memories."
+  ],
+  "after": []
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20521",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『東京ダモイ』",
+   "o": "BOOK☆WALKER",
+   "u": "https://bookwalker.jp/de61101e4e-b9ff-41a1-8e18-d435fdfedb77/",
+   "zh": "日文原著，可试读电子版。",
+   "en": "The Japanese original as an e-book, with a sample."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第52回",
+   "http://www.mystery.or.jp/prize/detail/20521"
+  ],
+  [
+   "BOOK☆WALKER：東京ダモイ",
+   "https://bookwalker.jp/de61101e4e-b9ff-41a1-8e18-d435fdfedb77/"
+  ],
+  [
+   "日文维基百科：東京ダモイ",
+   "https://ja.wikipedia.org/wiki/東京ダモイ"
+  ],
+  [
+   "日文维基百科：鏑木蓮",
+   "https://ja.wikipedia.org/wiki/鏑木蓮"
+  ],
+  [
+   "日文维基百科：2006年の日本",
+   "https://ja.wikipedia.org/wiki/2006年の日本"
+  ]
+ ],
+ "born": {
+  "pref": "京都府",
+  "ja": "京都",
+  "x": 135.76,
+  "y": 35.01
+ }
+}

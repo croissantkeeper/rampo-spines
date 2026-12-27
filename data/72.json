@@ -1,0 +1,131 @@
+{
+ "case": {
+  "zh": [
+   "东京永福町，一个女高中生在家中被枪杀，手里握着一枚奖章。那是自卫队员参加联合国维和行动后得到的纪念章。",
+   "当天送披萨到她家的本庄惠梨香，正是退役的自卫队员。同一片战地上还有过另一个人，如今靠贩药过活。"
+  ],
+  "en": [
+   "In Eifukuchō, Tokyo, a schoolgirl is shot dead at home, a medal in her hand. It is the kind given to members of the Self-Defense Forces who have served in UN peacekeeping.",
+   "Erika Honjō, who delivered a pizza there that day, is a former soldier. Another who had served in the same place now lives by selling drugs."
+  ]
+ },
+ "path": [
+  {
+   "y": 2019,
+   "ja": "歌舞伎町ON THE RUN",
+   "zh": "第 65 回入围，落选。",
+   "en": "Shortlisted for the 65th prize, and loses."
+  },
+  {
+   "y": 2021,
+   "ja": "夜が明けたら",
+   "zh": "第 67 回入围，落选。",
+   "en": "Shortlisted for the 67th prize, and loses."
+  },
+  {
+   "y": 2026,
+   "ja": "弾丸とヒマワリ",
+   "win": true,
+   "zh": "第 72 回，获奖。",
+   "en": "The 72nd prize."
+  }
+ ],
+ "year": [
+  {
+   "d": "1.27",
+   "ja": "パンダ返還",
+   "zh": "上野动物园的两只大熊猫回到中国，日本国内不再有熊猫。",
+   "en": "The two giant pandas at Ueno Zoo go back to China, leaving none in Japan."
+  },
+  {
+   "d": "2.8",
+   "ja": "総選挙",
+   "zh": "众议院选举，自民党获得战后最多的 316 席。",
+   "en": "The LDP wins 316 seats in the general election, a postwar record."
+  },
+  {
+   "d": "5.18",
+   "ja": "選考会",
+   "zh": "从 465 篇应征作品中，评委从 4 部入围作品里选出一部。",
+   "en": "From 465 entries and a shortlist of four, the judges choose one."
+  }
+ ],
+ "word": {
+  "ja": "PKO",
+  "zh": "联合国维持和平行动。1992 年立法之后，自卫队去过柬埔寨、东帝汶、南苏丹等地。能不能开枪，什么时候能开枪，每一次出发前都要争论。",
+  "en": "UN peacekeeping operations. Since the law of 1992 the Self-Defense Forces have gone to Cambodia, East Timor, South Sudan and elsewhere. Whether they may fire, and when, is argued over before every departure."
+ },
+ "screen": [],
+ "places": [
+  {
+   "ja": "永福町",
+   "x": 139.643,
+   "y": 35.676,
+   "k": "book",
+   "pref": "東京都",
+   "zh": "原作 · 案发的公寓",
+   "en": "Novel · the flat where it happens"
+  },
+  {
+   "ja": "東キアノス共和国",
+   "x": 30.0,
+   "y": 5.0,
+   "k": "fict",
+   "pref": "海外",
+   "zh": "原作 · 虚构的非洲国家，位置仅示意",
+   "en": "Novel · an invented African country, position only a guess"
+  }
+ ],
+ "author": {
+  "life": "1993–",
+  "zh": [
+   "生于东京，东京工业大学研究生院毕业，公司职员。",
+   "应征九年，第三次入围时获奖。投稿时的书名是《天使的负托》，出版时改成了现在的名字。"
+  ],
+  "en": [
+   "Born in Tokyo, a graduate of the Tokyo Institute of Technology’s graduate school, and employed by a company.",
+   "Minowa had been entering for nine years, and won at the third time on the shortlist. The manuscript was called The Angel’s Charge."
+  ],
+  "after": []
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20721",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『弾丸とヒマワリ』",
+   "o": "BOOK☆WALKER",
+   "u": "https://bookwalker.jp/dec98f0462-5273-488e-974d-e9abef163e80/",
+   "zh": "日文原著，可试读电子版。",
+   "en": "The Japanese original as an e-book, with a sample."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第72回",
+   "http://www.mystery.or.jp/prize/detail/20721"
+  ],
+  [
+   "BOOK☆WALKER：弾丸とヒマワリ",
+   "https://bookwalker.jp/dec98f0462-5273-488e-974d-e9abef163e80/"
+  ],
+  [
+   "日文维基百科：2026年の日本",
+   "https://ja.wikipedia.org/wiki/2026年の日本"
+  ],
+  [
+   "PHPオンライン：箕輪尊文",
+   "https://shuchi.php.co.jp/article/14323"
+  ]
+ ],
+ "born": {
+  "pref": "東京都",
+  "ja": "東京",
+  "x": 139.75,
+  "y": 35.69
+ }
+}

@@ -1,0 +1,110 @@
+{
+ "case": {
+  "zh": [
+   "一架大型客机的货舱里，漏出了一种能溶解铝合金的细菌。飞机还在天上，机身正一点点变脆。",
+   "有人要救它，有人要在它降落之前把它打下来。"
+  ],
+  "en": [
+   "In the hold of a jumbo jet a bacterium that eats aluminium alloy has escaped. The aircraft is still in the air, and its body is slowly growing brittle.",
+   "Some want to save it. Others want it shot down before it can land."
+  ]
+ },
+ "path": [
+  {
+   "y": 1991,
+   "ja": "ナイト・ダンサー",
+   "win": true,
+   "zh": "第 37 回，与真保裕一的《连锁》同时获奖。",
+   "en": "The 37th prize, shared with Chain by Yūichi Shimpo."
+  }
+ ],
+ "year": [
+  {
+   "d": "6.3",
+   "ja": "雲仙火砕流",
+   "zh": "云仙普贤岳发生大规模火山碎屑流，四十三人死亡或失踪。",
+   "en": "A pyroclastic flow at Mount Unzen leaves forty-three dead or missing."
+  },
+  {
+   "d": "6.27",
+   "ja": "選考会",
+   "zh": "从 261 篇应征作品中，评委从 5 部入围作品里选出两部。",
+   "en": "From 261 entries and a shortlist of five, the judges choose two."
+  },
+  {
+   "d": "11.5",
+   "ja": "宮澤内閣",
+   "zh": "宫泽喜一组阁，泡沫经济已经开始破裂。",
+   "en": "Kiichi Miyazawa becomes prime minister as the bubble economy begins to burst."
+  }
+ ],
+ "word": {
+  "ja": "スクランブル",
+  "zh": "防空识别区里出现不明飞机时，自卫队战斗机的紧急升空。冷战时期，一年有几百次，最多的 1984 年超过九百次。",
+  "en": "The emergency launch of fighters when an unknown aircraft enters the air-defence zone. In the Cold War the Self-Defense Forces did this hundreds of times a year, more than nine hundred in 1984."
+ },
+ "screen": [],
+ "places": [
+  {
+   "ja": "飛行中の旅客機",
+   "x": 0.0,
+   "y": 0.0,
+   "k": "none",
+   "pref": "—",
+   "zh": "原作 · 舞台在天上，没有固定的地点",
+   "en": "Novel · in the air, with no fixed place"
+  }
+ ],
+ "author": {
+  "life": "1958–",
+  "zh": [
+   "生于北海道带广，日本大学法学部毕业，在小公关公司上班时写成此书。航空题材是他的专长。",
+   "1997 年搬回带广。《风花》和写挽曳赛马的《挽马》都拍成了电影，后者就是《向雪许愿》。"
+  ],
+  "en": [
+   "Born in Obihiro, Hokkaido, and a law graduate of Nihon University, Narumi wrote this while at a small public-relations firm. Flying is a favourite subject.",
+   "Narumi moved back to Obihiro in 1997. Two of the novels, Kazahana and Banba, were filmed, the second as What the Snow Brings."
+  ],
+  "after": []
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20371",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『ナイト・ダンサー』",
+   "o": "BOOK☆WALKER",
+   "u": "https://bookwalker.jp/deb560f217-018b-4572-b281-d30f277cdae6/",
+   "zh": "日文原著，可试读电子版。",
+   "en": "The Japanese original as an e-book, with a sample."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第37回",
+   "http://www.mystery.or.jp/prize/detail/20371"
+  ],
+  [
+   "BOOK☆WALKER：ナイト・ダンサー",
+   "https://bookwalker.jp/deb560f217-018b-4572-b281-d30f277cdae6/"
+  ],
+  [
+   "日文维基百科：鳴海章",
+   "https://ja.wikipedia.org/wiki/鳴海章"
+  ],
+  [
+   "日文维基百科：1991年の日本",
+   "https://ja.wikipedia.org/wiki/1991年の日本"
+  ]
+ ],
+ "born": {
+  "pref": "北海道",
+  "ja": "帯広",
+  "x": 143.2,
+  "y": 42.92
+ }
+}

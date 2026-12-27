@@ -1,0 +1,128 @@
+{
+ "case": {
+  "zh": [
+   "九十九里滨的核电站里，据说有人受了一整夜的大剂量辐射而死，尸体被封进铁桶处理掉了。报社抢到独家，转眼却被说成捏造。",
+   "反应堆本身就是一间密室：穿防护服，过层层关卡，没有人肯说话。"
+  ],
+  "en": [
+   "In a nuclear plant on Kujūkuri beach, they say, a man was left all night under heavy radiation, and his body was sealed in a drum and disposed of. A newspaper has the story, and then is accused of making it up.",
+   "The reactor is a locked room in itself, with protective suits, gate after gate, and no one willing to speak."
+  ]
+ },
+ "path": [
+  {
+   "y": 1980,
+   "ja": "Ｍ８以前",
+   "zh": "第 26 回入围，落选。",
+   "en": "Shortlisted for the 26th prize, and loses."
+  },
+  {
+   "y": 1981,
+   "ja": "原子炉の蟹",
+   "win": true,
+   "zh": "第 27 回，获奖。",
+   "en": "The 27th prize."
+  }
+ ],
+ "year": [
+  {
+   "d": "3.20",
+   "ja": "ポートピア",
+   "zh": "神户人工岛博览会开幕。",
+   "en": "The Port Island exposition opens in Kobe."
+  },
+  {
+   "d": "4.18",
+   "ja": "敦賀原発",
+   "zh": "敦贺核电站的放射性泄漏被公开。这本书的投稿那时已经在评选之中。",
+   "en": "A radioactive leak at the Tsuruga nuclear plant is made public, while this very manuscript is being judged."
+  },
+  {
+   "d": "7.1",
+   "ja": "選考会",
+   "zh": "从 142 篇应征作品中，评委从 4 部入围作品里选出一部。",
+   "en": "From 142 entries and a shortlist of four, the judges choose one."
+  }
+ ],
+ "word": {
+  "ja": "原発ジプシー",
+  "zh": "1979 年，堀江邦夫写了自己在几座核电站打零工的记录，书名用了这个词：随定期检修辗转各地的转包工人。小说里失踪的，也是一家转包公司的社长。",
+  "en": "In 1979 Kunio Horie published an account of working as a casual labourer in several nuclear plants, with this phrase as its title. It meant subcontracted men who moved from plant to plant with the inspections. The man who vanishes in the novel runs such a subcontractor."
+ },
+ "screen": [
+  {
+   "date": "1987.11.17",
+   "net": "日本テレビ",
+   "ja": "原子炉の蟹",
+   "zh": "“火曜悬疑剧场”。秋吉久美子主演，把主人公改成了千叶支社的女记者。",
+   "en": "Tuesday Suspense Theatre. Kumiko Akiyoshi stars, and the hero becomes a woman reporter in the Chiba bureau."
+  }
+ ],
+ "places": [
+  {
+   "ja": "九十九里浜原発",
+   "x": 140.42,
+   "y": 35.55,
+   "k": "fict",
+   "pref": "千葉県",
+   "zh": "原作 · 虚构的核电站",
+   "en": "Novel · an invented nuclear plant"
+  }
+ ],
+ "author": {
+  "life": "1924–2002",
+  "zh": [
+   "生于和歌山县田边，东京大学哲学科毕业，在每日新闻社做到退休。小峰元是他在报社的前辈。",
+   "五十五岁退休以后才开始投稿，第一年落选，第二年获奖。后来爱写山。"
+  ],
+  "en": [
+   "Born in Tanabe, Wakayama, he read philosophy at the University of Tokyo and worked for the Mainichi newspaper until he retired. Hajime Komine had been his senior there.",
+   "Only then, at fifty-five, did he begin to enter. He lost the first year and won the second. Later he liked to write about mountains."
+  ],
+  "after": []
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20271",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『原子炉の蟹』",
+   "o": "BOOK☆WALKER",
+   "u": "https://bookwalker.jp/de624c12f1-dfe4-4121-9a79-1363e53d2ffc/",
+   "zh": "日文原著，可试读电子版。",
+   "en": "The Japanese original as an e-book, with a sample."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第27回",
+   "http://www.mystery.or.jp/prize/detail/20271"
+  ],
+  [
+   "BOOK☆WALKER：原子炉の蟹",
+   "https://bookwalker.jp/de624c12f1-dfe4-4121-9a79-1363e53d2ffc/"
+  ],
+  [
+   "日文维基百科：原子炉の蟹",
+   "https://ja.wikipedia.org/wiki/原子炉の蟹"
+  ],
+  [
+   "日文维基百科：長井彬",
+   "https://ja.wikipedia.org/wiki/長井彬"
+  ],
+  [
+   "日文维基百科：1981年の日本",
+   "https://ja.wikipedia.org/wiki/1981年の日本"
+  ]
+ ],
+ "born": {
+  "pref": "和歌山県",
+  "ja": "田辺",
+  "x": 135.38,
+  "y": 33.73
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "case": {
+  "zh": [
+   "顶尖推销员鸟井深夜去见客户，撞见两个杀手刚做完事。他们要灭口。鸟井开口说的第一句话，是在推销自己。",
+   "他活了下来，条件是进杀手的公司跑业务：两周之内，做出两亿日元。"
+  ],
+  "en": [
+   "Torii, a brilliant salesman, calls on a client late at night and walks in on two hitmen who have just finished their work. He must be silenced. So he opens his mouth, and begins to sell himself.",
+   "He lives, on one condition: he will sell for their firm, and bring in two hundred million yen in two weeks."
+  ]
+ },
+ "path": [
+  {
+   "y": 2018,
+   "ja": "マッド・バレット・アンダーグラウンド",
+   "zh": "电击小说大奖选考委员奖励奖，次年出道。",
+   "en": "A judges’ award in the Dengeki Novel Prize leads to his debut."
+  },
+  {
+   "y": 2025,
+   "ja": "殺し屋の営業術",
+   "win": true,
+   "zh": "第 71 回，获奖。",
+   "en": "The 71st prize."
+  }
+ ],
+ "year": [
+  {
+   "d": "4.13",
+   "ja": "大阪・関西万博",
+   "zh": "大阪·关西世博会开幕。",
+   "en": "Expo 2025 opens in Osaka."
+  },
+  {
+   "d": "5.22",
+   "ja": "選考会",
+   "zh": "从 402 篇应征作品中，评委从 5 部入围作品里选出一部。",
+   "en": "From 402 entries and a shortlist of five, the judges choose one."
+  },
+  {
+   "d": "10.21",
+   "ja": "高市内閣",
+   "zh": "高市早苗就任首相，是日本第一位女首相。",
+   "en": "Sanae Takaichi becomes prime minister, the first woman to hold the office."
+  }
+ ],
+ "word": {
+  "ja": "ノルマ",
+  "zh": "销售定额。它来自俄语 норма，是从西伯利亚回来的战俘带进日语的词，指每天必须完成的劳动量。八十年后，还挂在推销员的嘴边。",
+  "en": "A sales quota. It is the Russian norma, brought into Japanese by prisoners home from Siberia, for whom it meant the day’s labour. Eighty years on it is still on every salesman’s lips."
+ },
+ "screen": [
+  {
+   "date": "2026.6.15",
+   "net": "マガジンポケット",
+   "ja": "殺し屋の営業術",
+   "zh": "漫画，作画藤，在讲谈社的网站连载。",
+   "en": "A manga version, drawn by Fuji, begins on Kodansha’s site."
+  }
+ ],
+ "places": [
+  {
+   "ja": "府中",
+   "x": 139.48,
+   "y": 35.672,
+   "k": "book",
+   "pref": "東京都",
+   "zh": "原作 · 一桩业务牵涉的土地",
+   "en": "Novel · the land in one of the deals"
+  }
+ ],
+ "author": {
+  "life": "1993–",
+  "zh": [
+   "生于福冈县丰前，附近没有书店，中学时在手机网站上写小说。长崎大学毕业。",
+   "2018 年在电击小说大奖出道，写轻小说和漫画原作，然后转来写推理。"
+  ],
+  "en": [
+   "Born in Buzen, Fukuoka, in a place without a bookshop, he wrote on a mobile-phone fiction site as a schoolboy. He studied at Nagasaki University.",
+   "He began in 2018 with the Dengeki Novel Prize, writing light novels and manga stories, before he turned to mysteries."
+  ],
+  "after": [
+   {
+    "y": 2026,
+    "zh": "本屋大奖第六名",
+    "en": "Sixth in the Booksellers’ Award"
+   }
+  ]
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20711",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『殺し屋の営業術』",
+   "o": "BOOK☆WALKER",
+   "u": "https://bookwalker.jp/de99fa311f-62a4-4065-9b35-cfa876002176/",
+   "zh": "日文原著，可试读电子版。",
+   "en": "The Japanese original as an e-book, with a sample."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第71回",
+   "http://www.mystery.or.jp/prize/detail/20711"
+  ],
+  [
+   "BOOK☆WALKER：殺し屋の営業術",
+   "https://bookwalker.jp/de99fa311f-62a4-4065-9b35-cfa876002176/"
+  ],
+  [
+   "日文维基百科：殺し屋の営業術",
+   "https://ja.wikipedia.org/wiki/殺し屋の営業術"
+  ],
+  [
+   "日文维基百科：野宮有",
+   "https://ja.wikipedia.org/wiki/野宮有"
+  ],
+  [
+   "日文维基百科：2025年の日本",
+   "https://ja.wikipedia.org/wiki/2025年の日本"
+  ]
+ ],
+ "born": {
+  "pref": "福岡県",
+  "ja": "豊前",
+  "x": 131.13,
+  "y": 33.61
+ }
+}

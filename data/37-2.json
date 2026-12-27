@@ -1,0 +1,125 @@
+{
+ "case": {
+  "zh": [
+   "切尔诺贝利事故之后，受污染的食品绕道没有被列入检查的国家，进了日本。",
+   "羽川从前专查进口食品。朋友因为报道此事出了意外，他便追着一箱箱货物的来路查下去，直到自己也收到了死亡威胁。"
+  ],
+  "en": [
+   "After Chernobyl, contaminated food is reaching Japan by way of countries that no one checks.",
+   "Hagawa used to inspect imported food for a living. He follows the crates back along the route they came, until the death threats begin to reach him as well."
+  ]
+ },
+ "path": [
+  {
+   "y": 1990,
+   "ja": "代償",
+   "zh": "第 36 回入围，落选。",
+   "en": "Shortlisted for the 36th prize, and loses."
+  },
+  {
+   "y": 1991,
+   "ja": "連鎖",
+   "win": true,
+   "zh": "第 37 回，与鸣海章的《夜舞者》同时获奖。",
+   "en": "The 37th prize, shared with Night Dancer by Shō Narumi."
+  }
+ ],
+ "year": [
+  {
+   "d": "6.3",
+   "ja": "雲仙火砕流",
+   "zh": "云仙普贤岳发生大规模火山碎屑流，四十三人死亡或失踪。",
+   "en": "A pyroclastic flow at Mount Unzen leaves forty-three dead or missing."
+  },
+  {
+   "d": "6.27",
+   "ja": "選考会",
+   "zh": "从 261 篇应征作品中，评委从 5 部入围作品里选出两部。",
+   "en": "From 261 entries and a shortlist of five, the judges choose two."
+  },
+  {
+   "d": "11.5",
+   "ja": "宮澤内閣",
+   "zh": "宫泽喜一组阁，泡沫经济已经开始破裂。",
+   "en": "Kiichi Miyazawa becomes prime minister as the bubble economy begins to burst."
+  }
+ ],
+ "word": {
+  "ja": "三百七十ベクレル",
+  "zh": "切尔诺贝利事故后，日本给进口食品定下的放射性铯上限：每公斤 370 贝可。超过的退运，没有查到的，就进了市场。",
+  "en": "After Chernobyl Japan set a limit on radioactive caesium in imported food: 370 becquerels a kilogram. What went over was sent back. What was never tested went on sale."
+ },
+ "screen": [],
+ "places": [
+  {
+   "ja": "霞が関",
+   "x": 139.753,
+   "y": 35.673,
+   "k": "book",
+   "pref": "東京都",
+   "zh": "原作 · 主角任职过的厚生省",
+   "en": "Novel · the health ministry, where he once worked"
+  }
+ ],
+ "author": {
+  "life": "1961–",
+  "zh": [
+   "生于东京，在动画公司做过原画、文艺和演出，《笑面推销员》里就有他的名字。获奖后才辞职专心写小说。",
+   "早年写过一系列以小公务员为主角的惊险故事，后来有《白色严冬》和《夺取》。十三年后，他回来当了评委。"
+  ],
+  "en": [
+   "Born in Tokyo, he worked in animation as an animator, story editor and episode director, The Laughing Salesman among others, and left only after winning.",
+   "He first became known for thrillers whose heroes are minor civil servants. Whiteout and Dasshu followed. Thirteen years later he came back as a judge."
+  ],
+  "after": [
+   {
+    "y": 1996,
+    "zh": "吉川英治文学新人奖（《白色严冬》）",
+    "en": "Yoshikawa Eiji Prize for New Writers, for Whiteout"
+   },
+   {
+    "y": 1997,
+    "zh": "日本推理作家协会奖、山本周五郎奖（《夺取》）",
+    "en": "Mystery Writers of Japan Award and Yamamoto Shūgorō Prize, for Dasshu"
+   },
+   {
+    "y": 2006,
+    "zh": "新田次郎文学奖",
+    "en": "Nitta Jirō Literature Prize"
+   }
+  ]
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20371",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第37回",
+   "http://www.mystery.or.jp/prize/detail/20371"
+  ],
+  [
+   "日文维基百科：連鎖",
+   "https://ja.wikipedia.org/wiki/連鎖"
+  ],
+  [
+   "日文维基百科：真保裕一",
+   "https://ja.wikipedia.org/wiki/真保裕一"
+  ],
+  [
+   "日文维基百科：1991年の日本",
+   "https://ja.wikipedia.org/wiki/1991年の日本"
+  ]
+ ],
+ "born": {
+  "pref": "東京都",
+  "ja": "東京",
+  "x": 139.75,
+  "y": 35.69
+ }
+}

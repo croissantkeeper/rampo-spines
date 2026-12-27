@@ -1,0 +1,118 @@
+{
+ "case": {
+  "zh": [
+   "将棋八段河边真吾的女儿被人绑走。犯人要一千万日元，而且要从小飞机上投下来。",
+   "偏偏这时，河边正要向从未输过的名人挑战最高位。棋盘上的胜负和追捕同时进行，一步都不能错。"
+  ],
+  "en": [
+   "The daughter of Shingo Kawabe, a shōgi master of the eighth rank, is kidnapped. The ransom is ten million yen, to be dropped from a light aircraft.",
+   "At that very moment he must play an unbeaten champion for the highest title. The match and the manhunt run side by side, and neither allows a wrong move."
+  ]
+ },
+ "path": [
+  {
+   "y": 1963,
+   "ja": "機密",
+   "zh": "获《宝石》中篇奖。",
+   "en": "Wins Hōseki’s novella prize."
+  },
+  {
+   "y": 1963,
+   "ja": "愛と血の復活",
+   "zh": "第 9 回入围，落选。",
+   "en": "Shortlisted for the 9th prize, and loses."
+  },
+  {
+   "y": 1965,
+   "ja": "愛と血の炎",
+   "zh": "第 11 回入围，落选。",
+   "en": "Shortlisted for the 11th prize, and loses."
+  },
+  {
+   "y": 1966,
+   "ja": "殺人の棋譜",
+   "win": true,
+   "zh": "第 12 回，获奖。",
+   "en": "The 12th prize."
+  }
+ ],
+ "year": [
+  {
+   "d": "3.31",
+   "ja": "一億人",
+   "zh": "日本总人口突破一亿。",
+   "en": "Japan’s population passes one hundred million."
+  },
+  {
+   "d": "6.29",
+   "ja": "ビートルズ来日",
+   "zh": "披头士抵达日本，次日起在武道馆演出。评选会召开时，他们还在东京。",
+   "en": "The Beatles land in Japan and play the Budōkan from the next day. They are still in Tokyo when the judges meet."
+  },
+  {
+   "d": "7.1",
+   "ja": "選考会",
+   "zh": "从 118 篇应征作品中，评委从 5 部入围作品里选出一部。",
+   "en": "From 118 entries and a shortlist of five, the judges choose one."
+  }
+ ],
+ "word": {
+  "ja": "身代金",
+  "zh": "1963 年的吉展案之后，刑法在次年加进了“以勒索赎金为目的的绑架罪”。电话、赎金、交接地点，从此成了小说和现实共同的题目。",
+  "en": "After the Yoshinobu case of 1963, kidnapping for ransom was written into the criminal code the next year. The telephone call, the money and the place of handover became a subject for novels and newspapers alike."
+ },
+ "screen": [],
+ "places": [],
+ "author": {
+  "life": "1933–2024",
+  "zh": [
+   "生于东京，高中时与石原慎太郎等人办过同人杂志。东京大学法学部毕业后在横滨市政府上班，边工作边写作。",
+   "1972 年起专职写作，留下“魔法阵”三部曲和许多旅情推理。他爱将棋，写过不少关于将棋的书，还委托学者开发了早期的将棋程序。"
+  ],
+  "en": [
+   "Born in Tokyo, he ran a school literary magazine with Shintarō Ishihara and others. After law at the University of Tokyo he worked for the city of Yokohama and wrote in his spare time.",
+   "From 1972 he wrote full time, leaving the Magic Square trilogy and many travel mysteries. He loved shōgi, wrote about it often, and once asked a group of scholars for what became an early shōgi program."
+  ],
+  "after": []
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20121",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『殺人の棋譜』",
+   "o": "BOOK☆WALKER",
+   "u": "https://bookwalker.jp/de78576a0e-4e2e-4679-af48-6bcbf143706b/",
+   "zh": "日文原著，可试读电子版。",
+   "en": "The Japanese original as an e-book, with a sample."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第12回",
+   "http://www.mystery.or.jp/prize/detail/20121"
+  ],
+  [
+   "BOOK☆WALKER：殺人の棋譜",
+   "https://bookwalker.jp/de78576a0e-4e2e-4679-af48-6bcbf143706b/"
+  ],
+  [
+   "日文维基百科：斎藤栄",
+   "https://ja.wikipedia.org/wiki/斎藤栄"
+  ],
+  [
+   "日文维基百科：1966年の日本",
+   "https://ja.wikipedia.org/wiki/1966年の日本"
+  ]
+ ],
+ "born": {
+  "pref": "東京都",
+  "ja": "大田",
+  "x": 139.72,
+  "y": 35.56
+ }
+}

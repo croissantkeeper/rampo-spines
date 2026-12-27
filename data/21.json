@@ -1,0 +1,106 @@
+{
+ "case": {
+  "zh": [
+   "旅行途中拿错了包，里面有一封女人写给男人的信。去找寄信人还包，才知道她三年前就死了。收信人也不在人世。",
+   "两个死去的人怎么会通信？两个大学生绕着远路，一点一点走近答案。"
+  ],
+  "en": [
+   "On a trip someone picks up the wrong bag. In it is a letter from a woman to a man. Going to return it, he learns that she died three years ago. The man it was written to is dead as well.",
+   "How can two dead people write to each other? A pair of students, by many detours, come closer to the answer."
+  ]
+ },
+ "path": [
+  {
+   "y": 1975,
+   "ja": "蝶たちは今……",
+   "win": true,
+   "zh": "第 21 回，获奖。",
+   "en": "The 21st prize."
+  }
+ ],
+ "year": [
+  {
+   "d": "3.10",
+   "ja": "山陽新幹線",
+   "zh": "山阳新干线通到博多，新干线到了九州。",
+   "en": "The San’yō Shinkansen reaches Hakata, and Kyushu."
+  },
+  {
+   "d": "5.16",
+   "ja": "田部井淳子",
+   "zh": "田部井淳子登顶珠穆朗玛峰，是第一位登顶的女性。",
+   "en": "Junko Tabei reaches the summit of Everest, the first woman to do so."
+  },
+  {
+   "d": "6.23",
+   "ja": "選考会",
+   "zh": "从 138 篇应征作品中，评委从 5 部入围作品里选出一部。",
+   "en": "From 138 entries and a shortlist of five, the judges choose one."
+  }
+ ],
+ "word": {
+  "ja": "ディスカバー・ジャパン",
+  "zh": "国铁从 1970 年开始的旅行宣传。年轻人，尤其是年轻女性，背着包去小站和老街。旅途中的偶然相遇，成了那个年代小说的好开头。",
+  "en": "The national railways’ travel campaign, begun in 1970. The young, women above all, set out with a bag for small stations and old streets. Chance meetings on the road made good openings for the novels of the time."
+ },
+ "screen": [],
+ "places": [],
+ "author": {
+  "life": "1940–2006",
+  "zh": [
+   "本名户羽真一，生于和歌山县，早稻田大学毕业。应征时是《朝日新闻》整理部的记者。",
+   "1984 年起专职写作，后来多写昭和初年的历史谜案，《追击黄金机关车》《射杀卓别林》都是。"
+  ],
+  "en": [
+   "Born Shin’ichi Toba in Wakayama and educated at Waseda. When he entered he was a sub-editor on the Asahi newspaper.",
+   "He wrote full time from 1984, later choosing puzzles from the history of the early Shōwa years, with gold locomotives and a plot against Chaplin."
+  ],
+  "after": [
+   {
+    "y": 1982,
+    "zh": "日本推理作家协会奖短篇奖",
+    "en": "Mystery Writers of Japan Award, short stories"
+   }
+  ]
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20211",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『蝶たちは今……』",
+   "o": "BOOK☆WALKER",
+   "u": "https://bookwalker.jp/de5129dc54-ae46-4005-a7c9-381bf2aa4bbc/",
+   "zh": "日文原著，可试读电子版。",
+   "en": "The Japanese original as an e-book, with a sample."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第21回",
+   "http://www.mystery.or.jp/prize/detail/20211"
+  ],
+  [
+   "BOOK☆WALKER：蝶たちは今……",
+   "https://bookwalker.jp/de5129dc54-ae46-4005-a7c9-381bf2aa4bbc/"
+  ],
+  [
+   "日文维基百科：日下圭介",
+   "https://ja.wikipedia.org/wiki/日下圭介"
+  ],
+  [
+   "日文维基百科：1975年の日本",
+   "https://ja.wikipedia.org/wiki/1975年の日本"
+  ]
+ ],
+ "born": {
+  "pref": "和歌山県",
+  "ja": "和歌山県",
+  "x": 135.3,
+  "y": 33.95
+ }
+}

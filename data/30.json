@@ -1,0 +1,108 @@
+{
+ "case": {
+  "zh": [
+   "岐阜的深山里有一座禁止男人进入的山。巫女在那里生下一个女孩，孩子被一个来做民俗调查的学生带走；村里有个男人被杀，巫女因此入狱。",
+   "二十三年后，山里又有人死去。当年的孩子已经长大。"
+  ],
+  "en": [
+   "Deep in the mountains of Gifu is a peak no man may climb. There a shrine maiden bore a girl, who was taken away by a student collecting folklore. A village man was killed, and the maiden went to prison for it.",
+   "Twenty-three years later there is another death on the mountain. The child has grown up."
+  ]
+ },
+ "path": [
+  {
+   "y": 1984,
+   "ja": "天女の末裔",
+   "win": true,
+   "zh": "第 30 回，获奖。",
+   "en": "The 30th prize."
+  }
+ ],
+ "year": [
+  {
+   "d": "3.18",
+   "ja": "グリコ・森永事件",
+   "zh": "江崎格力高的社长被绑走，自称“怪人二十一面相”的罪犯此后连番勒索食品公司。这个名号改自乱步笔下的二十面相。",
+   "en": "The president of Ezaki Glico is abducted. The extortionists who follow sign themselves “the Monster with 21 Faces”, after Rampo’s own villain with twenty."
+  },
+  {
+   "d": "6.25",
+   "ja": "選考会",
+   "zh": "从 280 篇应征作品中，评委从 4 部入围作品里选出一部。",
+   "en": "From 280 entries and a shortlist of four, the judges choose one."
+  },
+  {
+   "d": "11.1",
+   "ja": "新紙幣",
+   "zh": "福泽谕吉、新渡户稻造、夏目漱石登上新版纸币。",
+   "en": "New banknotes appear with Fukuzawa Yukichi, Nitobe Inazō and Natsume Sōseki."
+  }
+ ],
+ "word": {
+  "ja": "巫女",
+  "zh": "今天神社里的巫女多是帮忙的姑娘。从前在许多村子里，她是神附身说话的人，能预言，也被人惧怕。作者在研究生院学的正是文化人类学。",
+  "en": "Today’s shrine maidens are mostly helpers. In many villages the miko was once the one through whom a god spoke, who foretold things and was feared. The author’s graduate work was in cultural anthropology."
+ },
+ "screen": [],
+ "places": [
+  {
+   "ja": "王御滝郡神守地区",
+   "x": 137.25,
+   "y": 35.95,
+   "k": "fict",
+   "pref": "岐阜県",
+   "zh": "原作 · 虚构的山村，位置仅示意",
+   "en": "Novel · an invented mountain district, position only a guess"
+  }
+ ],
+ "author": {
+  "life": "1953–2024",
+  "zh": [
+   "本名渡部章代，生于爱知县，在南山大学读完文化人类学硕士。三十岁获奖，后来把笔名的写法改成了“鸟井架南子”。"
+  ],
+  "en": [
+   "Born Akiyo Watanabe in Aichi, she took a master’s degree in cultural anthropology at Nanzan University. She won at thirty, and later changed one character of her pen name."
+  ],
+  "after": []
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20301",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『天女の末裔』",
+   "o": "BOOK☆WALKER",
+   "u": "https://bookwalker.jp/dece17288e-5eab-419e-85ed-a154bcb2fd2d/",
+   "zh": "日文原著，可试读电子版。",
+   "en": "The Japanese original as an e-book, with a sample."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第30回",
+   "http://www.mystery.or.jp/prize/detail/20301"
+  ],
+  [
+   "BOOK☆WALKER：天女の末裔",
+   "https://bookwalker.jp/dece17288e-5eab-419e-85ed-a154bcb2fd2d/"
+  ],
+  [
+   "日文维基百科：鳥井加南子",
+   "https://ja.wikipedia.org/wiki/鳥井加南子"
+  ],
+  [
+   "日文维基百科：1984年の日本",
+   "https://ja.wikipedia.org/wiki/1984年の日本"
+  ]
+ ],
+ "born": {
+  "pref": "愛知県",
+  "ja": "祖父江",
+  "x": 136.72,
+  "y": 35.25
+ }
+}

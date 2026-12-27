@@ -1,0 +1,122 @@
+{
+ "case": {
+  "zh": [
+   "明治四十年的栃木县谷中村。足尾铜山的矿毒毁了河与田，政府要把整个村子收走，十几户农民不肯离开。",
+   "留下来的人当中有一个被杀，凶器是田中正造的手杖。是这位为农民奔走了一生的老人动的手，还是有人要借此除掉他？"
+  ],
+  "en": [
+   "Yanaka village, Tochigi, 1907. Poison from the Ashio copper mine has ruined river and fields, and the state wants to clear the village. A handful of farmers refuse to go.",
+   "One of them is murdered, and the weapon is the walking stick of Shōzō Tanaka, the old man who has spent his life on their cause. Did he do it, or does someone want him out of the way?"
+  ]
+ },
+ "path": [
+  {
+   "y": 1970,
+   "ja": "零号試写室",
+   "zh": "以短篇出道。",
+   "en": "His first published story."
+  },
+  {
+   "y": 1971,
+   "ja": "フィルムの葬列",
+   "zh": "第 17 回入围，落选。",
+   "en": "Shortlisted for the 17th prize, and loses."
+  },
+  {
+   "y": 1974,
+   "ja": "暗黒告知",
+   "win": true,
+   "zh": "第 20 回，获奖。",
+   "en": "The 20th prize."
+  }
+ ],
+ "year": [
+  {
+   "d": "3.10",
+   "ja": "小野田寛郎",
+   "zh": "小野田宽郎在菲律宾卢邦岛结束近三十年的潜伏，投降。",
+   "en": "Hiroo Onoda surrenders on Lubang Island in the Philippines after nearly thirty years in hiding."
+  },
+  {
+   "d": "6.26",
+   "ja": "選考会",
+   "zh": "从 110 篇应征作品中，评委从 4 部入围作品里选出一部。",
+   "en": "From 110 entries and a shortlist of four, the judges choose one."
+  },
+  {
+   "d": "10.14",
+   "ja": "長嶋引退",
+   "zh": "棒球明星长嶋茂雄退役，留下一句“巨人军永远不灭”。",
+   "en": "Baseball star Shigeo Nagashima retires with the words “our Giants are immortal”."
+  }
+ ],
+ "word": {
+  "ja": "鉱毒",
+  "zh": "日本第一次大规模的公害。1901 年，田中正造辞去议员，拦住天皇的马车上书。谷中村在 1906 年被并入邻村，后来沉到了渡良濑蓄水池下面。",
+  "en": "Japan’s first great case of industrial pollution. In 1901 Shōzō Tanaka gave up his seat in parliament and tried to hand a petition to the emperor’s carriage. Yanaka was abolished in 1906 and now lies under the Watarase reservoir."
+ },
+ "screen": [],
+ "places": [
+  {
+   "ja": "谷中村",
+   "x": 139.68,
+   "y": 36.235,
+   "k": "book",
+   "pref": "栃木県",
+   "zh": "原作 · 今天的渡良濑蓄水池",
+   "en": "Novel · now the Watarase reservoir"
+  }
+ ],
+ "author": {
+  "life": "1935–2006",
+  "zh": [
+   "生于茨城县古河，离谷中村的旧址只有几公里。东北大学毕业后进松竹大船制片厂当副导演，《吸血鬼ゴケミドロ》等片的编剧栏里有他的名字。",
+   "1970 年以写制片厂的短篇出道，笔下的《没有皇帝的八月》后来拍成了电影。"
+  ],
+  "en": [
+   "Born in Koga, Ibaraki, only a few kilometres from where Yanaka stood. After Tōhoku University he joined Shochiku’s Ōfuna studio as an assistant director, and is credited on the script of Goke, Body Snatcher from Hell.",
+   "He made his debut in 1970 with a story set in the studio. His novel The August Without the Emperor was later filmed."
+  ],
+  "after": []
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20201",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『暗黒告知』",
+   "o": "BOOK☆WALKER",
+   "u": "https://bookwalker.jp/de50f8d25a-7e75-466b-b6a6-96c4484ca5ce/",
+   "zh": "日文原著，可试读电子版。",
+   "en": "The Japanese original as an e-book, with a sample."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第20回",
+   "http://www.mystery.or.jp/prize/detail/20201"
+  ],
+  [
+   "BOOK☆WALKER：暗黒告知",
+   "https://bookwalker.jp/de50f8d25a-7e75-466b-b6a6-96c4484ca5ce/"
+  ],
+  [
+   "日文维基百科：小林久三",
+   "https://ja.wikipedia.org/wiki/小林久三"
+  ],
+  [
+   "日文维基百科：1974年の日本",
+   "https://ja.wikipedia.org/wiki/1974年の日本"
+  ]
+ ],
+ "born": {
+  "pref": "茨城県",
+  "ja": "古河",
+  "x": 139.7,
+  "y": 36.18
+ }
+}

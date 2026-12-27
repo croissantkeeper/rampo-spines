@@ -1,0 +1,146 @@
+{
+ "case": {
+  "zh": [
+   "远藤瑶子剪辑电视新闻。同样的素材经过她的手，观众就会看出她想让人看出的意思。她很清楚自己有这种力量。",
+   "一盘来历不明的录像带送到她手里。节目播出以后，画面里的那个人找上门来。"
+  ],
+  "en": [
+   "Yōko Endō edits television news. Give her the same footage as anyone, and viewers will see in it what she wants them to see. She knows she has that power.",
+   "An unknown man hands her a videotape. After the programme goes out, the person on the screen comes to find her."
+  ]
+ },
+ "path": [
+  {
+   "y": 1983,
+   "ja": "V・マドンナ大戦争",
+   "zh": "获城户奖准入选，成为编剧。",
+   "en": "Runner-up for the Kido Prize, and his start as a scriptwriter."
+  },
+  {
+   "y": 1995,
+   "ja": "北緯35度の灼熱",
+   "zh": "第 41 回入围，落选。",
+   "en": "Shortlisted for the 41st prize, and loses."
+  },
+  {
+   "y": 1996,
+   "ja": "魔笛",
+   "zh": "第 42 回入围，落选。",
+   "en": "Shortlisted for the 42nd prize, and loses."
+  },
+  {
+   "y": 1997,
+   "ja": "破線のマリス",
+   "win": true,
+   "zh": "第 43 回，获奖。",
+   "en": "The 43rd prize."
+  }
+ ],
+ "year": [
+  {
+   "d": "4.1",
+   "ja": "消費税 5%",
+   "zh": "消费税率由 3% 提高到 5%。",
+   "en": "The consumption tax rises from three to five per cent."
+  },
+  {
+   "d": "6.25",
+   "ja": "選考会",
+   "zh": "从 308 篇应征作品中，评委从 5 部入围作品里选出一部。",
+   "en": "From 308 entries and a shortlist of five, the judges choose one."
+  },
+  {
+   "d": "11.24",
+   "ja": "山一證券",
+   "zh": "四大证券公司之一的山一证券宣布停业。",
+   "en": "Yamaichi Securities, one of the big four brokerages, announces that it will close."
+  }
+ ],
+ "word": {
+  "ja": "やらせ",
+  "zh": "摆拍、编造的电视画面。1993 年 NHK 一部纪录片被揭出安排演出，观众第一次认真地问：新闻里的画面是怎么来的？",
+  "en": "Staged or invented television. In 1993 an NHK documentary was found to have arranged its scenes, and viewers began to ask in earnest where the pictures on the news came from."
+ },
+ "screen": [
+  {
+   "date": "2000.3.11",
+   "net": "映画",
+   "ja": "破線のマリス",
+   "zh": "电影。野泽尚本人编剧，黑木瞳主演。",
+   "en": "Feature film from Nozawa’s own screenplay, starring Hitomi Kuroki."
+  }
+ ],
+ "places": [
+  {
+   "ja": "首都テレビ",
+   "x": 139.75,
+   "y": 35.66,
+   "k": "fict",
+   "pref": "東京都",
+   "zh": "原作 · 虚构的电视台，位置仅示意",
+   "en": "Novel · an invented television station, position only a guess"
+  }
+ ],
+ "author": {
+  "life": "1960–2004",
+  "zh": [
+   "生于名古屋，日本大学艺术学部毕业。获奖时已经是第一线的编剧，北野武首部导演作品的剧本就出自他手，两年后又有《沉睡的森林》。",
+   "连续三年入围，第三年获奖。这部小说的电影，由他自己写剧本。"
+  ],
+  "en": [
+   "Born in Nagoya, he studied film at Nihon University. By the time he won he was already a leading scriptwriter, the author of Takeshi Kitano’s first film as director. The hit serial Nemureru Mori came the next year.",
+   "He was shortlisted three years running and won in the third. He wrote the screenplay of the film himself."
+  ],
+  "after": [
+   {
+    "y": 1999,
+    "zh": "向田邦子奖",
+    "en": "Mukōda Kuniko Prize"
+   }
+  ]
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20431",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『破線のマリス』",
+   "o": "BOOK☆WALKER",
+   "u": "https://bookwalker.jp/de6a6051ec-13e4-4e42-b13a-bbdbaa70aae9/",
+   "zh": "日文原著，可试读电子版。",
+   "en": "The Japanese original as an e-book, with a sample."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第43回",
+   "http://www.mystery.or.jp/prize/detail/20431"
+  ],
+  [
+   "BOOK☆WALKER：破線のマリス",
+   "https://bookwalker.jp/de6a6051ec-13e4-4e42-b13a-bbdbaa70aae9/"
+  ],
+  [
+   "日文维基百科：破線のマリス",
+   "https://ja.wikipedia.org/wiki/破線のマリス"
+  ],
+  [
+   "日文维基百科：野沢尚",
+   "https://ja.wikipedia.org/wiki/野沢尚"
+  ],
+  [
+   "日文维基百科：1997年の日本",
+   "https://ja.wikipedia.org/wiki/1997年の日本"
+  ]
+ ],
+ "born": {
+  "pref": "愛知県",
+  "ja": "名古屋",
+  "x": 136.9,
+  "y": 35.18
+ }
+}

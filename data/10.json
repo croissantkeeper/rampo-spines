@@ -1,0 +1,110 @@
+{
+ "case": {
+  "zh": [
+   "井之头公园的棕熊笼前躺着一个男人，身上有熊的爪痕，旁边掉着一枚新兴宗教的徽章。",
+   "死者当年的战友、如今的小工厂主池见，和一个周刊记者一起追查，线索一直伸到战场上去。"
+  ],
+  "en": [
+   "A man lies dead before the brown bear’s cage in Inokashira Park, marked by claws, with the badge of a new religion beside him.",
+   "Ikemi, once his comrade in arms and now owner of a small workshop, goes after the truth with a magazine reporter. The trail runs back to the battlefield."
+  ]
+ },
+ "path": [
+  {
+   "y": 1964,
+   "ja": "蟻の木の下で",
+   "win": true,
+   "zh": "第 10 回，获奖。",
+   "en": "The 10th prize."
+  }
+ ],
+ "year": [
+  {
+   "d": "4.1",
+   "ja": "海外渡航自由化",
+   "zh": "普通人出国观光解禁，每人每年限一次。",
+   "en": "Ordinary people may travel abroad for pleasure at last, once a year each."
+  },
+  {
+   "d": "10.1",
+   "ja": "東海道新幹線",
+   "zh": "东海道新干线通车，东京到新大阪四小时。",
+   "en": "The Tōkaidō Shinkansen opens. Tokyo to Shin-Osaka takes four hours."
+  },
+  {
+   "d": "10.10",
+   "ja": "東京オリンピック",
+   "zh": "东京奥运会开幕。",
+   "en": "The Tokyo Olympics open."
+  }
+ ],
+ "word": {
+  "ja": "新興宗教",
+  "zh": "战后宗教自由，教团大量出现，在失去依靠的人中间迅速扩大。报纸用“新兴宗教”称呼它们，语气里常带着怀疑。",
+  "en": "With freedom of religion after the war, new sects sprang up and grew fast among people who had lost their bearings. The press called them “newly risen religions”, often with suspicion."
+ },
+ "screen": [],
+ "places": [
+  {
+   "ja": "井の頭公園",
+   "x": 139.573,
+   "y": 35.7,
+   "k": "book",
+   "pref": "東京都",
+   "zh": "原作 · 熊笼前的遗体",
+   "en": "Novel · the body before the bear’s cage"
+  }
+ ],
+ "author": {
+  "life": "1917–1980",
+  "zh": [
+   "本名齐藤五郎，生于东京下谷，在北京念完研究科。当过《电影旬报》记者，又去拍宣传片。",
+   "他常让动物和昆虫参与谜题。这部小说因为要求修改才通过，评委坦白说犹豫了很久。"
+  ],
+  "en": [
+   "Born Gorō Saitō in Shitaya, Tokyo, he finished his studies in Beijing. He was a reporter for the film magazine Kinema Junpo and then made publicity films.",
+   "Animals and insects often have a part in his puzzles. The judges passed this novel on condition that it be revised, and admitted to long hesitation."
+  ],
+  "after": []
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20101",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『蟻の木の下で』",
+   "o": "BOOK☆WALKER",
+   "u": "https://bookwalker.jp/de88c927f6-0b68-42a6-b6c0-6eac8e16a9f7/",
+   "zh": "日文原著，可试读电子版。",
+   "en": "The Japanese original as an e-book, with a sample."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第10回",
+   "http://www.mystery.or.jp/prize/detail/20101"
+  ],
+  [
+   "BOOK☆WALKER：蟻の木の下で",
+   "https://bookwalker.jp/de88c927f6-0b68-42a6-b6c0-6eac8e16a9f7/"
+  ],
+  [
+   "日文维基百科：西東登",
+   "https://ja.wikipedia.org/wiki/西東登"
+  ],
+  [
+   "日文维基百科：1964年",
+   "https://ja.wikipedia.org/wiki/1964年"
+  ]
+ ],
+ "born": {
+  "pref": "東京都",
+  "ja": "下谷",
+  "x": 139.78,
+  "y": 35.717
+ }
+}

@@ -1,0 +1,125 @@
+{
+ "case": {
+  "zh": [
+   "源义经没有死在平泉，他悄悄逃往北方去了。一位有名的历史学者在盛冈的旅馆里被人杀害，事情似乎和这个传说有关。",
+   "年轻记者法愿总一郎追查此案，挡在面前的是一份用古代文字写成、谁也读不懂的文书。"
+  ],
+  "en": [
+   "Yoshitsune did not die at Hiraizumi. He slipped away to the north. A well-known historian concerned with that legend is murdered in a Morioka hotel.",
+   "Sōichirō Hōgan, a cub reporter, goes after the story, and finds his way barred by an old document in a script no one can read."
+  ]
+ },
+ "path": [
+  {
+   "y": 1982,
+   "ja": "黄金流砂",
+   "win": true,
+   "zh": "第 28 回，与冈岛二人的《焦茶色的粉彩》同时获奖。",
+   "en": "The 28th prize, shared with A Pastel in Dark Brown by Futari Okajima."
+  }
+ ],
+ "year": [
+  {
+   "d": "2.8",
+   "ja": "ホテルニュージャパン",
+   "zh": "东京新日本饭店大火，三十三人死亡。",
+   "en": "Fire at the Hotel New Japan in Tokyo kills thirty-three."
+  },
+  {
+   "d": "6.23",
+   "ja": "東北新幹線",
+   "zh": "东北新干线大宫至盛冈段通车。这一回的两部获奖作，故事都在东北。",
+   "en": "The Tōhoku Shinkansen opens from Ōmiya to Morioka. Both of this year’s winners are set in the northeast."
+  },
+  {
+   "d": "7.12",
+   "ja": "選考会",
+   "zh": "从 230 篇应征作品中，评委从 6 部入围作品里选出两部。",
+   "en": "From 230 entries and a shortlist of six, the judges choose two."
+  }
+ ],
+ "word": {
+  "ja": "義経北行伝説",
+  "zh": "1189 年，源义经在平泉自尽。但东北到北海道的许多地方，都有他路过、投宿、留下东西的传说，甚至说他渡海成了成吉思汗。",
+  "en": "In 1189 Yoshitsune killed himself at Hiraizumi. Yet all along the northeast and into Hokkaido places claim that he passed by, slept or left something behind. Some even have him cross the sea to become Genghis Khan."
+ },
+ "screen": [],
+ "places": [
+  {
+   "ja": "盛岡",
+   "x": 141.15,
+   "y": 39.7,
+   "k": "book",
+   "pref": "岩手県",
+   "zh": "原作 · 学者遇害的旅馆",
+   "en": "Novel · the hotel where the scholar is killed"
+  },
+  {
+   "ja": "平泉",
+   "x": 141.11,
+   "y": 38.99,
+   "k": "book",
+   "pref": "岩手県",
+   "zh": "原作 · 传说开始的地方",
+   "en": "Novel · where the legend begins"
+  }
+ ],
+ "author": {
+  "life": "1941–2012",
+  "zh": [
+   "本名广屿文彦，生于岩手县一关，学习院大学毕业，在《岩手日报》当记者。笔名来自家旁边的中津川。",
+   "获奖后辞职，终生住在盛冈写作。"
+  ],
+  "en": [
+   "Born Fumihiko Hiroshima in Ichinoseki. After Gakushūin University he was a reporter on the Iwate Nippō. The Nakatsu river, which ran beside his house, gave him his pen name.",
+   "He resigned after the prize, and lived and wrote in Morioka for the rest of his life."
+  ],
+  "after": [
+   {
+    "y": 1985,
+    "zh": "角川小说奖",
+    "en": "Kadokawa Novel Prize"
+   }
+  ]
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20281",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『黄金流砂』",
+   "o": "BOOK☆WALKER",
+   "u": "https://bookwalker.jp/dead396602-4815-4c5d-8951-648f4b41e71f/",
+   "zh": "日文原著，可试读电子版。",
+   "en": "The Japanese original as an e-book, with a sample."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第28回",
+   "http://www.mystery.or.jp/prize/detail/20281"
+  ],
+  [
+   "BOOK☆WALKER：黄金流砂",
+   "https://bookwalker.jp/dead396602-4815-4c5d-8951-648f4b41e71f/"
+  ],
+  [
+   "日文维基百科：中津文彦",
+   "https://ja.wikipedia.org/wiki/中津文彦"
+  ],
+  [
+   "日文维基百科：1982年の日本",
+   "https://ja.wikipedia.org/wiki/1982年の日本"
+  ]
+ ],
+ "born": {
+  "pref": "岩手県",
+  "ja": "一関",
+  "x": 141.13,
+  "y": 38.93
+ }
+}

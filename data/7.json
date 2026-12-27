@@ -1,0 +1,122 @@
+{
+ "case": {
+  "zh": [
+   "神户的中国人陶展文开着一家小菜馆，也会看病，会拳法。相识的老人在自己屋里被人杀害，他便动手去查。",
+   "陈舜臣把一个华侨侦探写进了日本推理小说，写得从容、幽默，不急着说教。"
+  ],
+  "en": [
+   "Tō Tenbun, a Chinese man in Kobe, runs a small restaurant and knows medicine and martial arts. When an old acquaintance is murdered in his room, he sets about finding out why.",
+   "Chin Shunshin brought a Chinese detective into Japanese crime fiction, with ease and humour and no hurry to lecture."
+  ]
+ },
+ "path": [
+  {
+   "y": 1960,
+   "ja": "風のなか",
+   "zh": "以陈左其之名入围文学界新人奖。",
+   "en": "Shortlisted for the Bungakukai prize as Chin Saki."
+  },
+  {
+   "y": 1961,
+   "ja": "枯草の根",
+   "win": true,
+   "zh": "第 7 回，获奖。",
+   "en": "The 7th prize."
+  }
+ ],
+ "year": [
+  {
+   "d": "4.3",
+   "ja": "連続テレビ小説",
+   "zh": "NHK 开播第一部晨间连续剧《女儿与我》。",
+   "en": "NHK begins its first morning serial drama, Musume to Watashi."
+  },
+  {
+   "d": "4.12",
+   "ja": "ガガーリン",
+   "zh": "苏联人加加林进入太空，日本报纸争相报道。",
+   "en": "Yuri Gagarin of the Soviet Union goes into space, front-page news in Japan too."
+  },
+  {
+   "d": "9.16",
+   "ja": "第二室戸台風",
+   "zh": "第二室户台风登陆，大阪湾沿岸受灾严重。",
+   "en": "The second Muroto typhoon strikes, with heavy damage around Osaka Bay."
+  }
+ ],
+ "word": {
+  "ja": "華僑",
+  "zh": "1868 年神户开港之后，广东、福建、浙江等地的商人陆续来此定居。南京町和海岸通一带的商行、菜馆与会馆，就是这部小说的世界。",
+  "en": "After Kobe opened as a port in 1868, merchants from Guangdong, Fujian and Zhejiang settled there. Their trading houses, restaurants and clubs are the world of this novel."
+ },
+ "screen": [],
+ "places": [
+  {
+   "ja": "神戸",
+   "x": 135.19,
+   "y": 34.688,
+   "k": "book",
+   "pref": "兵庫県",
+   "zh": "原作 · 陶展文与华侨们生活的港城",
+   "en": "Novel · the port city of Tō Tenbun and his friends"
+  }
+ ],
+ "author": {
+  "life": "1924–2015",
+  "zh": [
+   "生于神户元町，祖籍台湾。在大阪外国语学校学印地语和波斯语，司马辽太郎低他一年级，两人是一生的朋友。",
+   "获奖后转向中国历史，写下《鸦片战争》《小说十八史略》等书。三十七岁的这部处女长篇，是他的起点。"
+  ],
+  "en": [
+   "Born in Motomachi, Kobe, to a family from Taiwan. He studied Hindi and Persian at the Osaka School of Foreign Languages, where Ryōtarō Shiba, a lifelong friend, was a year below him.",
+   "He later turned to Chinese history and wrote The Opium War and many other books. It began with this first novel, at thirty-seven."
+  ],
+  "after": [
+   {
+    "y": 1969,
+    "zh": "直木奖",
+    "en": "Naoki Prize"
+   }
+  ]
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20071",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『枯草の根』",
+   "o": "BOOK☆WALKER",
+   "u": "https://bookwalker.jp/deae91343d-78b2-4c97-9008-3a570665ee4c/",
+   "zh": "日文原著，可试读电子版。",
+   "en": "The Japanese original as an e-book, with a sample."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第7回",
+   "http://www.mystery.or.jp/prize/detail/20071"
+  ],
+  [
+   "BOOK☆WALKER：枯草の根",
+   "https://bookwalker.jp/deae91343d-78b2-4c97-9008-3a570665ee4c/"
+  ],
+  [
+   "日文维基百科：陳舜臣",
+   "https://ja.wikipedia.org/wiki/陳舜臣"
+  ],
+  [
+   "日文维基百科：1961年",
+   "https://ja.wikipedia.org/wiki/1961年"
+  ]
+ ],
+ "born": {
+  "pref": "兵庫県",
+  "ja": "神戸・元町",
+  "x": 135.188,
+  "y": 34.69
+ }
+}

@@ -1,0 +1,122 @@
+{
+ "case": {
+  "zh": [
+   "警视厅外事课收到情报：现任国会议员当中，有一个替中国工作的人，已经潜伏多年。",
+   "警察厅派来一位女理事官坐镇，老刑警们各查各的，谁也不把手里的东西全摊开。怀疑渐渐指向最有希望当上首相的那个人。"
+  ],
+  "en": [
+   "The foreign affairs section of the Tokyo police is told that a sitting member of parliament works for China, and has done for years.",
+   "The national agency sends a woman to take charge. The old hands go their own ways, and none will show all his cards. Suspicion settles on the man most likely to be the next prime minister."
+  ]
+ },
+ "path": [
+  {
+   "y": 2007,
+   "ja": "鼻",
+   "zh": "获日本恐怖小说大奖短篇奖。",
+   "en": "Wins the short-story award of the Japan Horror Novel Prize."
+  },
+  {
+   "y": 2007,
+   "ja": "沈底魚",
+   "win": true,
+   "zh": "第 53 回，获奖。",
+   "en": "The 53rd prize."
+  }
+ ],
+ "year": [
+  {
+   "d": "1.9",
+   "ja": "防衛省",
+   "zh": "防卫厅升格为防卫省。",
+   "en": "The Defense Agency becomes the Ministry of Defense."
+  },
+  {
+   "d": "5.14",
+   "ja": "選考会",
+   "zh": "从 343 篇应征作品中，评委从 5 部入围作品里选出一部。",
+   "en": "From 343 entries and a shortlist of five, the judges choose one."
+  },
+  {
+   "d": "10.1",
+   "ja": "郵政民営化",
+   "zh": "日本邮政民营化。",
+   "en": "Japan’s postal service is privatised."
+  }
+ ],
+ "word": {
+  "ja": "沈底魚",
+  "zh": "沉在水底不动的鱼。情报行话里指长年潜伏、平时什么也不做的间谍，等到需要的那一天才浮上来。英语叫 sleeper。",
+  "en": "A fish that lies still at the bottom. In the trade it is a spy who does nothing for years and comes up only on the day he is needed. English says “sleeper”."
+ },
+ "screen": [],
+ "places": [
+  {
+   "ja": "警視庁",
+   "x": 139.752,
+   "y": 35.677,
+   "k": "book",
+   "pref": "東京都",
+   "zh": "原作 · 外事课的搜查本部",
+   "en": "Novel · headquarters of the inquiry"
+  }
+ ],
+ "author": {
+  "life": "1967–",
+  "zh": [
+   "生于静冈县，早稻田大学中途退学，在桑拿和漫画咖啡馆干了十年。三十六岁辞职，在图书馆里读了一年书，然后开始写。",
+   "2007 年同时拿下乱步奖和日本恐怖小说大奖短篇奖。《抓住救命稻草的野兽们》后来在韩国拍成电影。"
+  ],
+  "en": [
+   "Born in Shizuoka, he left Waseda and worked ten years in saunas and manga cafés. At thirty-six he resigned, spent a year reading in a library, and began to write.",
+   "In 2007 he won both this prize and the short-story award of the Japan Horror Novel Prize. A later novel was filmed in Korea as Beasts Clawing at Straws."
+  ],
+  "after": [
+   {
+    "y": 2009,
+    "zh": "日本推理作家协会奖短篇奖",
+    "en": "Mystery Writers of Japan Award, short stories"
+   }
+  ]
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20531",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『沈底魚』",
+   "o": "BOOK☆WALKER",
+   "u": "https://bookwalker.jp/de3dffa5c6-5fc7-431d-ab26-f471c93ee62c/",
+   "zh": "日文原著，可试读电子版。",
+   "en": "The Japanese original as an e-book, with a sample."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第53回",
+   "http://www.mystery.or.jp/prize/detail/20531"
+  ],
+  [
+   "BOOK☆WALKER：沈底魚",
+   "https://bookwalker.jp/de3dffa5c6-5fc7-431d-ab26-f471c93ee62c/"
+  ],
+  [
+   "日文维基百科：曽根圭介",
+   "https://ja.wikipedia.org/wiki/曽根圭介"
+  ],
+  [
+   "日文维基百科：2007年の日本",
+   "https://ja.wikipedia.org/wiki/2007年の日本"
+  ]
+ ],
+ "born": {
+  "pref": "静岡県",
+  "ja": "静岡県",
+  "x": 138.4,
+  "y": 34.98
+ }
+}

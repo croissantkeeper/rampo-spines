@@ -1,0 +1,125 @@
+{
+ "case": {
+  "zh": [
+   "纽约，一架载着要人的客机坠毁。莫斯科，输油管爆炸。两件相隔万里的事，背后像是同一只手。",
+   "冷战刚要结束，有人不愿意它结束。全书几乎没有日本人出场。"
+  ],
+  "en": [
+   "In New York an airliner carrying important people crashes. Near Moscow a pipeline explodes. Half a world apart, the two seem to be the work of one hand.",
+   "The Cold War is about to end, and someone does not want it to. Hardly a Japanese character appears."
+  ]
+ },
+ "path": [
+  {
+   "y": 1989,
+   "ja": "クレムリンの道化師",
+   "zh": "第 35 回入围，落选。",
+   "en": "Shortlisted for the 35th prize, and loses."
+  },
+  {
+   "y": 1990,
+   "ja": "フェニックスの弔鐘",
+   "win": true,
+   "zh": "第 36 回，与鸟羽亮的《剑道杀人事件》同时获奖。",
+   "en": "The 36th prize, shared with Murder on the Way of the Sword by Ryō Toba."
+  }
+ ],
+ "year": [
+  {
+   "d": "4.1",
+   "ja": "花の万博",
+   "zh": "国际花与绿博览会在大阪开幕。",
+   "en": "The International Garden and Greenery Exposition opens in Osaka."
+  },
+  {
+   "d": "6.27",
+   "ja": "選考会",
+   "zh": "从 289 篇应征作品中，评委从 5 部入围作品里选出两部。",
+   "en": "From 289 entries and a shortlist of five, the judges choose two."
+  },
+  {
+   "d": "11.17",
+   "ja": "雲仙普賢岳",
+   "zh": "云仙普贤岳沉寂一百九十八年后重新喷发。",
+   "en": "Mount Unzen erupts after 198 quiet years."
+  }
+ ],
+ "word": {
+  "ja": "ペレストロイカ",
+  "zh": "俄语“改革”，戈尔巴乔夫的口号，八十年代末的日本报纸天天都有。作品获奖的 1990 年，两德统一；第二年，苏联就不在了。",
+  "en": "Russian for “restructuring”, Gorbachev’s slogan, in every Japanese paper at the end of the 1980s. In 1990, the year of this prize, Germany was united. A year later there was no Soviet Union."
+ },
+ "screen": [],
+ "places": [
+  {
+   "ja": "ニューヨーク",
+   "x": -74.0,
+   "y": 40.7,
+   "k": "book",
+   "pref": "海外",
+   "zh": "原作 · 坠机",
+   "en": "Novel · the crash"
+  },
+  {
+   "ja": "モスクワ",
+   "x": 37.62,
+   "y": 55.75,
+   "k": "book",
+   "pref": "海外",
+   "zh": "原作 · 管道爆炸",
+   "en": "Novel · the explosion"
+  }
+ ],
+ "author": {
+  "life": "1960–",
+  "zh": [
+   "生于德岛，学习院大学法学部毕业，日本经济新闻社编辑。前一年入围的《克里姆林的小丑》里，一个日本人也没有。",
+   "这一次，他只让一位日本首相露了面。"
+  ],
+  "en": [
+   "Born in Tokushima, he read law at Gakushūin and was an editor at the Nikkei newspaper. The Kremlin Clown, shortlisted the year before, had no Japanese in it at all.",
+   "This time he let in one, the prime minister."
+  ],
+  "after": []
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20361",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『フェニックスの弔鐘』",
+   "o": "講談社",
+   "u": "https://www.kodansha.co.jp/book/products/0000203914",
+   "zh": "日文原著的出版社页面。",
+   "en": "The publisher’s page for the Japanese original."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第36回",
+   "http://www.mystery.or.jp/prize/detail/20361"
+  ],
+  [
+   "講談社：フェニックスの弔鐘",
+   "https://www.kodansha.co.jp/book/products/0000203914"
+  ],
+  [
+   "日文维基百科：阿部陽一",
+   "https://ja.wikipedia.org/wiki/阿部陽一"
+  ],
+  [
+   "日文维基百科：1990年の日本",
+   "https://ja.wikipedia.org/wiki/1990年の日本"
+  ]
+ ],
+ "born": {
+  "pref": "徳島県",
+  "ja": "徳島",
+  "x": 134.55,
+  "y": 34.07
+ }
+}

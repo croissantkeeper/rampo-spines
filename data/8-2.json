@@ -1,0 +1,106 @@
+{
+ "case": {
+  "zh": [
+   "大食品公司的社长被人杀害，遗体旁摆着白菊与彼岸花。是为了遗产，还是公司里的权力之争？",
+   "年轻检事城户怀疑美丽的遗孀与前社长秘书，对面坐着的是一位老练的律师。写办案的人自己当过检事，侦查的每一步都有实感。"
+  ],
+  "en": [
+   "The president of a big food company is found murdered among white chrysanthemums and red spider lilies. Was it the inheritance, or a struggle within the firm?",
+   "The young prosecutor Kido suspects the beautiful widow and the president’s former secretary. Facing him is a wily defence lawyer. The author had been a prosecutor himself, and every step of the case feels real."
+  ]
+ },
+ "path": [
+  {
+   "y": 1959,
+   "ja": "ある殺意",
+   "zh": "出版第一部短篇集。",
+   "en": "His first collection of stories."
+  },
+  {
+   "y": 1962,
+   "ja": "華やかな死体",
+   "win": true,
+   "zh": "第 8 回，与户川昌子的《大幻影》同时获奖。",
+   "en": "The 8th prize, shared with The Great Illusion by Masako Togawa."
+  }
+ ],
+ "year": [
+  {
+   "d": "2.1",
+   "ja": "一千万都市",
+   "zh": "东京都的常住人口推算超过一千万，成为世界上第一座千万人口的城市。",
+   "en": "Tokyo’s population is estimated to have passed ten million, the first city in the world to do so."
+  },
+  {
+   "d": "7.31",
+   "ja": "選考会",
+   "zh": "从 96 篇应征作品中，评委从 6 部入围作品里选出两部。",
+   "en": "From 96 entries and a shortlist of six, the judges choose two."
+  },
+  {
+   "d": "8.12",
+   "ja": "太平洋ひとりぼっち",
+   "zh": "堀江谦一独自驾小帆船横渡太平洋，抵达旧金山。",
+   "en": "Ken’ichi Horie reaches San Francisco after crossing the Pacific alone in a small yacht."
+  }
+ ],
+ "word": {
+  "ja": "カッパの本",
+  "zh": "光文社的廉价新书丛书，六十年代的畅销书工厂。佐贺潜的《民法入门》《刑法入门》就出在这里，让上班族第一次读起了法律。",
+  "en": "Kōbunsha’s cheap paperbacks, a bestseller factory of the 1960s. Saga’s introductions to civil and criminal law came out here, and set office workers reading about the law."
+ },
+ "screen": [],
+ "places": [],
+ "author": {
+  "life": "1909–1970",
+  "zh": [
+   "本名松下幸德。祖上是佐贺藩人，笔名既指家乡，也谐音“探せん”。中央大学在学时通过司法考试，先当检事，后开律师事务所。",
+   "听一位作家说靠采访就能写小说，他便自己动起笔来。获奖后写的法律入门书大卖。"
+  ],
+  "en": [
+   "Born Yukinori Matsushita to a family from the Saga domain, which gave him his pen name, with a pun on searching. He passed the bar while at Chūō University, and was first a prosecutor and then a lawyer.",
+   "He took up fiction after a novelist who had interviewed him turned the talk into a book. His later introductions to the law sold in huge numbers."
+  ],
+  "after": []
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20081",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『華やかな死体』",
+   "o": "BOOK☆WALKER",
+   "u": "https://bookwalker.jp/def7b5b0ab-c408-4614-98fe-b29c66284e64/",
+   "zh": "日文原著，可试读电子版。",
+   "en": "The Japanese original as an e-book, with a sample."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第8回",
+   "http://www.mystery.or.jp/prize/detail/20081"
+  ],
+  [
+   "BOOK☆WALKER：華やかな死体",
+   "https://bookwalker.jp/def7b5b0ab-c408-4614-98fe-b29c66284e64/"
+  ],
+  [
+   "日文维基百科：佐賀潜",
+   "https://ja.wikipedia.org/wiki/佐賀潜"
+  ],
+  [
+   "日文维基百科：1962年",
+   "https://ja.wikipedia.org/wiki/1962年"
+  ]
+ ],
+ "born": {
+  "pref": "東京都",
+  "ja": "東京",
+  "x": 139.77,
+  "y": 35.68
+ }
+}

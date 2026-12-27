@@ -1,0 +1,124 @@
+{
+ "case": {
+  "zh": [
+   "小行星就要撞上日本，人几乎逃光了。小春还留在福冈，照旧去太宰府的驾校学车，教练是伊佐川。",
+   "有一天，教练车的后备箱里出现一具女人的尸体。伊佐川以前是刑警。地球快要没有了，两个人还是查了起来。"
+  ],
+  "en": [
+   "An asteroid is about to hit Japan and almost everyone has fled. Koharu is still in Fukuoka, still taking lessons at a driving school in Dazaifu with an instructor called Isagawa.",
+   "One day there is a woman’s body in the boot of the training car. Isagawa used to be a detective. With the world about to end, the two of them begin to investigate."
+  ]
+ },
+ "path": [
+  {
+   "y": 2013,
+   "ja": "探偵、青の時代",
+   "zh": "初中三年级左右，读到有栖川有栖的一个短篇，开始写作。",
+   "en": "At about fourteen, a short story by Alice Arisugawa starts Araki writing."
+  },
+  {
+   "y": 2022,
+   "ja": "此の世の果ての殺人",
+   "zh": "第 68 回，五位评委一致通过。二十三岁，历届最年轻的得主。",
+   "en": "The 68th prize, by agreement of all five judges. At twenty-three, Araki is the youngest winner so far.",
+   "win": true
+  }
+ ],
+ "year": [
+  {
+   "d": "4.1",
+   "ja": "成年年齢 18歳",
+   "zh": "成年年龄从二十岁降到十八岁。",
+   "en": "The age of majority comes down from twenty to eighteen."
+  },
+  {
+   "d": "5.17",
+   "ja": "選考会",
+   "zh": "疫情还没有过去，五位评委在线上开会。评的是一部写世界末日的小说。",
+   "en": "With the pandemic not yet over, the five judges meet online, to discuss a novel about the end of the world."
+  },
+  {
+   "d": "7.8",
+   "ja": "安倍晋三銃撃",
+   "zh": "前首相安倍晋三在奈良街头演说时遭枪击身亡。",
+   "en": "The former prime minister Shinzō Abe is shot dead while making a speech in the street in Nara."
+  }
+ ],
+ "word": {
+  "ja": "自動車教習所",
+  "zh": "学车的学校。场内有红绿灯、坡道和平交道口，是一座缩小的城。地球快没有了，小春仍然一课一课往下学，这就是小说的起点。",
+  "en": "A driving school. Its practice course has traffic lights, a slope and a level crossing, like a town made small. The world is ending and Koharu goes on with her lessons one by one. The novel begins there."
+ },
+ "screen": [],
+ "places": [
+  {
+   "x": 130.52,
+   "y": 33.51,
+   "ja": "太宰府",
+   "zh": "原作 · 驾校",
+   "en": "Novel · the driving school",
+   "k": "book",
+   "pref": "福岡県"
+  }
+ ],
+ "author": {
+  "life": "1998–",
+  "zh": [
+   "福冈县出身，毕业于九州大学文学部。小说写的就是自己熟悉的地方。",
+   "第二部长篇《断裂的锁链与光的碎片》入围吉川英治文学新人奖。2026 年 7 月出版短篇集《新郎是杀人魔》。"
+  ],
+  "en": [
+   "From Fukuoka, a graduate of the Faculty of Letters at Kyushu University, writing about familiar ground.",
+   "The second novel, A Broken Chain and Scraps of Light, was shortlisted for the Yoshikawa Eiji Prize for New Writers. A book of stories, The Bridegroom Is a Killer, came out in July 2026."
+  ],
+  "after": []
+ },
+ "origin": [
+  {
+   "ja": "受賞のことば・選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20681",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『此の世の果ての殺人』",
+   "o": "講談社",
+   "u": "https://www.kodansha.co.jp/book/products/0000422780",
+   "zh": "日文原著现行文库版，2026 年 3 月出版。",
+   "en": "The Japanese original, in the paperback edition of March 2026."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第68回",
+   "http://www.mystery.or.jp/prize/detail/20681"
+  ],
+  [
+   "日文维基百科：荒木あかね",
+   "https://ja.wikipedia.org/wiki/荒木あかね"
+  ],
+  [
+   "日文维基百科：2022年の日本",
+   "https://ja.wikipedia.org/wiki/2022年の日本"
+  ],
+  [
+   "日文维基百科：自動車教習所",
+   "https://ja.wikipedia.org/wiki/自動車教習所"
+  ],
+  [
+   "講談社：此の世の果ての殺人",
+   "https://www.kodansha.co.jp/book/products/0000422780"
+  ],
+  [
+   "講談社：单行本页面",
+   "https://www.kodansha.co.jp/book/products/0000368583"
+  ]
+ ],
+ "born": {
+  "pref": "福岡県",
+  "ja": "福岡県",
+  "x": 130.4,
+  "y": 33.59
+ }
+}

@@ -1,0 +1,122 @@
+{
+ "case": {
+  "zh": [
+   "报社录取了一名成绩优异的女生。周刊随即爆料：她是二十年前绑架案犯人的女儿。",
+   "社长下令重新调查那桩旧案。任务落到坐冷板凳的梶头上，他当年就跑过这条新闻。"
+  ],
+  "en": [
+   "A newspaper offers a job to a brilliant young woman. A weekly magazine then reveals that her father was the kidnapper in a case twenty years ago.",
+   "The owner orders the old case to be gone over again. The task falls to Kaji, long since sidelined, who had covered it at the time."
+  ]
+ },
+ "path": [
+  {
+   "y": 2003,
+   "ja": "翳りゆく夏",
+   "win": true,
+   "zh": "第 49 回，与不知火京介的《配对》同时获奖。",
+   "en": "The 49th prize, shared with Matchmake by Kyōsuke Shiranui."
+  }
+ ],
+ "year": [
+  {
+   "d": "4.25",
+   "ja": "六本木ヒルズ",
+   "zh": "六本木新城开业。",
+   "en": "Roppongi Hills opens."
+  },
+  {
+   "d": "5.23",
+   "ja": "選考会",
+   "zh": "从 356 篇应征作品中，评委从 5 部入围作品里选出两部。",
+   "en": "From 356 entries and a shortlist of five, the judges choose two."
+  },
+  {
+   "d": "12.1",
+   "ja": "地上デジタル放送",
+   "zh": "东京、大阪、名古屋开始数字地面电视广播。",
+   "en": "Digital terrestrial television begins in Tokyo, Osaka and Nagoya."
+  }
+ ],
+ "word": {
+  "ja": "内定",
+  "zh": "大四学生毕业前拿到的录用承诺。一年一次，全国同时，拿不到就难有第二次机会。书里的问题是：父亲犯过的罪，算不算她的履历？",
+  "en": "The promise of a job made to a student before graduation. It comes once a year, for everyone at the same time, and there is seldom a second chance. The question of the novel is whether a father’s crime is part of her record."
+ },
+ "screen": [
+  {
+   "date": "2015.1.18",
+   "net": "WOWOW",
+   "ja": "翳りゆく夏",
+   "zh": "五集连续剧，渡部笃郎主演。",
+   "en": "A five-part serial starring Atsurō Watabe."
+  }
+ ],
+ "places": [
+  {
+   "ja": "横須賀",
+   "x": 139.67,
+   "y": 35.28,
+   "k": "book",
+   "pref": "神奈川県",
+   "zh": "原作 · 二十年前的绑架案",
+   "en": "Novel · the kidnapping, twenty years ago"
+  }
+ ],
+ "author": {
+  "life": "1955–",
+  "zh": [
+   "生于大阪，早稻田大学毕业后进日本放送电台。三十多岁开始写作，投稿十几年后获奖，时年四十七岁。",
+   "获奖后仍在广播和电视台上班，写作只在业余。"
+  ],
+  "en": [
+   "Born in Osaka, Akai joined the radio company Nippon Broadcasting after Waseda, began to write past thirty, and won this prize at forty-seven.",
+   "The job in broadcasting went on, with the writing done in spare time."
+  ],
+  "after": []
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20491",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『翳りゆく夏』",
+   "o": "BOOK☆WALKER",
+   "u": "https://bookwalker.jp/de63d3c255-740c-42f4-88e0-18ef0396127f/",
+   "zh": "日文原著，可试读电子版。",
+   "en": "The Japanese original as an e-book, with a sample."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第49回",
+   "http://www.mystery.or.jp/prize/detail/20491"
+  ],
+  [
+   "BOOK☆WALKER：翳りゆく夏",
+   "https://bookwalker.jp/de63d3c255-740c-42f4-88e0-18ef0396127f/"
+  ],
+  [
+   "日文维基百科：翳りゆく夏",
+   "https://ja.wikipedia.org/wiki/翳りゆく夏"
+  ],
+  [
+   "日文维基百科：赤井三尋",
+   "https://ja.wikipedia.org/wiki/赤井三尋"
+  ],
+  [
+   "日文维基百科：2003年の日本",
+   "https://ja.wikipedia.org/wiki/2003年の日本"
+  ]
+ ],
+ "born": {
+  "pref": "大阪府",
+  "ja": "大阪府",
+  "x": 135.52,
+  "y": 34.68
+ }
+}

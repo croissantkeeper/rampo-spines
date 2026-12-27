@@ -1,0 +1,116 @@
+{
+ "case": {
+  "zh": [
+   "夏天的甲子园。千叶代表队和茨城代表队的两位教练，当年是大阪名校的投手与捕手，一起拿过冠军，后来因为一场事故反目。",
+   "体育记者中山采访他们的时候，一个给地下赌球开盘的人被杀了。比赛一场场打下去，案子也得赶在决赛前弄清。"
+  ],
+  "en": [
+   "Summer at Kōshien. The coaches of the Chiba and Ibaraki teams were once pitcher and catcher for a famous Osaka school and won the title together, before an accident made them enemies.",
+   "While the sportswriter Nakayama is interviewing them, a man who sets the odds for illegal betting is murdered. Game follows game, and the truth has to keep pace with the tournament."
+  ]
+ },
+ "path": [
+  {
+   "y": 1988,
+   "ja": "白色の残像",
+   "win": true,
+   "zh": "第 34 回，获奖。",
+   "en": "The 34th prize."
+  }
+ ],
+ "year": [
+  {
+   "d": "3.13",
+   "ja": "青函トンネル",
+   "zh": "青函隧道通车，北海道与本州以铁路相连。",
+   "en": "The Seikan Tunnel opens and links Hokkaido to Honshu by rail."
+  },
+  {
+   "d": "3.17",
+   "ja": "東京ドーム",
+   "zh": "日本第一座室内棒球场东京巨蛋落成。",
+   "en": "Tokyo Dome opens, Japan’s first covered ballpark."
+  },
+  {
+   "d": "6.30",
+   "ja": "選考会",
+   "zh": "从 369 篇应征作品中，评委从 4 部入围作品里选出一部。",
+   "en": "From 369 entries and a shortlist of four, the judges choose one."
+  }
+ ],
+ "word": {
+  "ja": "ハンデ師",
+  "zh": "地下棒球赌博里定“让分”的人。让几分才能让两边都有人下注，全凭他一个人的眼光，所以他必须比谁都清楚球队的内情。",
+  "en": "The man who sets the handicap in illegal baseball betting. How many runs to give so that money comes in on both sides rests on his eye alone, so he must know the teams better than anyone."
+ },
+ "screen": [],
+ "places": [
+  {
+   "ja": "甲子園",
+   "x": 135.362,
+   "y": 34.721,
+   "k": "book",
+   "pref": "兵庫県",
+   "zh": "原作 · 夏季大赛",
+   "en": "Novel · the summer championship"
+  }
+ ],
+ "author": {
+  "life": "1953–",
+  "zh": [
+   "本名太田俊明，生于千叶县松户。在东京大学棒球部当游击手，打过六大学联赛，毕业后进三菱商事。第一次投稿就获奖。",
+   "之后搁笔二十多年，退休后用本名重新开始，2016 年获日经小说大奖。"
+  ],
+  "en": [
+   "Born Toshiaki Ōta in Matsudo, he played shortstop for the University of Tokyo in the Big6 league and joined Mitsubishi Corporation. This was the first thing he had ever entered.",
+   "He then put down his pen for more than twenty years, began again under his own name after retiring, and won the Nikkei novel prize in 2016."
+  ],
+  "after": [
+   {
+    "y": 2016,
+    "zh": "日经小说大奖",
+    "en": "Nikkei Novel Prize"
+   }
+  ]
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20341",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『白色の残像』",
+   "o": "BOOK☆WALKER",
+   "u": "https://bookwalker.jp/deaa7944e3-7441-497e-bb3f-fcee489e98cb/",
+   "zh": "日文原著，可试读电子版。",
+   "en": "The Japanese original as an e-book, with a sample."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第34回",
+   "http://www.mystery.or.jp/prize/detail/20341"
+  ],
+  [
+   "BOOK☆WALKER：白色の残像",
+   "https://bookwalker.jp/deaa7944e3-7441-497e-bb3f-fcee489e98cb/"
+  ],
+  [
+   "日文维基百科：坂本光一",
+   "https://ja.wikipedia.org/wiki/坂本光一"
+  ],
+  [
+   "日文维基百科：1988年の日本",
+   "https://ja.wikipedia.org/wiki/1988年の日本"
+  ]
+ ],
+ "born": {
+  "pref": "千葉県",
+  "ja": "松戸",
+  "x": 139.9,
+  "y": 35.79
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "case": {
+  "zh": [
+   "一栋五层的红砖女子公寓，男人不得入内。住在里面的老小姐们互不往来，各自守着过去。",
+   "为了让路，整栋楼要在地面上平移。施工一开始，怪事就接连发生，那些沉在底下的旧事也被一件件翻了上来。"
+  ],
+  "en": [
+   "A five-storey red-brick apartment house for women, where no man may enter. The ageing tenants keep apart, each guarding her own past.",
+   "The whole building is to be moved bodily to make way for a road. As the work begins, strange things follow one upon another, and what lay at the bottom of those lives is stirred up."
+  ]
+ },
+ "path": [
+  {
+   "y": 1957,
+   "ja": "銀巴里",
+   "zh": "开始在银巴里登台唱香颂。",
+   "en": "She begins to sing at the Gin-Paris."
+  },
+  {
+   "y": 1962,
+   "ja": "大いなる幻影",
+   "win": true,
+   "zh": "第 8 回，与佐贺潜的《华丽的尸体》同时获奖。",
+   "en": "The 8th prize, shared with A Gorgeous Corpse by Sen Saga."
+  }
+ ],
+ "year": [
+  {
+   "d": "2.1",
+   "ja": "一千万都市",
+   "zh": "东京都的常住人口推算超过一千万，成为世界上第一座千万人口的城市。",
+   "en": "Tokyo’s population is estimated to have passed ten million, the first city in the world to do so."
+  },
+  {
+   "d": "7.31",
+   "ja": "選考会",
+   "zh": "从 96 篇应征作品中，评委从 6 部入围作品里选出两部。",
+   "en": "From 96 entries and a shortlist of six, the judges choose two."
+  },
+  {
+   "d": "8.12",
+   "ja": "太平洋ひとりぼっち",
+   "zh": "堀江谦一独自驾小帆船横渡太平洋，抵达旧金山。",
+   "en": "Ken’ichi Horie reaches San Francisco after crossing the Pacific alone in a small yacht."
+  }
+ ],
+ "word": {
+  "ja": "同潤会アパート",
+  "zh": "关东大地震之后，同润会在东京和横滨建造的钢筋混凝土公寓。1930 年落成的大冢女子公寓专供单身职业女性居住，有电梯、食堂和日光室，2003 年拆除。作者自己就住过。",
+  "en": "Reinforced-concrete flats built in Tokyo and Yokohama by the Dōjunkai foundation after the 1923 earthquake. The Ōtsuka Women’s Apartments of 1930, for single working women, had a lift, a dining hall and a solarium. The author lived there. It was pulled down in 2003."
+ },
+ "screen": [
+  {
+   "date": "1989",
+   "net": "テレビ東京",
+   "ja": "大いなる幻影",
+   "zh": "“月曜·女性悬疑”剧场的单集电视剧。",
+   "en": "A single-episode television drama."
+  }
+ ],
+ "places": [
+  {
+   "ja": "大塚女子アパート",
+   "x": 139.735,
+   "y": 35.718,
+   "k": "book",
+   "pref": "東京都",
+   "zh": "原作 · 公寓的原型，在文京区",
+   "en": "Novel · the model for the building, in Bunkyō ward"
+  }
+ ],
+ "author": {
+  "life": "1931–2016",
+  "zh": [
+   "生于东京，战争中失去父亲和哥哥，战后与母亲住进大冢女子公寓。做过英文打字员，1957 年前后开始在银座的“银巴里”唱香颂。",
+   "这部小说是在演出间隙，在后台写成的。次年的《猎人日记》进入直木奖候选，拍成电影时本人也参加了演出。"
+  ],
+  "en": [
+   "Born in Tokyo, she lost her father and brother in the war and moved with her mother into the Ōtsuka Women’s Apartments. She was an English typist, and from about 1957 sang chanson at the Gin-Paris in Ginza.",
+   "She wrote this novel backstage between her sets. The next year’s The Lady Killer was shortlisted for the Naoki Prize, and she acted in the film of it."
+  ],
+  "after": [
+   {
+    "y": 1963,
+    "zh": "《猎人日记》入围直木奖",
+    "en": "The Lady Killer shortlisted for the Naoki Prize"
+   }
+  ]
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20081",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『大いなる幻影』",
+   "o": "BOOK☆WALKER",
+   "u": "https://bookwalker.jp/de96631fe7-160e-47d0-bb57-b8eb402d7e9f/",
+   "zh": "日文原著，可试读电子版。",
+   "en": "The Japanese original as an e-book, with a sample."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第8回",
+   "http://www.mystery.or.jp/prize/detail/20081"
+  ],
+  [
+   "BOOK☆WALKER：大いなる幻影",
+   "https://bookwalker.jp/de96631fe7-160e-47d0-bb57-b8eb402d7e9f/"
+  ],
+  [
+   "日文维基百科：大いなる幻影",
+   "https://ja.wikipedia.org/wiki/大いなる幻影"
+  ],
+  [
+   "日文维基百科：戸川昌子",
+   "https://ja.wikipedia.org/wiki/戸川昌子"
+  ],
+  [
+   "日文维基百科：1962年",
+   "https://ja.wikipedia.org/wiki/1962年"
+  ]
+ ],
+ "born": {
+  "pref": "東京都",
+  "ja": "東京",
+  "x": 139.75,
+  "y": 35.7
+ }
+}

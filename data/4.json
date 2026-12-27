@@ -1,0 +1,134 @@
+{
+ "case": {
+  "zh": [
+   "两个女高中生相爱，把心事写在各自的日记里。内向的典子，活泼的寿利，还有围在她们身边的教师、家人和同学。然后有人死了。",
+   "全书由日记和手记拼成。读者只能从每个人愿意写下的话里，猜他们没有写的。"
+  ],
+  "en": [
+   "Two high-school girls are in love, and each confides it to a diary. Around shy Noriko and lively Juri stand teachers, family and classmates. Then someone dies.",
+   "The whole book is made of diaries and notes. The reader has only what each of them chose to write down, and must guess the rest."
+  ]
+ },
+ "path": [
+  {
+   "y": 1954,
+   "ja": "みかん山",
+   "zh": "《宝石》征文佳作，由此出道。",
+   "en": "A commended entry in Hōseki, and his debut."
+  },
+  {
+   "y": 1957,
+   "ja": "氷柱",
+   "zh": "投给第 3 回，落选。官方公布的候补名单里没有它。",
+   "en": "Entered for the 3rd prize, and loses. The official shortlist does not include it."
+  },
+  {
+   "y": 1958,
+   "ja": "濡れた心",
+   "win": true,
+   "zh": "第 4 回，获奖。",
+   "en": "The 4th prize."
+  }
+ ],
+ "year": [
+  {
+   "d": "8.25",
+   "ja": "チキンラーメン",
+   "zh": "日清食品发售世界上第一种方便面。",
+   "en": "Nissin sells the world’s first instant noodles."
+  },
+  {
+   "d": "9.16",
+   "ja": "選考会",
+   "zh": "从 107 篇应征作品中，评委从 4 部入围作品里选出一部。",
+   "en": "From 107 entries and a shortlist of four, the judges choose one."
+  },
+  {
+   "d": "12.23",
+   "ja": "東京タワー",
+   "zh": "东京塔建成，高 333 米。",
+   "en": "Tokyo Tower is completed, 333 metres tall."
+  }
+ ],
+ "word": {
+  "ja": "エス",
+  "zh": "取自 sister 的首字母。大正到昭和前期的女校里，学生用它称呼两个女孩之间特别亲密的关系。",
+  "en": "From the first letter of “sister”. In girls’ schools of the 1910s to 1930s it was the students’ word for an especially close bond between two girls."
+ },
+ "screen": [
+  {
+   "date": "1981.4.18",
+   "net": "テレビ",
+   "ja": "濡れた心～レズビアン殺人事件～",
+   "zh": "单集电视剧。",
+   "en": "A single-episode television drama."
+  }
+ ],
+ "places": [],
+ "author": {
+  "life": "1920–1994",
+  "zh": [
+   "本名松尾舜吉。东京大学经济学部毕业后进银行，又回九州当报社记者。用笔名白家太郎投稿《宝石》，1954 年以《蜜柑山》出道。",
+   "获得乱步奖的同一年，又以短篇集《坠落》拿下直木奖。后来也写了大量时代小说。"
+  ],
+  "en": [
+   "Born Shunkichi Matsuo. After economics at the University of Tokyo he worked in a bank, then as a newspaperman in Kyushu. He first appeared in Hōseki in 1954 under the name Tarō Shiroie.",
+   "In the same year as this prize, his story collection Ochiru won the Naoki Prize. He later wrote a great deal of historical fiction."
+  ],
+  "after": [
+   {
+    "y": 1958,
+    "zh": "直木奖",
+    "en": "Naoki Prize"
+   }
+  ]
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20041",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『濡れた心』",
+   "o": "BOOK☆WALKER",
+   "u": "https://bookwalker.jp/dee8025eba-4bbf-4c14-93aa-41af4518dfce/",
+   "zh": "日文原著，可试读电子版。",
+   "en": "The Japanese original as an e-book, with a sample."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第4回",
+   "http://www.mystery.or.jp/prize/detail/20041"
+  ],
+  [
+   "BOOK☆WALKER：濡れた心",
+   "https://bookwalker.jp/dee8025eba-4bbf-4c14-93aa-41af4518dfce/"
+  ],
+  [
+   "日文维基百科：濡れた心",
+   "https://ja.wikipedia.org/wiki/濡れた心"
+  ],
+  [
+   "日文维基百科：多岐川恭",
+   "https://ja.wikipedia.org/wiki/多岐川恭"
+  ],
+  [
+   "日文维基百科：1958年",
+   "https://ja.wikipedia.org/wiki/1958年"
+  ],
+  [
+   "日文维基百科：江戸川乱歩賞",
+   "https://ja.wikipedia.org/wiki/江戸川乱歩賞"
+  ]
+ ],
+ "born": {
+  "pref": "福岡県",
+  "ja": "八幡",
+  "x": 130.8,
+  "y": 33.86
+ }
+}

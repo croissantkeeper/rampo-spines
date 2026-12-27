@@ -1,0 +1,128 @@
+{
+ "case": {
+  "zh": [
+   "八木蔷子在超市里抓小偷，是公司里数得着的好手。一天，刑警来看她的右手：三年前和她分手的那个男人，妻子被杀了。",
+   "当年她为那段关系赔光了一切，动机充足。要洗清自己，只能自己去找凶手。"
+  ],
+  "en": [
+   "Shōko Yagi catches shoplifters in supermarkets, and is one of the best at it. One day a detective comes and asks to see her right hand. The wife of the man she broke with three years ago has been murdered.",
+   "That affair cost her everything she had, and so she has a motive. To clear herself she must find the killer."
+  ]
+ },
+ "path": [
+  {
+   "y": 1992,
+   "ja": "売る女、脱ぐ女",
+   "zh": "获小说现代新人奖。",
+   "en": "Wins the Shōsetsu Gendai new writers’ prize."
+  },
+  {
+   "y": 1996,
+   "ja": "左手に告げるなかれ",
+   "win": true,
+   "zh": "第 42 回，获奖。",
+   "en": "The 42nd prize."
+  }
+ ],
+ "year": [
+  {
+   "d": "2.14",
+   "ja": "羽生七冠",
+   "zh": "羽生善治集齐将棋全部七个头衔。",
+   "en": "Yoshiharu Habu holds all seven major shōgi titles at once."
+  },
+  {
+   "d": "6.25",
+   "ja": "選考会",
+   "zh": "从 293 篇应征作品中，评委从 5 部入围作品里选出一部。",
+   "en": "From 293 entries and a shortlist of five, the judges choose one."
+  },
+  {
+   "d": "7.13",
+   "ja": "O157",
+   "zh": "大阪府堺市的小学发生 O157 集体食物中毒。",
+   "en": "Schoolchildren in Sakai, Osaka, fall ill in a mass outbreak of E. coli O157."
+  }
+ ],
+ "word": {
+  "ja": "保安士",
+  "zh": "便衣在卖场里巡视、抓小偷的人，俗称“万引 G-men”。要等对方走出收银台才能开口，认错一次，就可能丢掉工作。",
+  "en": "A store detective in plain clothes, popularly a “shoplifting G-man”. She may speak only when the person has gone past the till, and one mistake can cost her the job."
+ },
+ "screen": [
+  {
+   "date": "1997.12.12",
+   "net": "フジテレビ",
+   "ja": "左手に告げるなかれ",
+   "zh": "“金曜 Entertainment”，天海祐希主演。",
+   "en": "Friday Entertainment, starring Yūki Amami."
+  }
+ ],
+ "places": [
+  {
+   "ja": "横浜市磯子区桜美台",
+   "x": 139.62,
+   "y": 35.39,
+   "k": "fict",
+   "pref": "神奈川県",
+   "zh": "原作 · 虚构的住宅区，位置仅示意",
+   "en": "Novel · an invented estate, position only a guess"
+  }
+ ],
+ "author": {
+  "life": "1959–",
+  "zh": [
+   "生于东京，上过班，写过少女小说。1992 年获小说现代新人奖后转写成人小说。",
+   "八木蔷子后来又出场了几次。获奖次年作品就搬上了电视。"
+  ],
+  "en": [
+   "Born in Tokyo, she worked in an office and wrote for teenagers, then turned to adult fiction after a prize in 1992.",
+   "Shōko Yagi returned in later books, and this one was on television the year after it won."
+  ],
+  "after": []
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20421",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『左手に告げるなかれ』",
+   "o": "BOOK☆WALKER",
+   "u": "https://bookwalker.jp/deedf076fb-5b77-4c24-b4ae-a1533ca088cf/",
+   "zh": "日文原著，可试读电子版。",
+   "en": "The Japanese original as an e-book, with a sample."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第42回",
+   "http://www.mystery.or.jp/prize/detail/20421"
+  ],
+  [
+   "BOOK☆WALKER：左手に告げるなかれ",
+   "https://bookwalker.jp/deedf076fb-5b77-4c24-b4ae-a1533ca088cf/"
+  ],
+  [
+   "日文维基百科：左手に告げるなかれ",
+   "https://ja.wikipedia.org/wiki/左手に告げるなかれ"
+  ],
+  [
+   "日文维基百科：渡辺容子",
+   "https://ja.wikipedia.org/wiki/渡辺容子"
+  ],
+  [
+   "日文维基百科：1996年の日本",
+   "https://ja.wikipedia.org/wiki/1996年の日本"
+  ]
+ ],
+ "born": {
+  "pref": "東京都",
+  "ja": "東京",
+  "x": 139.75,
+  "y": 35.69
+ }
+}

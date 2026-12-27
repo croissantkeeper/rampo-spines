@@ -1,0 +1,120 @@
+{
+ "case": {
+  "zh": [
+   "二十二岁的大学生栗本薰在电视台打工。演播厅里，追星的女高中生一个接一个被杀。他和乐队伙伴阿信、康彦决定自己查。",
+   "作者让叙述者用了自己的名字，写的是“像我们这样的人”说的话。"
+  ],
+  "en": [
+   "Kaoru Kurimoto, a student of twenty-two, has a part-time job at a television station, where schoolgirl fans are killed one after another. He and his bandmates Shin and Yasuhiko decide to look into it themselves.",
+   "The author gave the narrator her own pen name, and wrote in the voice of people their age."
+  ]
+ },
+ "path": [
+  {
+   "y": 1977,
+   "ja": "文学の輪郭",
+   "zh": "以中岛梓之名获群像新人文学奖评论部门奖。",
+   "en": "Wins the Gunzō prize for criticism as Azusa Nakajima."
+  },
+  {
+   "y": 1978,
+   "ja": "ぼくらの時代",
+   "win": true,
+   "zh": "第 24 回，获奖。",
+   "en": "The 24th prize."
+  }
+ ],
+ "year": [
+  {
+   "d": "4.4",
+   "ja": "キャンディーズ解散",
+   "zh": "偶像组合 Candies 在后乐园球场举行告别演出，五万多人到场。",
+   "en": "The idol trio Candies play their farewell concert at Kōrakuen Stadium to more than fifty thousand people."
+  },
+  {
+   "d": "5.20",
+   "ja": "成田空港",
+   "zh": "经历多年抗争之后，成田机场启用。",
+   "en": "Narita Airport opens after years of protest."
+  },
+  {
+   "d": "6.29",
+   "ja": "選考会",
+   "zh": "从 196 篇应征作品中，评委从 5 部入围作品里选出一部。",
+   "en": "From 196 entries and a shortlist of five, the judges choose one."
+  }
+ ],
+ "word": {
+  "ja": "ザ・ベストテン",
+  "zh": "1978 年 1 月开播的歌曲排行节目。每周四晚上全国守在电视机前，偶像、观众席和追星少女一起成了时代的风景。",
+  "en": "A chart show that began in January 1978. Every Thursday night the country sat down to watch. Idols, studio audiences and the girls who followed them became part of the age."
+ },
+ "screen": [],
+ "places": [
+  {
+   "ja": "テレビ局",
+   "x": 139.735,
+   "y": 35.67,
+   "k": "fict",
+   "pref": "東京都",
+   "zh": "原作 · 虚构的电视台，位置仅示意",
+   "en": "Novel · an invented television station, position only a guess"
+  }
+ ],
+ "author": {
+  "life": "1953–2009",
+  "zh": [
+   "生于东京葛饰，早稻田大学文艺科毕业。以中岛梓之名写评论，以栗本薰之名写小说，二十五岁获乱步奖。",
+   "此后三十年写了约四百本书。《豹头王传说》正传写到一百三十卷，没有写完。"
+  ],
+  "en": [
+   "Born in Katsushika, Tokyo, she studied writing at Waseda. She was a critic as Azusa Nakajima and a novelist as Kaoru Kurimoto, and won this prize at twenty-five.",
+   "In the next thirty years she wrote about four hundred books. The Guin Saga reached a hundred and thirty volumes and was still unfinished."
+  ],
+  "after": []
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20241",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『ぼくらの時代』",
+   "o": "BOOK☆WALKER",
+   "u": "https://bookwalker.jp/de3ef5dc45-8069-47a5-9dd1-7072ce6464a2/",
+   "zh": "日文原著，可试读电子版。",
+   "en": "The Japanese original as an e-book, with a sample."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第24回",
+   "http://www.mystery.or.jp/prize/detail/20241"
+  ],
+  [
+   "BOOK☆WALKER：ぼくらの時代",
+   "https://bookwalker.jp/de3ef5dc45-8069-47a5-9dd1-7072ce6464a2/"
+  ],
+  [
+   "日文维基百科：ぼくらの時代",
+   "https://ja.wikipedia.org/wiki/ぼくらの時代"
+  ],
+  [
+   "日文维基百科：栗本薫",
+   "https://ja.wikipedia.org/wiki/栗本薫"
+  ],
+  [
+   "日文维基百科：1978年の日本",
+   "https://ja.wikipedia.org/wiki/1978年の日本"
+  ]
+ ],
+ "born": {
+  "pref": "東京都",
+  "ja": "葛飾",
+  "x": 139.85,
+  "y": 35.74
+ }
+}

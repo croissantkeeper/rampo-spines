@@ -1,0 +1,116 @@
+{
+ "case": {
+  "zh": [
+   "南宋。湖心孤岛的楼阁里，武学大师泰隆死了。前一夜，他刚请来三位武侠，要把奥义传给其中一人。",
+   "轻功也飞不过去的湖面，谁能进得去？他的女弟子紫苑，要在三个高手中间找出杀师的人。"
+  ],
+  "en": [
+   "Southern Song China. In a pavilion on an island in a lake the great master Tairyū lies dead. He had just called three heroes together to give one of them his secret art.",
+   "Even with their powers no one could have crossed to it. His pupil Shion must find out which of the three killed him."
+  ]
+ },
+ "path": [
+  {
+   "y": 2020,
+   "ja": "インディゴ・ラッシュ",
+   "zh": "第 66 回入围，落选。",
+   "en": "Shortlisted for the 66th prize, and loses."
+  },
+  {
+   "y": 2021,
+   "ja": "老虎残夢",
+   "win": true,
+   "zh": "第 67 回，与伏尾美纪的《北纬43度的悬案》同时获奖。",
+   "en": "The 67th prize, shared with Cold Case at 43° North by Miki Fuseo."
+  }
+ ],
+ "year": [
+  {
+   "d": "5.17",
+   "ja": "選考会",
+   "zh": "从 386 篇应征作品中，评委从 5 部入围作品里选出两部。",
+   "en": "From 386 entries and a shortlist of five, the judges choose two."
+  },
+  {
+   "d": "7.23",
+   "ja": "東京五輪",
+   "zh": "延期一年的东京奥运会开幕，大多数场馆没有观众。",
+   "en": "The delayed Tokyo Olympics open, most venues without spectators."
+  },
+  {
+   "d": "9.1",
+   "ja": "デジタル庁",
+   "zh": "数字厅成立。",
+   "en": "The Digital Agency is founded."
+  }
+ ],
+ "word": {
+  "ja": "武侠",
+  "zh": "中文读者最熟悉的类型，在日本却一直是少数人的爱好，九十年代才有金庸的日译本。把它和密室放在一起，评委也说是一场冒险。",
+  "en": "The genre Chinese readers know best was long a minority taste in Japan, where Jin Yong was translated only in the 1990s. The judges, too, called it an adventure to put it together with a locked room."
+ },
+ "screen": [],
+ "places": [
+  {
+   "ja": "湖上の孤島",
+   "x": 120.15,
+   "y": 30.25,
+   "k": "fict",
+   "pref": "海外",
+   "zh": "原作 · 南宋，虚构的湖与岛，标在都城临安一带",
+   "en": "Novel · an invented lake and island, shown near the Song capital, Lin’an"
+  }
+ ],
+ "author": {
+  "life": "1980–",
+  "zh": [
+   "生于京都府，帝冢山大学硕士毕业，游戏编剧。笔名来自吉他手弗兰克·扎帕。前一年以另一种写法的名字入围落选。",
+   "第二部作品把密室搬到了宇宙的酒店里。"
+  ],
+  "en": [
+   "Born in Kyoto Prefecture, Momono took a master’s degree at Tezukayama University and writes for games. The pen name honours Frank Zappa. The year before, spelled differently, it had been on the shortlist.",
+   "The second book moves the locked room to a hotel in space."
+  ],
+  "after": []
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20671",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『老虎残夢』",
+   "o": "BOOK☆WALKER",
+   "u": "https://bookwalker.jp/deac1b2d1f-c60e-422e-bc83-852924ea623b/",
+   "zh": "日文原著，可试读电子版。",
+   "en": "The Japanese original as an e-book, with a sample."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第67回",
+   "http://www.mystery.or.jp/prize/detail/20671"
+  ],
+  [
+   "BOOK☆WALKER：老虎残夢",
+   "https://bookwalker.jp/deac1b2d1f-c60e-422e-bc83-852924ea623b/"
+  ],
+  [
+   "日文维基百科：桃野雑派",
+   "https://ja.wikipedia.org/wiki/桃野雑派"
+  ],
+  [
+   "日文维基百科：2021年の日本",
+   "https://ja.wikipedia.org/wiki/2021年の日本"
+  ]
+ ],
+ "born": {
+  "pref": "京都府",
+  "ja": "京都府",
+  "x": 135.75,
+  "y": 35.02
+ }
+}

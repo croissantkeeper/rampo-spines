@@ -1,0 +1,152 @@
+{
+ "case": {
+  "zh": [
+   "村上和久四十一岁失明，如今六十九岁。他想把肾捐给外孙女，检查不合格，便去求住在岩手老家的哥哥。哥哥连检查都不肯做。",
+   "哥哥是战后留在中国的孤儿，回国时和久已经看不见了。母亲一眼认出了他，和久却从来没有见过这张脸。二十七年来他叫哥哥的那个人，到底是谁？"
+  ],
+  "en": [
+   "Kazuhisa Murakami lost his sight at forty-one. He is sixty-nine now. Unable to give a kidney to his granddaughter, he asks his elder brother at the family home in Iwate, who refuses even to be tested.",
+   "The brother was one of the children left behind in China at the end of the war. By the time he came home Kazuhisa was already blind. Their mother knew him at once, but Kazuhisa has never seen that face. Who is the man he has called brother for twenty-seven years?"
+  ]
+ },
+ "renamed": {
+  "zh": "投稿时叫《谎言在无缘的永暗中飘香》。评委喜欢小说，却几乎都不喜欢书名，得奖后改成现在这个。提意见的人里，有第 39 回的得主桐野夏生。",
+  "en": "It was submitted as A Lie Is Fragrant in the Endless Dark of No Kin. The judges liked the novel and nearly all disliked the title, which was changed after the prize. One of those who said so was Natsuo Kirino, winner of the 39th."
+ },
+ "path": [
+  {
+   "y": 2007,
+   "ja": "暗き情熱のアレーナ",
+   "zh": "前一年开始投稿，第 53 回第一次入围。",
+   "en": "First shortlisted, for the 53rd prize, a year after first entering."
+  },
+  {
+   "y": 2008,
+   "ja": "贖罪に鳴る鐘",
+   "zh": "第 54 回，入围。",
+   "en": "Shortlisted for the 54th."
+  },
+  {
+   "y": 2011,
+   "ja": "牙を剥く大地",
+   "zh": "第 57 回，入围。",
+   "en": "Shortlisted for the 57th."
+  },
+  {
+   "y": 2012,
+   "ja": "希望の地は、はるか遠く",
+   "zh": "第 58 回，入围。",
+   "en": "Shortlisted for the 58th."
+  },
+  {
+   "y": 2014,
+   "ja": "闇に香る嘘",
+   "zh": "第九次投稿，第五次入围，第 60 回获奖。历届得主里，没有人落选得比这更多。",
+   "en": "Ninth entry, fifth time on the shortlist, and the 60th prize. No other winner had lost so often at the last stage.",
+   "win": true
+  }
+ ],
+ "year": [
+  {
+   "d": "4.1",
+   "ja": "消費税 8%",
+   "zh": "消费税从百分之五升到百分之八，十七年来第一次上调。",
+   "en": "The consumption tax goes from five to eight per cent, the first rise in seventeen years."
+  },
+  {
+   "d": "5.12",
+   "ja": "選考会",
+   "zh": "五位评委在帝国酒店评选。有栖川有栖说，这不是相对评分，是绝对评分的 A。",
+   "en": "The judges meet at the Imperial Hotel. Alice Arisugawa gives the novel an A, and means it by an absolute standard."
+  },
+  {
+   "d": "9.27",
+   "ja": "御嶽山噴火",
+   "zh": "御岳山突然喷发，正是红叶季节的周末中午，五十多名登山者死亡。",
+   "en": "Mount Ontake erupts without warning on an autumn Saturday. More than fifty climbers die."
+  }
+ ],
+ "word": {
+  "ja": "中国残留孤児",
+  "zh": "1945 年 8 月苏军进入满洲，开拓团一路逃难，许多孩子和家人失散，由中国人家养大。1981 年起，他们分批到日本寻亲，到 1999 年共三十批、二千一百一十六人。",
+  "en": "When the Soviet army entered Manchuria in August 1945, Japanese settlers fled on foot. Many children were separated from their families and raised by Chinese parents. From 1981 to 1999, 2,116 of them came to Japan in thirty groups to look for their kin."
+ },
+ "screen": [],
+ "places": [
+  {
+   "x": 141.15,
+   "y": 39.7,
+   "ja": "岩手",
+   "zh": "原作 · 哥哥与母亲住的老家，区域示意",
+   "en": "Novel · the family home, area only",
+   "k": "book",
+   "pref": "岩手県"
+  }
+ ],
+ "author": {
+  "life": "1981–",
+  "zh": [
+   "生于京都府。高中中途退学，同年通过大学入学资格检定。二十五岁起，每年向乱步奖投一部长篇，连投九年。",
+   "获奖作在《周刊文春》年度榜列第二，在《这本推理小说了不起！》列第三。此后写过难民调查官、登山者、冤案，题材很少重复。"
+  ],
+  "en": [
+   "Born in Kyoto Prefecture. Shimomura left high school early and passed the university entrance qualification the same year, then from 2006 sent one novel a year to this prize, nine years running.",
+   "The winner came second in the Shūkan Bunshun list and third in Kono Mystery ga Sugoi! Since then there have been novels on refugee officers, climbers and wrongful convictions, seldom the same subject twice."
+  ],
+  "after": [
+   {
+    "y": 2021,
+    "zh": "德间文库大奖，《默过》",
+    "en": "Tokuma Bunko Grand Prize, for Tacit Consent"
+   }
+  ]
+ },
+ "origin": [
+  {
+   "ja": "受賞のことば・選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20601",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『闇に香る嘘』",
+   "o": "講談社",
+   "u": "https://www.kodansha.co.jp/book/products/0000188841",
+   "zh": "日文原著单行本页面。",
+   "en": "The Japanese original, first edition."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第60回",
+   "http://www.mystery.or.jp/prize/detail/20601"
+  ],
+  [
+   "日文维基百科：闇に香る嘘",
+   "https://ja.wikipedia.org/wiki/闇に香る嘘"
+  ],
+  [
+   "日文维基百科：下村敦史",
+   "https://ja.wikipedia.org/wiki/下村敦史"
+  ],
+  [
+   "日文维基百科：2014年の日本",
+   "https://ja.wikipedia.org/wiki/2014年の日本"
+  ],
+  [
+   "日文维基百科：中国残留日本人",
+   "https://ja.wikipedia.org/wiki/中国残留日本人"
+  ],
+  [
+   "講談社：闇に香る嘘",
+   "https://www.kodansha.co.jp/book/products/0000188841"
+  ]
+ ],
+ "born": {
+  "pref": "京都府",
+  "ja": "京都府",
+  "x": 135.76,
+  "y": 35.02
+ }
+}

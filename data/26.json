@@ -1,0 +1,120 @@
+{
+ "case": {
+  "zh": [
+   "“奥山に紅葉踏み分け鳴く鹿の”，百人一首里人人会背的一首歌，作者猿丸大夫却没有人知道是谁。",
+   "一个研究生借助新药，意识回到明治末年，进入年轻的折口信夫的头脑。折口正为朋友的死和一块歌匾上的暗号苦思，而暗号通向《伊吕波歌》。"
+  ],
+  "en": [
+   "Every Japanese schoolchild knows the poem about the stag crying in the autumn hills. No one knows who its poet, Sarumaru, really was.",
+   "Through a new drug a graduate student’s mind is carried back to the last years of Meiji, into the head of the young Shinobu Orikuchi, who is wrestling with a friend’s death and a cipher on a votive tablet. The cipher leads to the Iroha poem."
+  ]
+ },
+ "path": [
+  {
+   "y": 1975,
+   "ja": "倒錯の報復",
+   "zh": "第 21 回入围，落选。",
+   "en": "Shortlisted for the 21st prize, and loses."
+  },
+  {
+   "y": 1980,
+   "ja": "猿丸幻視行",
+   "win": true,
+   "zh": "第 26 回，获奖。",
+   "en": "The 26th prize."
+  }
+ ],
+ "year": [
+  {
+   "d": "7.4",
+   "ja": "選考会",
+   "zh": "从 198 篇应征作品中，评委从 4 部入围作品里选出一部。",
+   "en": "From 198 entries and a shortlist of four, the judges choose one."
+  },
+  {
+   "d": "10.5",
+   "ja": "山口百恵",
+   "zh": "山口百惠在武道馆举行告别演唱会。",
+   "en": "Momoe Yamaguchi gives her farewell concert at the Budōkan."
+  },
+  {
+   "d": "12.9",
+   "ja": "ジョン・レノン",
+   "zh": "约翰·列侬在纽约遇害的消息传来，日本歌迷彻夜哀悼。",
+   "en": "John Lennon is killed in New York, and fans in Japan mourn through the night."
+  }
+ ],
+ "word": {
+  "ja": "いろは歌",
+  "zh": "四十七个假名各用一次写成的歌，从前的孩子靠它学字，字典靠它排序。它是谁写的，里面有没有藏着别的话，人们猜了几百年。",
+  "en": "A poem that uses each of the forty-seven kana once. Children learned their letters from it and dictionaries were ordered by it. Who wrote it, and whether it hides a message, has been guessed at for centuries."
+ },
+ "screen": [],
+ "places": [
+  {
+   "ja": "猿丸の里",
+   "x": 135.87,
+   "y": 34.87,
+   "k": "fict",
+   "pref": "京都府",
+   "zh": "原作 · 宇治川上游的村子，位置仅示意",
+   "en": "Novel · a village on the upper Uji river, position only a guess"
+  }
+ ],
+ "author": {
+  "life": "1954–",
+  "zh": [
+   "生于名古屋，早稻田大学法学部毕业。二十一岁第一次入围，获奖时是 TBS 政治部的记者，二十六岁。",
+   "1985 年辞职写作。1992 年开始连载的《逆说的日本史》写了三十多年。"
+  ],
+  "en": [
+   "Born in Nagoya, he read law at Waseda. He was first shortlisted at twenty-one, and won at twenty-six while a political reporter at TBS.",
+   "He left in 1985 to write. His Paradoxical History of Japan has been running since 1992."
+  ],
+  "after": []
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20261",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『猿丸幻視行』",
+   "o": "BOOK☆WALKER",
+   "u": "https://bookwalker.jp/def8b85b3a-6020-4056-8c8f-6e027fd1ea2e/",
+   "zh": "日文原著，可试读电子版。",
+   "en": "The Japanese original as an e-book, with a sample."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第26回",
+   "http://www.mystery.or.jp/prize/detail/20261"
+  ],
+  [
+   "BOOK☆WALKER：猿丸幻視行",
+   "https://bookwalker.jp/def8b85b3a-6020-4056-8c8f-6e027fd1ea2e/"
+  ],
+  [
+   "日文维基百科：猿丸幻視行",
+   "https://ja.wikipedia.org/wiki/猿丸幻視行"
+  ],
+  [
+   "日文维基百科：井沢元彦",
+   "https://ja.wikipedia.org/wiki/井沢元彦"
+  ],
+  [
+   "日文维基百科：1980年の日本",
+   "https://ja.wikipedia.org/wiki/1980年の日本"
+  ]
+ ],
+ "born": {
+  "pref": "愛知県",
+  "ja": "名古屋",
+  "x": 136.9,
+  "y": 35.18
+ }
+}

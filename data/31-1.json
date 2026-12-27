@@ -1,0 +1,116 @@
+{
+ "case": {
+  "zh": [
+   "莫扎特死后十八年的维也纳。一位姑娘闯进乐谱店，说挂着莫扎特名字的那首摇篮曲其实是她父亲写的。正在店里的贝多芬来了兴趣。",
+   "乐谱里似乎藏着暗号，牵出的是莫扎特之死。脾气暴躁的贝多芬，带着嘴上不饶人的弟子车尔尼，在被拿破仑占领的城里四处打听。"
+  ],
+  "en": [
+   "Vienna, eighteen years after Mozart’s death. A young woman bursts into a music shop to say that a lullaby sold under Mozart’s name was written by her father. Beethoven, who happens to be there, pricks up his ears.",
+   "The score seems to hold a cipher, and it leads to how Mozart died. Bad-tempered Beethoven and his sharp-tongued pupil Czerny go asking questions in a city occupied by Napoleon."
+  ]
+ },
+ "path": [
+  {
+   "y": 1985,
+   "ja": "画狂人ラプソディ",
+   "zh": "获横沟正史奖佳作。",
+   "en": "Commended for the Yokomizo Prize."
+  },
+  {
+   "y": 1985,
+   "ja": "モーツァルトは子守唄を歌わない",
+   "win": true,
+   "zh": "第 31 回，与东野圭吾的《放学后》同时获奖。",
+   "en": "The 31st prize, shared with After School by Keigo Higashino."
+  }
+ ],
+ "year": [
+  {
+   "d": "3.17",
+   "ja": "科学万博",
+   "zh": "筑波科学万国博览会开幕，半年里来了两千万人。",
+   "en": "The Tsukuba science exposition opens. Twenty million people will visit in six months."
+  },
+  {
+   "d": "7.2",
+   "ja": "選考会",
+   "zh": "从 272 篇应征作品中，评委从 5 部入围作品里选出两部。",
+   "en": "From 272 entries and a shortlist of five, the judges choose two."
+  },
+  {
+   "d": "8.12",
+   "ja": "日航123便",
+   "zh": "日航 123 航班在群马县坠毁，520 人遇难，4 人生还。",
+   "en": "Japan Airlines flight 123 crashes in Gunma. 520 people die and four survive."
+  }
+ ],
+ "word": {
+  "ja": "モーツァルトの子守唄",
+  "zh": "编号 K.350 的《安睡吧，小王子》，日本小学音乐课上人人唱过。后来的研究认为作者是柏林的医生弗利斯。书名说的正是这件事：它不是莫扎特唱的。",
+  "en": "Schlafe, mein Prinzchen, once numbered K.350, is known to every Japanese child as “Mozart’s lullaby”. Scholars now give it to Bernhard Flies, a doctor in Berlin. Hence the title: Mozart does not sing it."
+ },
+ "screen": [],
+ "places": [
+  {
+   "ja": "ウィーン",
+   "x": 16.37,
+   "y": 48.21,
+   "k": "book",
+   "pref": "海外",
+   "zh": "原作 · 贝多芬与车尔尼的城市",
+   "en": "Novel · the city of Beethoven and Czerny"
+  }
+ ],
+ "author": {
+  "life": "1958–",
+  "zh": [
+   "东京艺术大学美术学部毕业，一边打工一边写作。同一年里，另一部作品也获得横沟正史奖佳作。古典音乐是他最常用的题材。",
+   "1996 年出版《推理小说常习犯》，几乎指名道姓地批评出版业，此后与出版社渐行渐远，有些书只能自费印行。"
+  ],
+  "en": [
+   "A graduate in fine arts of the Tokyo University of the Arts, writing between part-time jobs. In the same year another novel of his was commended for the Yokomizo Prize. Classical music is his favourite ground.",
+   "In 1996 he published a book that criticised the publishing trade all but by name. He and the publishers drifted apart, and some of his later books he printed himself."
+  ],
+  "after": []
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20311",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『モーツァルトは子守唄を歌わない』",
+   "o": "講談社",
+   "u": "https://www.kodansha.co.jp/book/products/0000172447",
+   "zh": "日文原著的出版社页面。",
+   "en": "The publisher’s page for the Japanese original."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第31回",
+   "http://www.mystery.or.jp/prize/detail/20311"
+  ],
+  [
+   "講談社：モーツァルトは子守唄を歌わない",
+   "https://www.kodansha.co.jp/book/products/0000172447"
+  ],
+  [
+   "日文维基百科：森雅裕",
+   "https://ja.wikipedia.org/wiki/森雅裕"
+  ],
+  [
+   "日文维基百科：1985年の日本",
+   "https://ja.wikipedia.org/wiki/1985年の日本"
+  ]
+ ],
+ "born": {
+  "pref": "大阪府",
+  "ja": "大阪",
+  "x": 135.5,
+  "y": 34.69
+ }
+}

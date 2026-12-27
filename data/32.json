@@ -1,0 +1,129 @@
+{
+ "case": {
+  "zh": [
+   "昭和七年，横滨真金町的游廓“福寿”。两个少女被卖到这里，一个很快就死了。",
+   "活下来的那个不肯认命。她一边做工，一边打听朋友的死，而楼里还在继续死人。"
+  ],
+  "en": [
+   "1932, the Fukuju, a brothel in Magane-chō, Yokohama. Two girls are sold to it, and one of them is soon dead.",
+   "The other will not take it as fate. She works, and asks how her friend died, while in the house the deaths go on."
+  ]
+ },
+ "path": [
+  {
+   "y": 1986,
+   "ja": "花園の迷宮",
+   "win": true,
+   "zh": "第 32 回，获奖。",
+   "en": "The 32nd prize."
+  }
+ ],
+ "year": [
+  {
+   "d": "4.1",
+   "ja": "男女雇用機会均等法",
+   "zh": "《男女雇用机会均等法》施行。",
+   "en": "The Equal Employment Opportunity Act comes into force."
+  },
+  {
+   "d": "6.26",
+   "ja": "選考会",
+   "zh": "从 320 篇应征作品中，评委从 5 部入围作品里选出一部。",
+   "en": "From 320 entries and a shortlist of five, the judges choose one."
+  },
+  {
+   "d": "11.15",
+   "ja": "三原山噴火",
+   "zh": "伊豆大岛三原山喷发，数日后全岛一万多人撤离。",
+   "en": "Mount Mihara erupts on Izu Ōshima. Within days all of the island’s ten thousand people leave."
+  }
+ ],
+ "word": {
+  "ja": "身売り",
+  "zh": "1930 年前后的不景气与歉收，让许多农家借“预支工钱”的名义把女儿送进游廓。债还不清，人就走不了。",
+  "en": "In the slump and bad harvests around 1930, many farm families sent daughters to the quarters in return for an “advance on wages”. Until the debt was paid, they could not leave."
+ },
+ "screen": [
+  {
+   "date": "1988.1.15",
+   "net": "東映",
+   "ja": "花園の迷宮",
+   "zh": "电影。导演伊藤俊也，岛田阳子主演，情节与原作差别很大。",
+   "en": "Feature film, directed by Shun’ya Itō with Yōko Shimada. It departs widely from the novel."
+  },
+  {
+   "date": "1988.3.29",
+   "net": "日本テレビ",
+   "ja": "花園の迷宮",
+   "zh": "“火曜悬疑剧场”，电视台开播三十五周年特别节目。",
+   "en": "Tuesday Suspense Theatre, a special for the station’s thirty-fifth anniversary."
+  }
+ ],
+ "places": [
+  {
+   "ja": "横浜・真金町",
+   "x": 139.627,
+   "y": 35.437,
+   "k": "book",
+   "pref": "神奈川県",
+   "zh": "原作 · 游廓“福寿”所在",
+   "en": "Novel · where the Fukuju stands"
+  }
+ ],
+ "author": {
+  "life": "1947–",
+  "zh": [
+   "生于京都府宫津市，做过广告文案、儿童读物作者和电视编剧，三十九岁以这部小说出道。",
+   "此后一直住在横滨，写这座港城的历史，小说之外也有许多纪实作品。"
+  ],
+  "en": [
+   "Born in Miyazu, Kyoto. She wrote advertising copy, children’s books and television scripts before this first novel at thirty-nine.",
+   "Yokohama has been her subject ever since, in fiction and in reportage on the port’s history."
+  ],
+  "after": []
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20321",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『花園の迷宮』",
+   "o": "BOOK☆WALKER",
+   "u": "https://bookwalker.jp/de92da3fd8-6eac-4dd8-9045-015762049a44/",
+   "zh": "日文原著，可试读电子版。",
+   "en": "The Japanese original as an e-book, with a sample."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第32回",
+   "http://www.mystery.or.jp/prize/detail/20321"
+  ],
+  [
+   "BOOK☆WALKER：花園の迷宮",
+   "https://bookwalker.jp/de92da3fd8-6eac-4dd8-9045-015762049a44/"
+  ],
+  [
+   "日文维基百科：花園の迷宮",
+   "https://ja.wikipedia.org/wiki/花園の迷宮"
+  ],
+  [
+   "日文维基百科：山崎洋子",
+   "https://ja.wikipedia.org/wiki/山崎洋子"
+  ],
+  [
+   "日文维基百科：1986年の日本",
+   "https://ja.wikipedia.org/wiki/1986年の日本"
+  ]
+ ],
+ "born": {
+  "pref": "京都府",
+  "ja": "宮津",
+  "x": 135.196,
+  "y": 35.535
+ }
+}

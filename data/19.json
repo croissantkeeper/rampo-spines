@@ -1,0 +1,125 @@
+{
+ "case": {
+  "zh": [
+   "高中女生美雪死前只留下一个词：“阿基米德”。接着，同班同学在教室里吃便当中毒，又有人下落不明。",
+   "大人们追问，学生们不肯说。对他们来说，要守住的东西比真相更重要。"
+  ],
+  "en": [
+   "Miyuki, a high-school girl, dies leaving a single word: “Archimedes”. Then a classmate is poisoned by a lunch box in the classroom, and someone goes missing.",
+   "The adults ask and the students will not say. To them there is something to protect that matters more than the truth."
+  ]
+ },
+ "path": [
+  {
+   "y": 1948,
+   "ja": "仮面の花嫁",
+   "zh": "第一篇小说发表。",
+   "en": "His first story."
+  },
+  {
+   "y": 1973,
+   "ja": "アルキメデスは手を汚さない",
+   "win": true,
+   "zh": "第 19 回，获奖。",
+   "en": "The 19th prize."
+  }
+ ],
+ "year": [
+  {
+   "d": "3.20",
+   "ja": "水俣病判決",
+   "zh": "熊本水俣病诉讼判患者胜诉。",
+   "en": "The court finds for the patients in the Kumamoto Minamata disease suit."
+  },
+  {
+   "d": "6.30",
+   "ja": "選考会",
+   "zh": "从 124 篇应征作品中，评委从 5 部入围作品里选出一部。",
+   "en": "From 124 entries and a shortlist of five, the judges choose one."
+  },
+  {
+   "d": "11.1",
+   "ja": "石油危機",
+   "zh": "石油危机之下，大阪千里新城的超市有人排队抢购卫生纸，风潮随后传遍全国。",
+   "en": "In the oil shock, a run on toilet paper begins at a supermarket in Senri, Osaka, and spreads across the country."
+  }
+ ],
+ "word": {
+  "ja": "三無主義",
+  "zh": "无气力、无关心、无责任。学生运动退潮之后，大人这样形容七十年代初的高中生。小说里的少年们，偏偏不是这样。",
+  "en": "“No energy, no interest, no responsibility”: how adults described high-school students of the early 1970s once the student movement had ebbed. The boys in this novel are not like that at all."
+ },
+ "screen": [],
+ "places": [
+  {
+   "ja": "豊能高校",
+   "x": 135.46,
+   "y": 34.85,
+   "k": "fict",
+   "pref": "大阪府",
+   "zh": "原作 · 虚构的学校，位置仅示意",
+   "en": "Novel · an invented school, position only a guess"
+  },
+  {
+   "ja": "琵琶湖",
+   "x": 136.08,
+   "y": 35.25,
+   "k": "book",
+   "pref": "滋賀県",
+   "zh": "原作 · 学生们旅行去过",
+   "en": "Novel · where the students went on a trip"
+  }
+ ],
+ "author": {
+  "life": "1921–1994",
+  "zh": [
+   "本名广冈澄夫，生于神户，大阪外国语学校西班牙语科毕业，进每日新闻社，一直做到编辑委员。早年写过短篇和少年小说。",
+   "五十二岁写出这部作品，打开了“青春推理”的路。此后的书名里总有一位古代的学者。"
+  ],
+  "en": [
+   "Born Sumio Hirooka in Kobe, he studied Spanish at the Osaka School of Foreign Languages and spent his career at the Mainichi newspaper. Early on he wrote short stories and boys’ fiction.",
+   "At fifty-two he wrote this book and opened the way for mysteries about the young. Most of his later titles carry the name of some ancient thinker."
+  ],
+  "after": []
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20191",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『アルキメデスは手を汚さない』",
+   "o": "BOOK☆WALKER",
+   "u": "https://bookwalker.jp/deca0f503e-41d4-4e5c-9b3f-782f37022492/",
+   "zh": "日文原著，可试读电子版。",
+   "en": "The Japanese original as an e-book, with a sample."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第19回",
+   "http://www.mystery.or.jp/prize/detail/20191"
+  ],
+  [
+   "BOOK☆WALKER：アルキメデスは手を汚さない",
+   "https://bookwalker.jp/deca0f503e-41d4-4e5c-9b3f-782f37022492/"
+  ],
+  [
+   "日文维基百科：小峰元",
+   "https://ja.wikipedia.org/wiki/小峰元"
+  ],
+  [
+   "日文维基百科：1973年の日本",
+   "https://ja.wikipedia.org/wiki/1973年の日本"
+  ]
+ ],
+ "born": {
+  "pref": "兵庫県",
+  "ja": "神戸",
+  "x": 135.19,
+  "y": 34.69
+ }
+}

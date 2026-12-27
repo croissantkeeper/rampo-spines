@@ -1,0 +1,112 @@
+{
+ "case": {
+  "zh": [
+   "西泽奈美替企业平息网上的风波。她总穿一身黑，每天锻炼，冰箱里只有啤酒和能量果冻，说话的对象是人工智能。",
+   "这次的客户是一家大药厂。她混进抗议团体，却在那里见到了自己的恋人。"
+  ],
+  "en": [
+   "Nami Nishizawa puts out fires for companies that are under attack online. She dresses in black, trains every day, keeps only beer and energy jelly in her refrigerator, and talks to an AI.",
+   "This time the client is a big drug company. She joins the protesters under cover, and among them is the woman she loves."
+  ]
+ },
+ "path": [
+  {
+   "y": 1996,
+   "ja": "裏平安霊異記",
+   "zh": "以神护一美之名出版第一部小说。",
+   "en": "His first novel, under another spelling of the name."
+  },
+  {
+   "y": 2011,
+   "ja": "人魚呪",
+   "zh": "获《远野物语》百周年文学奖。",
+   "en": "Wins a prize for the centenary of The Legends of Tōno."
+  },
+  {
+   "y": 2019,
+   "ja": "ノワールをまとう女",
+   "win": true,
+   "zh": "第 65 回，获奖。",
+   "en": "The 65th prize."
+  }
+ ],
+ "year": [
+  {
+   "d": "4.25",
+   "ja": "選考会",
+   "zh": "从 354 篇应征作品中，评委从 5 部入围作品里选出一部。",
+   "en": "From 354 entries and a shortlist of five, the judges choose one."
+  },
+  {
+   "d": "5.1",
+   "ja": "令和",
+   "zh": "新天皇即位，改元令和。六天前，评选会选出了平成年间最后一部获奖作。",
+   "en": "A new emperor and a new era, Reiwa. Six days earlier the judges had chosen the last winner of Heisei."
+  },
+  {
+   "d": "10.31",
+   "ja": "首里城焼失",
+   "zh": "冲绳首里城正殿烧毁。",
+   "en": "The main hall of Shuri Castle in Okinawa burns down."
+  }
+ ],
+ "word": {
+  "ja": "炎上",
+  "zh": "网上对某个人或某家公司的集中指责，像火一样烧起来。2005 年前后成为通用的说法，十几年后，已经有公司专门以灭火为业。",
+  "en": "“Going up in flames”: a storm of blame online against a person or a firm. The word came into general use around 2005. A decade later there were companies whose business was putting such fires out."
+ },
+ "screen": [],
+ "places": [],
+ "author": {
+  "life": "1960–",
+  "zh": [
+   "生于爱知县丰桥，八岁读到少年侦探团。在化工企业工作三十五年，1996 年出过书，没有引起注意。",
+   "提前退休后重新应征，五十九岁获奖，是乱步奖最年长的获奖者。"
+  ],
+  "en": [
+   "Born in Toyohashi, Aichi, Jingo read Rampo’s Boy Detectives at eight, then worked thirty-five years for a chemicals firm. A book in 1996 went unnoticed.",
+   "After early retirement came another entry, and at fifty-nine the prize, as the oldest winner it had had."
+  ],
+  "after": []
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20651",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『ノワールをまとう女』",
+   "o": "BOOK☆WALKER",
+   "u": "https://bookwalker.jp/de95f6e696-f8b4-4c2b-add7-33ab85465a8d/",
+   "zh": "日文原著，可试读电子版。",
+   "en": "The Japanese original as an e-book, with a sample."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第65回",
+   "http://www.mystery.or.jp/prize/detail/20651"
+  ],
+  [
+   "BOOK☆WALKER：ノワールをまとう女",
+   "https://bookwalker.jp/de95f6e696-f8b4-4c2b-add7-33ab85465a8d/"
+  ],
+  [
+   "日文维基百科：神護かずみ",
+   "https://ja.wikipedia.org/wiki/神護かずみ"
+  ],
+  [
+   "日文维基百科：2019年の日本",
+   "https://ja.wikipedia.org/wiki/2019年の日本"
+  ]
+ ],
+ "born": {
+  "pref": "愛知県",
+  "ja": "豊橋",
+  "x": 137.39,
+  "y": 34.77
+ }
+}

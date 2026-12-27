@@ -1,0 +1,137 @@
+{
+ "case": {
+  "zh": [
+   "警方闯进连环炸弹犯的据点，抓到一个叫铃木一郎的男人。他没有喜怒，没有痛觉似的反应，却知道下一颗炸弹在哪里。",
+   "精神科医生鹫谷真梨子负责给他做鉴定。他是同谋，还是别的什么？然后，医院里也被装上了炸弹。"
+  ],
+  "en": [
+   "Police break into the den of a serial bomber and take a man who calls himself Ichirō Suzuki. He shows no feeling at all, and he knows where the next bomb is.",
+   "Mariko Washiya, a psychiatrist, must examine him. Is he an accomplice, or something else? Then bombs are planted in the hospital itself."
+  ]
+ },
+ "path": [
+  {
+   "y": 1999,
+   "ja": "うじ虫の災厄",
+   "zh": "第 45 回入围，落选。",
+   "en": "Shortlisted for the 45th prize, and loses."
+  },
+  {
+   "y": 2000,
+   "ja": "脳男",
+   "win": true,
+   "zh": "第 46 回，获奖。",
+   "en": "The 46th prize."
+  }
+ ],
+ "year": [
+  {
+   "d": "6.22",
+   "ja": "選考会",
+   "zh": "从 364 篇应征作品中，评委从 5 部入围作品里选出一部。",
+   "en": "From 364 entries and a shortlist of five, the judges choose one."
+  },
+  {
+   "d": "7.8",
+   "ja": "三宅島",
+   "zh": "三宅岛火山喷发，九月全岛居民撤离。",
+   "en": "The volcano on Miyake Island erupts. By September everyone has left."
+  },
+  {
+   "d": "7.19",
+   "ja": "二千円札",
+   "zh": "两千日元纸币发行，票面是冲绳的守礼门。",
+   "en": "A two-thousand-yen note is issued, showing the Shurei Gate in Okinawa."
+  }
+ ],
+ "word": {
+  "ja": "精神鑑定",
+  "zh": "刑法第 39 条：心神丧失者的行为不罚。于是法庭要请医生来回答，这个人动手的时候知道自己在做什么吗？九十年代的几起大案，让“鉴定”成了日常词汇。",
+  "en": "Article 39 of the criminal code says that one who was not of sound mind is not punished. So a court asks a doctor whether the accused knew what he was doing. Several great cases of the 1990s made the word an everyday one."
+ },
+ "screen": [
+  {
+   "date": "2013.2.9",
+   "net": "東宝",
+   "ja": "脳男",
+   "zh": "电影。导演泷本智行，生田斗真饰铃木一郎，松雪泰子饰医生，江口洋介饰刑警。",
+   "en": "Feature film directed by Tomoyuki Takimoto, with Tōma Ikuta as Suzuki, Yasuko Matsuyuki as the doctor and Yōsuke Eguchi as the detective."
+  }
+ ],
+ "places": [
+  {
+   "ja": "愛宕市",
+   "x": 137.15,
+   "y": 35.2,
+   "k": "fict",
+   "pref": "中部",
+   "zh": "原作 · 虚构的城市，“中部地方仅次于名古屋”",
+   "en": "Novel · an invented city, “the largest in the region after Nagoya”"
+  },
+  {
+   "ja": "富山県",
+   "x": 137.21,
+   "y": 36.7,
+   "k": "tv",
+   "pref": "富山県",
+   "zh": "电影 · 外景地",
+   "en": "Film · location"
+  }
+ ],
+ "author": {
+  "life": "1956–2026",
+  "zh": [
+   "生于宇都宫，上智大学法学部毕业。前一年落选，次年评委全票通过。",
+   "作品不多，《脑男》写了续篇。2026 年 8 月，讲谈社文库发布了讣告。"
+  ],
+  "en": [
+   "Born in Utsunomiya, he read law at Sophia University. He lost one year, and the next had every judge’s vote.",
+   "He wrote little, and came back to Brain Man for sequels. Kodansha announced his death in August 2026."
+  ],
+  "after": []
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20461",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『脳男』",
+   "o": "BOOK☆WALKER",
+   "u": "https://bookwalker.jp/de961eb8b3-100a-4cc7-8aaa-b0180be2456a/",
+   "zh": "日文原著，可试读电子版。",
+   "en": "The Japanese original as an e-book, with a sample."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第46回",
+   "http://www.mystery.or.jp/prize/detail/20461"
+  ],
+  [
+   "BOOK☆WALKER：脳男",
+   "https://bookwalker.jp/de961eb8b3-100a-4cc7-8aaa-b0180be2456a/"
+  ],
+  [
+   "日文维基百科：脳男",
+   "https://ja.wikipedia.org/wiki/脳男"
+  ],
+  [
+   "日文维基百科：首藤瓜於",
+   "https://ja.wikipedia.org/wiki/首藤瓜於"
+  ],
+  [
+   "日文维基百科：2000年の日本",
+   "https://ja.wikipedia.org/wiki/2000年の日本"
+  ]
+ ],
+ "born": {
+  "pref": "栃木県",
+  "ja": "宇都宮",
+  "x": 139.88,
+  "y": 36.56
+ }
+}

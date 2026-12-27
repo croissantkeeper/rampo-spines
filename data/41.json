@@ -1,0 +1,146 @@
+{
+ "case": {
+  "zh": [
+   "秋天，天气很好。酒精中毒的酒保岛村照例在新宿中央公园喝早上的威士忌，不远处忽然爆炸，死伤遍地。",
+   "他逃走了，留下带指纹的酒瓶。二十多年前，他和朋友卷进过一桩爆炸案，从此改名换姓。而这次的死者里，有当年的朋友，也有当年的恋人。"
+  ],
+  "en": [
+   "A fine autumn day. Shimamura, an alcoholic barman, is having his morning whisky in Shinjuku Central Park as usual when a bomb goes off and people fall all around.",
+   "He runs, leaving a bottle with his fingerprints. More than twenty years ago he and a friend were involved in an explosion, and he has lived under another name ever since. Among today’s dead are that friend, and the woman he once lived with."
+  ]
+ },
+ "path": [
+  {
+   "y": 1977,
+   "ja": "踊りつかれて",
+   "zh": "以藤原利一之名，获野性时代新人文学奖佳作。",
+   "en": "An honourable mention in a new writers’ prize, under the name Toshikazu Fujiwara."
+  },
+  {
+   "y": 1985,
+   "ja": "ダックスフントのワープ",
+   "zh": "获昴文学奖。此后约稿推得多了，也就没有人再来约。",
+   "en": "Wins the Subaru Prize. He turns down so many commissions that they stop coming."
+  },
+  {
+   "y": 1995,
+   "ja": "テロリストのパラソル",
+   "zh": "欠了赌债，冲着一千万日元奖金投稿。第 41 回获奖。",
+   "en": "In debt from gambling, he enters for the ten-million-yen prize money, and wins the 41st prize.",
+   "win": true
+  },
+  {
+   "y": 1996,
+   "ja": "第114回 直木賞",
+   "zh": "同一部作品又得直木奖。两个奖由一本书拿下，这是第一次。",
+   "en": "The same novel takes the Naoki Prize. No book had won both before."
+  }
+ ],
+ "year": [
+  {
+   "d": "1.17",
+   "ja": "阪神・淡路大震災",
+   "zh": "清晨五点四十六分，兵库县南部地震，六千四百余人遇难。",
+   "en": "At 5:46 in the morning an earthquake strikes southern Hyōgo. More than 6,400 people die."
+  },
+  {
+   "d": "3.20",
+   "ja": "地下鉄サリン事件",
+   "zh": "奥姆真理教在东京地铁施放沙林。一部写都市无差别袭击的小说，此时已经交稿。",
+   "en": "The Aum cult releases sarin on the Tokyo underground. A novel about an attack on strangers in the city had already been submitted."
+  },
+  {
+   "d": "6.27",
+   "ja": "選考会",
+   "zh": "五位评委选定此作。同场落选的野泽尚，两年后也得了奖。",
+   "en": "Five judges choose this novel. Hisashi Nozawa, who loses, will win two years later."
+  }
+ ],
+ "word": {
+  "ja": "全共闘",
+  "zh": "“全学共斗会议”的简称，1968 年到 1969 年各大学学生运动的联合体。岛村和他的朋友就是从那里走出来的。小说写的是那代人二十多年后的样子。",
+  "en": "Short for the All-Campus Joint Struggle Committees, the student movement that shut universities across Japan in 1968 and 1969. Shimamura and his friend came out of it. The novel looks at that generation more than twenty years on."
+ },
+ "screen": [
+  {
+   "date": "1996.11.15",
+   "net": "フジテレビ",
+   "ja": "金曜エンタテイメント テロリストのパラソル",
+   "zh": "编剧中村努，导演福本义人。萩原健一饰岛村，根津甚八饰桑野，高桥惠子饰优子。",
+   "en": "Written by Tsutomu Nakamura and directed by Yoshihito Fukumoto, with Ken’ichi Hagiwara as Shimamura, Jinpachi Nezu as Kuwano and Keiko Takahashi as Yūko."
+  }
+ ],
+ "places": [
+  {
+   "x": 139.69,
+   "y": 35.69,
+   "ja": "新宿中央公園",
+   "zh": "原作 · 开场的爆炸",
+   "en": "Novel · the opening explosion",
+   "k": "book",
+   "pref": "東京都"
+  }
+ ],
+ "author": {
+  "life": "1948–2007",
+  "zh": [
+   "生于大阪，东京大学法文科毕业，在广告公司电通上班，得奖以后也没有马上辞职，直到 2002 年。",
+   "在推理作家协会的作者简介里，他把兴趣和特长填成同一项：打麻将和炒股，都是大亏。2005 年他公开了自己的癌症，两年后去世，五十九岁。"
+  ],
+  "en": [
+   "Born in Osaka, he read French at the University of Tokyo and worked for the advertising agency Dentsu. He kept the job after the prize, until 2002.",
+   "In his entry for the Mystery Writers of Japan he gave one answer for both hobbies and talents: losing heavily at mahjong and on the stock market. He made his cancer public in 2005 and died two years later, aged fifty-nine."
+  ],
+  "after": [
+   {
+    "y": 1996,
+    "zh": "直木奖，《恐怖分子的阳伞》",
+    "en": "Naoki Prize, for The Terrorist’s Parasol"
+   }
+  ]
+ },
+ "origin": [
+  {
+   "ja": "受賞のことば・選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20411",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『テロリストのパラソル』",
+   "o": "文藝春秋",
+   "u": "https://books.bunshun.jp/ud/book/num/9784167902247",
+   "zh": "日文原著，文春文库版，附逢坂刚与黑川博行的追悼对谈。",
+   "en": "The Japanese original from Bungeishunjū, with a memorial conversation between Gō Ōsaka and Hiroyuki Kurokawa."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第41回",
+   "http://www.mystery.or.jp/prize/detail/20411"
+  ],
+  [
+   "日文维基百科：テロリストのパラソル",
+   "https://ja.wikipedia.org/wiki/テロリストのパラソル"
+  ],
+  [
+   "日文维基百科：藤原伊織",
+   "https://ja.wikipedia.org/wiki/藤原伊織"
+  ],
+  [
+   "日文维基百科：1995年の日本",
+   "https://ja.wikipedia.org/wiki/1995年の日本"
+  ],
+  [
+   "日文维基百科：全学共闘会議",
+   "https://ja.wikipedia.org/wiki/全学共闘会議"
+  ]
+ ],
+ "born": {
+  "pref": "大阪府",
+  "ja": "大阪",
+  "x": 135.5,
+  "y": 34.69
+ }
+}

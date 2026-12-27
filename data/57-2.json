@@ -1,0 +1,110 @@
+{
+ "case": {
+  "zh": [
+   "皇居里有一盆松树，传说是德川家光喜爱的“三代将军”，树龄五百五十年。有人出一亿日元，要人把它偷出来。",
+   "接下这件事的，是天才攀岩手水泽浃。他要翻的不是山，是全日本最不该翻的那道墙。"
+  ],
+  "en": [
+   "In the Imperial Palace grows a pine in a pot, five hundred and fifty years old, said to have been loved by the shogun Iemitsu. Someone offers a hundred million yen to have it stolen.",
+   "The man who takes the job is Tōru Mizusawa, a climber of genius. What he has to climb is no mountain, but the one wall in Japan that no one should."
+  ]
+ },
+ "path": [
+  {
+   "y": 2011,
+   "ja": "完盗オンサイト",
+   "win": true,
+   "zh": "第 57 回，与川濑七绪的《万事须当心》同时获奖。",
+   "en": "The 57th prize, shared with Beware of All Things by Nanao Kawase."
+  }
+ ],
+ "year": [
+  {
+   "d": "3.11",
+   "ja": "東日本大震災",
+   "zh": "东日本大地震。海啸与核电站事故接连发生。",
+   "en": "The Great East Japan Earthquake, followed by the tsunami and the nuclear disaster."
+  },
+  {
+   "d": "5.16",
+   "ja": "選考会",
+   "zh": "从 324 篇应征作品中，评委从 5 部入围作品里选出两部。",
+   "en": "From 324 entries and a shortlist of five, the judges choose two."
+  },
+  {
+   "d": "7.24",
+   "ja": "アナログ放送終了",
+   "zh": "模拟电视信号停播，东北三县延后。",
+   "en": "Analogue television is switched off, later in three northeastern prefectures."
+  }
+ ],
+ "word": {
+  "ja": "オンサイト",
+  "zh": "攀岩用语：第一次见到的路线，不看别人爬，不听人讲，一次登顶。书名里的“完盗”是把“完登”改了一个字。",
+  "en": "A climbing term: to reach the top at the first attempt, on a route one has never seen climbed or heard described. The kantō of the title changes one character of the word for a completed climb, so that it means a completed theft."
+ },
+ "screen": [],
+ "places": [
+  {
+   "ja": "皇居",
+   "x": 139.753,
+   "y": 35.685,
+   "k": "book",
+   "pref": "東京都",
+   "zh": "原作 · 那盆松树所在",
+   "en": "Novel · where the pine is kept"
+  }
+ ],
+ "author": {
+  "life": "1964–",
+  "zh": [
+   "生于东京，中央大学毕业，在大学里开滑翔机，后来当空乘。二十四岁立志写作，辗转葡萄牙和岛根，还徒步走完了日本列岛三千三百公里。",
+   "应征时在法律事务所上班。同一届两位获奖者都是女性，这是第一次。"
+  ],
+  "en": [
+   "Born in Tokyo, she was in the gliding club at Chūō University and then a flight attendant. She set out to be a writer at twenty-four, lived in Portugal and Shimane, and once walked the length of Japan, 3,300 kilometres.",
+   "She was working in a law office when she entered. It was the first time both winners were women."
+  ],
+  "after": []
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20571",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『完盗オンサイト』",
+   "o": "BOOK☆WALKER",
+   "u": "https://bookwalker.jp/dea5bfaef6-b18e-459d-aa1f-d805c24cab04/",
+   "zh": "日文原著，可试读电子版。",
+   "en": "The Japanese original as an e-book, with a sample."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第57回",
+   "http://www.mystery.or.jp/prize/detail/20571"
+  ],
+  [
+   "BOOK☆WALKER：完盗オンサイト",
+   "https://bookwalker.jp/dea5bfaef6-b18e-459d-aa1f-d805c24cab04/"
+  ],
+  [
+   "日文维基百科：玖村まゆみ",
+   "https://ja.wikipedia.org/wiki/玖村まゆみ"
+  ],
+  [
+   "日文维基百科：2011年の日本",
+   "https://ja.wikipedia.org/wiki/2011年の日本"
+  ]
+ ],
+ "born": {
+  "pref": "東京都",
+  "ja": "東京",
+  "x": 139.75,
+  "y": 35.69
+ }
+}

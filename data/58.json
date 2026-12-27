@@ -1,0 +1,125 @@
+{
+ "case": {
+  "zh": [
+   "卡拉马佐夫案过去十三年。老二伊万成了莫斯科的侦查官，回到故乡，要为哥哥德米特里洗清罪名。",
+   "陀思妥耶夫斯基说过这个故事还有第二部，却没来得及写。作者替他写了一种可能，用的是侦探小说的办法。"
+  ],
+  "en": [
+   "Thirteen years have passed since the Karamazov case. Ivan, the second brother, is an investigator in Moscow. He comes home to clear Dmitri’s name.",
+   "Dostoevsky said there would be a second novel and did not live to write it. The author offers one possibility, by the methods of detective fiction."
+  ]
+ },
+ "path": [
+  {
+   "y": 1995,
+   "ja": "ムジカ・マキーナ",
+   "zh": "入围日本奇幻小说大奖后出版，出道。",
+   "en": "Shortlisted for the Japan Fantasy Novel Award and published, her debut."
+  },
+  {
+   "y": 2012,
+   "ja": "カラマーゾフの妹",
+   "win": true,
+   "zh": "第 58 回，获奖。",
+   "en": "The 58th prize."
+  }
+ ],
+ "year": [
+  {
+   "d": "5.14",
+   "ja": "選考会",
+   "zh": "从 367 篇应征作品中，评委从 5 部入围作品里选出一部。",
+   "en": "From 367 entries and a shortlist of five, the judges choose one."
+  },
+  {
+   "d": "5.22",
+   "ja": "東京スカイツリー",
+   "zh": "东京晴空塔开业。",
+   "en": "Tokyo Skytree opens."
+  },
+  {
+   "d": "10.8",
+   "ja": "山中伸弥",
+   "zh": "山中伸弥获诺贝尔生理学或医学奖。",
+   "en": "Shin’ya Yamanaka wins the Nobel Prize in Physiology or Medicine."
+  }
+ ],
+ "word": {
+  "ja": "第二の小説",
+  "zh": "《卡拉马佐夫兄弟》的序言里说，主人公的传记有两部，更重要的是第二部。1881 年 1 月，小说出版不久，陀思妥耶夫斯基去世。这句话，后人猜到今天。",
+  "en": "The preface to The Brothers Karamazov says that the life of its hero takes two novels, and the second matters more. Dostoevsky died in January 1881, soon after the first was finished. People have been guessing ever since."
+ },
+ "screen": [],
+ "places": [
+  {
+   "ja": "モスクワ",
+   "x": 37.62,
+   "y": 55.75,
+   "k": "book",
+   "pref": "海外",
+   "zh": "原作 · 伊万供职的城市",
+   "en": "Novel · where Ivan serves"
+  },
+  {
+   "ja": "カラマーゾフ家の町",
+   "x": 31.36,
+   "y": 57.99,
+   "k": "fict",
+   "pref": "海外",
+   "zh": "原作 · 虚构的小城，据说以旧鲁萨为原型",
+   "en": "Novel · an invented town, said to be modelled on Staraya Russa"
+  }
+ ],
+ "author": {
+  "life": "1966–",
+  "zh": [
+   "本名井上久美子，生于茨城县土浦，御茶水女子大学读完法国近世史硕士。1995 年出道，写的是音乐与历史交错的科幻。",
+   "投稿时已经是出过多部作品的作家。近年的《格拉夫·齐柏林：那个夏天的飞艇》写的是家乡土浦。"
+  ],
+  "en": [
+   "Born Kumiko Inoue in Tsuchiura, she took a master’s degree in early modern French history at Ochanomizu. Her first book, in 1995, was science fiction where music and history cross.",
+   "She was already an established novelist when she entered. A recent book, about the airship Graf Zeppelin, is set in her home town."
+  ],
+  "after": []
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20581",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『カラマーゾフの妹』",
+   "o": "BOOK☆WALKER",
+   "u": "https://bookwalker.jp/de42a871a0-ccd5-44fe-8b2b-b31a768774e5/",
+   "zh": "日文原著，可试读电子版。",
+   "en": "The Japanese original as an e-book, with a sample."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第58回",
+   "http://www.mystery.or.jp/prize/detail/20581"
+  ],
+  [
+   "BOOK☆WALKER：カラマーゾフの妹",
+   "https://bookwalker.jp/de42a871a0-ccd5-44fe-8b2b-b31a768774e5/"
+  ],
+  [
+   "日文维基百科：高野史緒",
+   "https://ja.wikipedia.org/wiki/高野史緒"
+  ],
+  [
+   "日文维基百科：2012年の日本",
+   "https://ja.wikipedia.org/wiki/2012年の日本"
+  ]
+ ],
+ "born": {
+  "pref": "茨城県",
+  "ja": "土浦",
+  "x": 140.2,
+  "y": 36.08
+ }
+}

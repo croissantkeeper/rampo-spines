@@ -1,0 +1,590 @@
+@31-1
+z: 莫扎特死后十八年的维也纳。一位姑娘闯进乐谱店，说挂着莫扎特名字的那首摇篮曲其实是她父亲写的。正在店里的贝多芬来了兴趣。
+z: 乐谱里似乎藏着暗号，牵出的是莫扎特之死。脾气暴躁的贝多芬，带着嘴上不饶人的弟子车尔尼，在被拿破仑占领的城里四处打听。
+e: Vienna, eighteen years after Mozart’s death. A young woman bursts into a music shop to say that a lullaby sold under Mozart’s name was written by her father. Beethoven, who happens to be there, pricks up his ears.
+e: The score seems to hold a cipher, and it leads to how Mozart died. Bad-tempered Beethoven and his sharp-tongued pupil Czerny go asking questions in a city occupied by Napoleon.
+w: モーツァルトの子守唄|编号 K.350 的《安睡吧，小王子》，日本小学音乐课上人人唱过。后来的研究认为作者是柏林的医生弗利斯。书名说的正是这件事：它不是莫扎特唱的。|Schlafe, mein Prinzchen, once numbered K.350, is known to every Japanese child as “Mozart’s lullaby”. Scholars now give it to Bernhard Flies, a doctor in Berlin. Hence the title: Mozart does not sing it.
+p: ウィーン|16.37|48.21|book|海外|原作 · 贝多芬与车尔尼的城市|Novel · the city of Beethoven and Czerny
+b: 大阪府|大阪|135.50|34.69
+l: 1958–
+a: 东京艺术大学美术学部毕业，一边打工一边写作。同一年里，另一部作品也获得横沟正史奖佳作。古典音乐是他最常用的题材。
+a: 1996 年出版《推理小说常习犯》，几乎指名道姓地批评出版业，此后与出版社渐行渐远，有些书只能自费印行。
+A: A graduate in fine arts of the Tokyo University of the Arts, writing between part-time jobs. In the same year another novel of his was commended for the Yokomizo Prize. Classical music is his favourite ground.
+A: In 1996 he published a book that criticised the publishing trade all but by name. He and the publishers drifted apart, and some of his later books he printed himself.
+-: 1985|画狂人ラプソディ|获横沟正史奖佳作。|Commended for the Yokomizo Prize.
+@32
+z: 昭和七年，横滨真金町的游廓“福寿”。两个少女被卖到这里，一个很快就死了。
+z: 活下来的那个不肯认命。她一边做工，一边打听朋友的死，而楼里还在继续死人。
+e: 1932, the Fukuju, a brothel in Magane-chō, Yokohama. Two girls are sold to it, and one of them is soon dead.
+e: The other will not take it as fate. She works, and asks how her friend died, while in the house the deaths go on.
+w: 身売り|1930 年前后的不景气与歉收，让许多农家借“预支工钱”的名义把女儿送进游廓。债还不清，人就走不了。|In the slump and bad harvests around 1930, many farm families sent daughters to the quarters in return for an “advance on wages”. Until the debt was paid, they could not leave.
+p: 横浜・真金町|139.627|35.437|book|神奈川県|原作 · 游廓“福寿”所在|Novel · where the Fukuju stands
+b: 京都府|宮津|135.196|35.535
+l: 1947–
+a: 生于京都府宫津市，做过广告文案、儿童读物作者和电视编剧，三十九岁以这部小说出道。
+a: 此后一直住在横滨，写这座港城的历史，小说之外也有许多纪实作品。
+A: Born in Miyazu, Kyoto. She wrote advertising copy, children’s books and television scripts before this first novel at thirty-nine.
+A: Yokohama has been her subject ever since, in fiction and in reportage on the port’s history.
+s: 1988.1.15|東映|花園の迷宮|电影。导演伊藤俊也，岛田阳子主演，情节与原作差别很大。|Feature film, directed by Shun’ya Itō with Yōko Shimada. It departs widely from the novel.
+s: 1988.3.29|日本テレビ|花園の迷宮|“火曜悬疑剧场”，电视台开播三十五周年特别节目。|Tuesday Suspense Theatre, a special for the station’s thirty-fifth anniversary.
+@33
+z: 一年前，摄影师芹泽显二的妹妹在神户一家店里被人刺死，案子没有破。他骑着 Z2 回到这座从前住过的城市，自己找凶手。
+z: 路上出现了一个叫“青色小猫”的女骑手，还有一位看不见的钢琴手怜子。
+e: A year ago the sister of Kenji Serizawa, a photographer, was stabbed in a bar in Kobe, and no one has been caught. On his Z2 he rides back to the city he once lived in to find the killer himself.
+e: On the way there is a girl rider known as the Blue Kitten, and Reiko, a pianist who cannot see.
+w: ナナハン|排量 750cc 的摩托车。“Z2”是川崎 1973 年推出的 750RS，八十年代已经是年轻人梦里的老车。那几年日本的摩托车销量到了顶峰。|A 750cc motorcycle. The “Z2” is Kawasaki’s 750RS of 1973, by the 1980s an old machine that young riders dreamed of. Those were the peak years for motorcycle sales in Japan.
+p: 神戸|135.19|34.69|book|兵庫県|原作 · 主角回到的城市|Novel · the city he comes back to
+b: 岡山県|倉敷|133.77|34.585
+l: 1963–
+a: 生于仓敷，冈山商科大学毕业。前一年落选，次年获奖时二十四岁，是当时最年轻的获奖者。
+a: 后来在母校教写作，也为家乡的市民音乐剧写原作。
+A: Born in Kurashiki and educated at Okayama Shoka University. He lost one year and won the next at twenty-four, then the youngest winner ever.
+A: He has since taught writing at his old university and written for a citizens’ musical in his home town.
+@34
+z: 夏天的甲子园。千叶代表队和茨城代表队的两位教练，当年是大阪名校的投手与捕手，一起拿过冠军，后来因为一场事故反目。
+z: 体育记者中山采访他们的时候，一个给地下赌球开盘的人被杀了。比赛一场场打下去，案子也得赶在决赛前弄清。
+e: Summer at Kōshien. The coaches of the Chiba and Ibaraki teams were once pitcher and catcher for a famous Osaka school and won the title together, before an accident made them enemies.
+e: While the sportswriter Nakayama is interviewing them, a man who sets the odds for illegal betting is murdered. Game follows game, and the truth has to keep pace with the tournament.
+w: ハンデ師|地下棒球赌博里定“让分”的人。让几分才能让两边都有人下注，全凭他一个人的眼光，所以他必须比谁都清楚球队的内情。|The man who sets the handicap in illegal baseball betting. How many runs to give so that money comes in on both sides rests on his eye alone, so he must know the teams better than anyone.
+p: 甲子園|135.362|34.721|book|兵庫県|原作 · 夏季大赛|Novel · the summer championship
+b: 千葉県|松戸|139.90|35.79
+l: 1953–
+a: 本名太田俊明，生于千叶县松户。在东京大学棒球部当游击手，打过六大学联赛，毕业后进三菱商事。第一次投稿就获奖。
+a: 之后搁笔二十多年，退休后用本名重新开始，2016 年获日经小说大奖。
+A: Born Toshiaki Ōta in Matsudo, he played shortstop for the University of Tokyo in the Big6 league and joined Mitsubishi Corporation. This was the first thing he had ever entered.
+A: He then put down his pen for more than twenty years, began again under his own name after retiring, and won the Nikkei novel prize in 2016.
++: 2016|日经小说大奖|Nikkei Novel Prize
+@35
+z: 昭和十二年的浅草。喜剧之王榎本健一，人称“榎健”，正红得发紫。剧团里却接连死人，而嫌疑落到了他自己头上。
+z: 真名实姓的艺人们在后台进进出出，战争的脚步声也越来越近。
+e: Asakusa in the 1930s. The king of comedy Ken’ichi Enomoto, “Enoken” to all, is at the height of his fame. Then people around his troupe begin to die, and suspicion falls on Enoken himself.
+e: Entertainers with their real names go in and out of the dressing rooms, and the sound of war comes nearer.
+w: エノケン|榎本健一，1904 年生，在浅草的轻喜剧团“Casino Folies”成名，后来自组剧团，歌、舞、翻跟头样样都来，被称为“日本的喜剧之王”。|Ken’ichi Enomoto, born in 1904, made his name in Asakusa with the Casino Folies revue and then led his own troupe. Singer, dancer and acrobat, he was called Japan’s king of comedy.
+p: 浅草|139.793|35.713|book|東京都|原作 · 六区的剧场|Novel · the theatres of Rokku
+b: 愛知県|豊川|137.38|34.83
+l: 1941–
+a: 生于爱知县丰川，高中毕业后到东京，从东宝制片厂的美术助手做到编剧。《特搜最前线》一部剧就写了一百零九集。
+a: 四十七岁获奖。后来又写了声音小说游戏《弟切草》和《街》，另一代人是从那里认识他的。
+A: Born in Toyokawa, he came to Tokyo after high school and rose from art assistant at Toho to scriptwriter. For one police series alone he wrote 109 episodes.
+A: He won at forty-seven. Another generation knows him for the sound-novel games Otogirisō and Machi.
+-: 1966|ものを言う犬|获 NHK 剧本征集佳作，次年起走上编剧之路。|Commended in NHK’s script contest, the start of his life as a writer.
+@36-1
+z: 两国的大讲堂里，全日本学生剑道大赛决赛。武南大学的副将石川在场上倒下，当着几千双眼睛被人刺死。
+z: 对手是京都体育大学的岸本。所有人都看见了，却没有人看见是怎么发生的。
+e: The final of the all-Japan student kendo championship, in a great hall at Ryōgoku. Ishikawa of Bunan University falls during his bout, killed before a crowd.
+e: His opponent was Kishimoto of Kyoto. Everyone was watching, and no one saw how it was done.
+w: 残心|击中之后不松懈，身体与心仍然面对着对手。剑道的“一本”要有残心才算数，得意忘形，得分就会被取消。|After the blow, body and mind stay turned towards the opponent. In kendo a point counts only with zanshin. Celebrate too soon and it is taken away.
+p: 両国|139.793|35.697|book|東京都|原作 · 决赛的会场|Novel · where the final is held
+b: 埼玉県|長瀞|139.11|36.11
+l: 1946–
+a: 生于埼玉县长瀞，小学教师，自己也练剑道。获奖以后仍然教了好几年书，做到教导主任。
+a: 1994 年前后转写时代小说，剑客一个接一个登场，《剑客春秋》等系列加起来有几百册。
+A: Born in Nagatoro, Saitama, a primary-school teacher who practised kendo himself. He went on teaching for years after the prize and became a deputy head.
+A: He then moved to historical fiction, with one swordsman after another. The series run to hundreds of volumes.
+@36-2
+z: 纽约，一架载着要人的客机坠毁。莫斯科，输油管爆炸。两件相隔万里的事，背后像是同一只手。
+z: 冷战刚要结束，有人不愿意它结束。全书几乎没有日本人出场。
+e: In New York an airliner carrying important people crashes. Near Moscow a pipeline explodes. Half a world apart, the two seem to be the work of one hand.
+e: The Cold War is about to end, and someone does not want it to. Hardly a Japanese character appears.
+w: ペレストロイカ|俄语“改革”，戈尔巴乔夫的口号，八十年代末的日本报纸天天都有。作品获奖的 1990 年，两德统一；第二年，苏联就不在了。|Russian for “restructuring”, Gorbachev’s slogan, in every Japanese paper at the end of the 1980s. In 1990, the year of this prize, Germany was united. A year later there was no Soviet Union.
+p: ニューヨーク|-74.0|40.7|book|海外|原作 · 坠机|Novel · the crash
+p: モスクワ|37.62|55.75|book|海外|原作 · 管道爆炸|Novel · the explosion
+b: 徳島県|徳島|134.55|34.07
+l: 1960–
+a: 生于德岛，学习院大学法学部毕业，日本经济新闻社编辑。前一年入围的《克里姆林的小丑》里，一个日本人也没有。
+a: 这一次，他只让一位日本首相露了面。
+A: Born in Tokushima, he read law at Gakushūin and was an editor at the Nikkei newspaper. The Kremlin Clown, shortlisted the year before, had no Japanese in it at all.
+A: This time he let in one, the prime minister.
+@37-1
+z: 一架大型客机的货舱里，漏出了一种能溶解铝合金的细菌。飞机还在天上，机身正一点点变脆。
+z: 有人要救它，有人要在它降落之前把它打下来。
+e: In the hold of a jumbo jet a bacterium that eats aluminium alloy has escaped. The aircraft is still in the air, and its body is slowly growing brittle.
+e: Some want to save it. Others want it shot down before it can land.
+w: スクランブル|防空识别区里出现不明飞机时，自卫队战斗机的紧急升空。冷战时期，一年有几百次，最多的 1984 年超过九百次。|The emergency launch of fighters when an unknown aircraft enters the air-defence zone. In the Cold War the Self-Defense Forces did this hundreds of times a year, more than nine hundred in 1984.
+p: 飛行中の旅客機|0|0|none|—|原作 · 舞台在天上，没有固定的地点|Novel · in the air, with no fixed place
+b: 北海道|帯広|143.20|42.92
+l: 1958–
+a: 生于北海道带广，日本大学法学部毕业，在小公关公司上班时写成此书。航空题材是他的专长。
+a: 1997 年搬回带广。《风花》和写挽曳赛马的《挽马》都拍成了电影，后者就是《向雪许愿》。
+A: Born in Obihiro, Hokkaido, and a law graduate of Nihon University, Narumi wrote this while at a small public-relations firm. Flying is a favourite subject.
+A: Narumi moved back to Obihiro in 1997. Two of the novels, Kazahana and Banba, were filmed, the second as What the Snow Brings.
+@37-2
+z: 切尔诺贝利事故之后，受污染的食品绕道没有被列入检查的国家，进了日本。
+z: 羽川从前专查进口食品。朋友因为报道此事出了意外，他便追着一箱箱货物的来路查下去，直到自己也收到了死亡威胁。
+e: After Chernobyl, contaminated food is reaching Japan by way of countries that no one checks.
+e: Hagawa used to inspect imported food for a living. He follows the crates back along the route they came, until the death threats begin to reach him as well.
+w: 三百七十ベクレル|切尔诺贝利事故后，日本给进口食品定下的放射性铯上限：每公斤 370 贝可。超过的退运，没有查到的，就进了市场。|After Chernobyl Japan set a limit on radioactive caesium in imported food: 370 becquerels a kilogram. What went over was sent back. What was never tested went on sale.
+p: 霞が関|139.753|35.673|book|東京都|原作 · 主角任职过的厚生省|Novel · the health ministry, where he once worked
+b: 東京都|東京|139.75|35.69
+l: 1961–
+a: 生于东京，在动画公司做过原画、文艺和演出，《笑面推销员》里就有他的名字。获奖后才辞职专心写小说。
+a: 早年写过一系列以小公务员为主角的惊险故事，后来有《白色严冬》和《夺取》。十三年后，他回来当了评委。
+A: Born in Tokyo, he worked in animation as an animator, story editor and episode director, The Laughing Salesman among others, and left only after winning.
+A: He first became known for thrillers whose heroes are minor civil servants. Whiteout and Dasshu followed. Thirteen years later he came back as a judge.
++: 1996|吉川英治文学新人奖（《白色严冬》）|Yoshikawa Eiji Prize for New Writers, for Whiteout
++: 1997|日本推理作家协会奖、山本周五郎奖（《夺取》）|Mystery Writers of Japan Award and Yamamoto Shūgorō Prize, for Dasshu
++: 2006|新田次郎文学奖|Nitta Jirō Literature Prize
+@38
+z: 十二指肠溃疡手术很顺利。病人被推着经过那条长长的走廊回病房，路上突然恶化，死了。
+z: 责任落到麻醉医生洼岛头上。他不相信是自己的失误，开始独自调查，也因此踏进了医院与大学之间看不见的争斗。
+e: The operation for a duodenal ulcer goes well. Then, as the patient is wheeled back to the ward down a long corridor, he suddenly fails, and dies.
+e: The blame falls on Kubojima, who gave the anaesthetic. He cannot believe it was his mistake. Looking into it alone, he walks into an unseen struggle between the hospital and the university.
+w: 医局|大学医院各科的组织，由教授率领。年轻医生进哪家医院、待几年，由医局决定；外面的医院也靠它派人。医生的去留，常常不在自己手里。|The department of a university hospital, led by its professor. It decided which hospital a young doctor went to and for how long, and outside hospitals depended on it for staff. A doctor’s career was often not in his own hands.
+b: 三重県|松阪|136.53|34.58
+l: 1948–
+a: 本名田上矿一郎，生于三重县松阪，名古屋大学医学部毕业，外科医生。这是乱步奖第一部医学推理。
+a: 后来的《江户的检尸官》系列写古代的验尸，改编成了漫画。
+A: Born Kōichirō Tagami in Matsusaka, he studied medicine at Nagoya University and was a practising surgeon. This was the prize’s first medical mystery.
+A: His later series about a coroner in old Edo was made into a manga.
+@40
+z: 横滨的高级住宅区里，一位大律师遭人残忍杀害。横滨地检的年轻检察官岩崎纪美子接手，发现检察厅和律师协会都不希望她查得太深。
+z: 写这本书的人就在横滨当律师。
+e: In a wealthy quarter of Yokohama a powerful lawyer is savagely murdered. Kimiko Iwasaki, a young prosecutor, takes the case, and finds that neither her own office nor the bar association wants her to go too far.
+e: The man who wrote it was practising law in Yokohama.
+w: ヤメ検|辞去检察官、改当律师的人。他们熟悉检方的做法，也有旧日同事，大案的辩护席上常能见到。法庭两边坐着的，可能是从前的同僚。|A prosecutor who has resigned and turned defence lawyer. They know how the prosecution works and have old colleagues there, and are often seen in big cases. The two sides of a courtroom may once have shared an office.
+p: 横浜|139.642|35.448|book|神奈川県|原作 · 横滨地检|Novel · the Yokohama prosecutors’ office
+b: 茨城県|下館|139.98|36.30
+l: 1955–
+a: 生于茨城县下馆，早稻田大学毕业，1985 年通过司法考试，在横滨开业。作品以法律悬疑为主，也为漫画写原作。
+a: 长期参与援助犯罪被害人的工作。
+A: Born in Shimodate, Ibaraki, he went to Waseda, passed the bar in 1985 and set up practice in Yokohama. He writes legal suspense, and stories for manga.
+A: He has long worked on behalf of the victims of crime.
+@42
+z: 八木蔷子在超市里抓小偷，是公司里数得着的好手。一天，刑警来看她的右手：三年前和她分手的那个男人，妻子被杀了。
+z: 当年她为那段关系赔光了一切，动机充足。要洗清自己，只能自己去找凶手。
+e: Shōko Yagi catches shoplifters in supermarkets, and is one of the best at it. One day a detective comes and asks to see her right hand. The wife of the man she broke with three years ago has been murdered.
+e: That affair cost her everything she had, and so she has a motive. To clear herself she must find the killer.
+w: 保安士|便衣在卖场里巡视、抓小偷的人，俗称“万引 G-men”。要等对方走出收银台才能开口，认错一次，就可能丢掉工作。|A store detective in plain clothes, popularly a “shoplifting G-man”. She may speak only when the person has gone past the till, and one mistake can cost her the job.
+p: 横浜市磯子区桜美台|139.62|35.39|fict|神奈川県|原作 · 虚构的住宅区，位置仅示意|Novel · an invented estate, position only a guess
+b: 東京都|東京|139.75|35.69
+l: 1959–
+a: 生于东京，上过班，写过少女小说。1992 年获小说现代新人奖后转写成人小说。
+a: 八木蔷子后来又出场了几次。获奖次年作品就搬上了电视。
+A: Born in Tokyo, she worked in an office and wrote for teenagers, then turned to adult fiction after a prize in 1992.
+A: Shōko Yagi returned in later books, and this one was on television the year after it won.
+-: 1992|売る女、脱ぐ女|获小说现代新人奖。|Wins the Shōsetsu Gendai new writers’ prize.
+s: 1997.12.12|フジテレビ|左手に告げるなかれ|“金曜 Entertainment”，天海祐希主演。|Friday Entertainment, starring Yūki Amami.
+@43
+z: 远藤瑶子剪辑电视新闻。同样的素材经过她的手，观众就会看出她想让人看出的意思。她很清楚自己有这种力量。
+z: 一盘来历不明的录像带送到她手里。节目播出以后，画面里的那个人找上门来。
+e: Yōko Endō edits television news. Give her the same footage as anyone, and viewers will see in it what she wants them to see. She knows she has that power.
+e: An unknown man hands her a videotape. After the programme goes out, the person on the screen comes to find her.
+w: やらせ|摆拍、编造的电视画面。1993 年 NHK 一部纪录片被揭出安排演出，观众第一次认真地问：新闻里的画面是怎么来的？|Staged or invented television. In 1993 an NHK documentary was found to have arranged its scenes, and viewers began to ask in earnest where the pictures on the news came from.
+p: 首都テレビ|139.75|35.66|fict|東京都|原作 · 虚构的电视台，位置仅示意|Novel · an invented television station, position only a guess
+b: 愛知県|名古屋|136.90|35.18
+l: 1960–2004
+a: 生于名古屋，日本大学艺术学部毕业。获奖时已经是第一线的编剧，北野武首部导演作品的剧本就出自他手，两年后又有《沉睡的森林》。
+a: 连续三年入围，第三年获奖。这部小说的电影，由他自己写剧本。
+A: Born in Nagoya, he studied film at Nihon University. By the time he won he was already a leading scriptwriter, the author of Takeshi Kitano’s first film as director. The hit serial Nemureru Mori came the next year.
+A: He was shortlisted three years running and won in the third. He wrote the screenplay of the film himself.
+-: 1983|V・マドンナ大戦争|获城户奖准入选，成为编剧。|Runner-up for the Kido Prize, and his start as a scriptwriter.
++: 1999|向田邦子奖|Mukōda Kuniko Prize
+s: 2000.3.11|映画|破線のマリス|电影。野泽尚本人编剧，黑木瞳主演。|Feature film from Nozawa’s own screenplay, starring Hitomi Kuroki.
+@44-1
+z: 平贯太郎曾是自卫队最好的直升机驾驶员，如今在街头劝年轻人入伍，日子过得窝囊。他偶然救下一个人，竟是从前的恩人。
+z: 恩人正被人追赶。追的人在找代号“12”的黑客，他以一己之力，让美军海兵队撤出了冲绳。
+e: Kantarō Taira, once the best helicopter pilot in the Self-Defense Forces, now stands in the street asking boys to enlist, and does it badly. By chance he saves a man, and it is someone to whom he once owed everything.
+e: The man is being hunted. The hunters want “12”, a hacker who by himself has driven the US Marines out of Okinawa.
+w: 地連|自卫队地方联络部。负责招募的“广报官”要在车站和街头跟年轻人搭话，完成名额。小说的主角就干这个。|The Self-Defense Forces’ provincial liaison office. Its recruiters hung about stations and streets, chatting to the young and filling quotas. That is the hero’s job.
+p: 沖縄|127.80|26.35|book|沖縄県|原作 · 美军撤出后的岛|Novel · the island after the Marines have gone
+b: 東京都|墨田|139.80|35.71
+l: 1968–
+a: 生于东京墨田，大学中途退学，当警卫时因为太闲而写起小说。前一年的《河有多深》落选，却在评委间引起轰动。
+a: 获奖作是那部落选作的续篇。后来的《亡国的伊吉斯》《终战的罗蕾莱》都拍成了电影，他也参与《机动战士高达 UC》。
+A: Born in Sumida, Tokyo, he left university and began writing out of boredom as a security guard. Kawa no Fukasa wa lost the year before, but it had the judges talking.
+A: The winner is a sequel to the loser. Aegis and Lorelei, which came later, were both filmed, and he went on to write Gundam Unicorn.
++: 2000|日本推理作家协会奖（《亡国的伊吉斯》）|Mystery Writers of Japan Award, for Aegis
++: 2003|吉川英治文学新人奖|Yoshikawa Eiji Prize for New Writers
+@45
+z: 搞笑艺人笠原雄二因为一桩强暴丑闻退出了演艺圈，一个人过日子。五年后，从前的搭档立川突然来访，说自己得了癌症，随后失踪。
+z: 当年写那篇丑闻的记者又被人杀了。笠原只好回到他离开的那个世界去。
+e: The comedian Yūji Kasahara left show business over a rape scandal and lives alone. Five years on, his old partner Tachikawa turns up without warning, and then disappears.
+e: The reporter who wrote up the scandal is murdered. Kasahara has no choice but to go back into the world he left.
+w: 漫才ブーム|1980 年前后，双人相声突然成了电视的主角，年轻搭档一夜成名，几年后又大多消失。两个人在台上的关系，比夫妻更难说清。|Around 1980 stand-up duos suddenly took over television. Young pairs became famous overnight, and most were gone in a few years. What binds two people on that stage is harder to explain than a marriage.
+b: 神奈川県|神奈川県|139.45|35.42
+l: 1965–
+a: 立教大学毕业后进旅行社，在成田机场接送旅客。忽然有一天离开公司，也离开了家，在始发电车和胶囊旅馆之间过了两年多，写成这部小说。
+a: 机场的经历后来写成《あぽやん》，入围直木奖，也拍成了电视剧。
+A: After Rikkyō University he worked for a travel company, seeing tourists off at Narita. One day he walked out on job and home, and for more than two years slept in first trains and capsule hotels while he wrote this.
+A: The airport years became Apoyan, shortlisted for the Naoki Prize and made into a television serial.
+@46
+z: 警方闯进连环炸弹犯的据点，抓到一个叫铃木一郎的男人。他没有喜怒，没有痛觉似的反应，却知道下一颗炸弹在哪里。
+z: 精神科医生鹫谷真梨子负责给他做鉴定。他是同谋，还是别的什么？然后，医院里也被装上了炸弹。
+e: Police break into the den of a serial bomber and take a man who calls himself Ichirō Suzuki. He shows no feeling at all, and he knows where the next bomb is.
+e: Mariko Washiya, a psychiatrist, must examine him. Is he an accomplice, or something else? Then bombs are planted in the hospital itself.
+w: 精神鑑定|刑法第 39 条：心神丧失者的行为不罚。于是法庭要请医生来回答，这个人动手的时候知道自己在做什么吗？九十年代的几起大案，让“鉴定”成了日常词汇。|Article 39 of the criminal code says that one who was not of sound mind is not punished. So a court asks a doctor whether the accused knew what he was doing. Several great cases of the 1990s made the word an everyday one.
+p: 愛宕市|137.15|35.20|fict|中部|原作 · 虚构的城市，“中部地方仅次于名古屋”|Novel · an invented city, “the largest in the region after Nagoya”
+p: 富山県|137.21|36.70|tv|富山県|电影 · 外景地|Film · location
+b: 栃木県|宇都宮|139.88|36.56
+l: 1956–2026
+a: 生于宇都宫，上智大学法学部毕业。前一年落选，次年评委全票通过。
+a: 作品不多，《脑男》写了续篇。2026 年 8 月，讲谈社文库发布了讣告。
+A: Born in Utsunomiya, he read law at Sophia University. He lost one year, and the next had every judge’s vote.
+A: He wrote little, and came back to Brain Man for sequels. Kodansha announced his death in August 2026.
+s: 2013.2.9|東宝|脳男|电影。导演泷本智行，生田斗真饰铃木一郎，松雪泰子饰医生，江口洋介饰刑警。|Feature film directed by Tomoyuki Takimoto, with Tōma Ikuta as Suzuki, Yasuko Matsuyuki as the doctor and Yōsuke Eguchi as the detective.
+@48
+z: 广告人日下在旧货市场买到一只老飞钓轮，附送的铁罐里有一卷 16 毫米胶片。画面是战前的湖，有人在钓鱼。他想拿来做广告。
+z: 可是有人不愿意让这段画面重见天日。它连着战争年代一桩被封存的罪。
+e: Kusaka, who makes commercials, finds an old fly reel at an antiques fair. In a tin that comes with it is a roll of 16 mm film: a lake before the war, and someone fishing. He would like to use it in an advertisement.
+e: But someone does not want those pictures seen. They are tied to a crime of the war years that was sealed away.
+w: 十六ミリ|二十年代起，有钱人开始用小型摄影机拍家庭影片。奥日光的中禅寺湖当时是外国外交官避暑、飞钓的地方，这样的胶片真的可能留在谁家的柜子里。|From the 1920s the well-to-do made home movies on small cameras. Lake Chūzenji in Nikkō was where foreign diplomats spent the summer and fished with the fly, and a film like this might really lie in someone’s cupboard.
+p: 仙台|140.87|38.265|book|宮城県|原作 · 主角的城市|Novel · the hero’s city
+p: 中禅寺湖|139.47|36.735|book|栃木県|原作 · 胶片里的湖|Novel · the lake in the film
+b: 宮城県|栗原|141.02|38.73
+l: 1959–
+a: 生于宫城县栗原，明治大学毕业后在仙台做广告文案，1989 年独立。喜欢飞钓，常常去河边。
+a: 一直住在宫城写作。
+A: Born in Kurihara, Miyagi. After Meiji University he wrote advertising copy in Sendai, and went freelance in 1989. He likes to fish with the fly.
+A: He has gone on living and writing in Miyagi.
+s: 2004.2.20|フジテレビ|滅びのモノクローム|“金曜 Entertainment”，国仲凉子、叶山信吾、桥爪功出演。|Friday Entertainment, with Ryōko Kuninaka, Shingo Katsurayama and Isao Hashizume.
+@49-1
+z: 职业摔角团体的总帅“大流士佐佐木”，比赛刚结束就死了。额头的伤口里有蛇毒，而几千名观众都在看着。
+z: 新人山田聪和同期的本庄想弄明白发生了什么。他们一边挨打一边学规矩，慢慢懂得这一行里有些话是不能说的。
+e: Darius Sasaki, who runs a wrestling company, dies just after a match. There is snake venom in the cut on his forehead, and thousands were watching.
+e: The rookie Satoshi Yamada and his friend Honjō want to know what happened. Taking their falls and learning the rules, they come to see that in this trade some things are not said.
+w: マッチメイク|编排对阵。谁和谁打，打成什么样子，由“对阵编排人”决定。综合格斗大热的 2003 年前后，摔角界正为“真打还是假打”的追问苦恼。|Arranging the bouts. Who meets whom, and how it is to go, is the matchmaker’s business. Around 2003, with mixed martial arts at its height, pro wrestling was hard pressed by the question of what was real.
+p: 新大阪プロレス|135.50|34.68|fict|大阪府|原作 · 虚构的摔角团体，位置仅示意|Novel · an invented wrestling company, position only a guess
+b: 京都府|八木|135.53|35.07
+l: 1967–
+a: 生于京都府八木町，大阪大学经济学部毕业。辞掉会计师事务所的工作以后，做过饲料厂工人、旅馆服务员、补习班讲师和森林工会职员，然后获奖。
+A: Born in Yagi, Kyoto, he read economics at Osaka University. After leaving an audit firm he worked in a feed mill, an inn, a cram school and a forestry co-operative, and then won this prize.
+@49-2
+z: 报社录取了一名成绩优异的女生。周刊随即爆料：她是二十年前绑架案犯人的女儿。
+z: 社长下令重新调查那桩旧案。任务落到坐冷板凳的梶头上，他当年就跑过这条新闻。
+e: A newspaper offers a job to a brilliant young woman. A weekly magazine then reveals that her father was the kidnapper in a case twenty years ago.
+e: The owner orders the old case to be gone over again. The task falls to Kaji, long since sidelined, who had covered it at the time.
+w: 内定|大四学生毕业前拿到的录用承诺。一年一次，全国同时，拿不到就难有第二次机会。书里的问题是：父亲犯过的罪，算不算她的履历？|The promise of a job made to a student before graduation. It comes once a year, for everyone at the same time, and there is seldom a second chance. The question of the novel is whether a father’s crime is part of her record.
+p: 横須賀|139.67|35.28|book|神奈川県|原作 · 二十年前的绑架案|Novel · the kidnapping, twenty years ago
+b: 大阪府|大阪府|135.52|34.68
+l: 1955–
+a: 生于大阪，早稻田大学毕业后进日本放送电台。三十多岁开始写作，投稿十几年后获奖，时年四十七岁。
+a: 获奖后仍在广播和电视台上班，写作只在业余。
+A: Born in Osaka, Akai joined the radio company Nippon Broadcasting after Waseda, began to write past thirty, and won this prize at forty-seven.
+A: The job in broadcasting went on, with the writing done in spare time.
+s: 2015.1.18|WOWOW|翳りゆく夏|五集连续剧，渡部笃郎主演。|A five-part serial starring Atsurō Watabe.
+@50
+z: 五年前，潜水员东马亮在水下洞穴里失去了恩师。如今，恩师的女儿和一支调查队被困在另一处洞窟，五小时后，那里会全部没入水中。
+z: 他一个人下去救人。黑暗里还有一个杀人者。
+e: Five years ago the cave diver Ryō Tōma lost his teacher under water. Now the teacher’s daughter and a survey party are trapped in another cave, which in five hours will be flooded to the roof.
+e: He goes down alone. In the dark there is also a killer.
+w: ケイビング|洞窟探险。日本的钟乳洞大多狭窄、多水，要趴着、泡着往里挪，再往前就得潜水。作者没有下过洞，全靠资料和想象写成。|Caving. Japan’s limestone caves are mostly narrow and wet: one crawls and wades, and beyond that one dives. The author had never been down one. He wrote it from books and imagination.
+b: 愛知県|愛知県|137.05|35.02
+l: 1980–
+a: 生于爱知县，名古屋经济大学毕业，靠打工维持写作。二十四岁零三个月获奖，刷新了最年轻的纪录。
+a: 第二部《雪面波纹的亡灵》写南极，出版十四年后被本屋大奖评为“重新发现的好书”。
+A: Born in Aichi, he studied at Nagoya Keizai University and lived on part-time work while he wrote. At twenty-four years and three months he was the youngest winner yet.
+A: His second novel, set in Antarctica, was singled out fourteen years later by the Booksellers’ Award as a book to be rediscovered.
+@52-1
+z: 京都府绫部的一位老人想自费出版一本句集，里面是他在西伯利亚战俘营写下的俳句。书还没有印，他就失踪了。同一个时候，舞鹤港发现了一具俄罗斯老妇的遗体。
+z: 六十年前的冻土上，一个中尉被斩首。答案藏在那些短短的句子里。
+e: An old man in Ayabe, near Kyoto, wants to pay for the printing of his haiku, written in a prison camp in Siberia. Before the book can be made he vanishes. About the same time an old Russian woman is found dead at the port of Maizuru.
+e: Sixty years before, on the frozen ground, a lieutenant was beheaded. The answer lies in those few short lines.
+w: ダモイ|俄语“回家”。战后约六十万日本军人被押往西伯利亚等地劳动，看守每次让他们上火车，都说“东京，达莫伊”。多数人被送往更远的营地。|Russian for “homewards”. After the war some 600,000 Japanese soldiers were taken to labour in Siberia and beyond. Putting them on trains, the guards would say “Tokyo, damoi”. Most were going to another camp.
+p: 綾部|135.258|35.30|book|京都府|原作 · 写句集的老人|Novel · the old man and his haiku
+p: シベリア|104.3|52.3|book|海外|原作 · 战俘营，区域示意|Novel · the prison camp, area only
+b: 京都府|京都|135.76|35.01
+l: 1961–2023
+a: 本名石田和夫，生于京都。小学四年级读到乱步和清张，佛教大学的毕业论文写的就是江户川乱步。
+a: 当了多年广告文案，四十四岁获奖。后来的作品多写京都的刑警和听死者声音的“回忆侦探”。
+A: Born Kazuo Ishida in Kyoto. He read Rampo and Seichō Matsumoto at ten, and wrote his thesis at Bukkyō University on Rampo.
+A: He was a copywriter for years and won at forty-four. Later books follow Kyoto detectives, and an agency that looks for people’s memories.
+-: 2004|黒い鶴|获立教·池袋猫头鹰文艺奖，那是纪念乱步的奖。|Wins the Rikkyō Ikebukuro Fukurō prize, founded in connection with a Rampo exhibition.
+@52-2
+z: “在三年坂跌了一跤。”在东京读书的哥哥留下这句话就死了。传说在三年坂跌倒的人，活不过三年。
+z: 弟弟实之从奈良上京，把东京叫这个名字的坂一条条走遍。同时，另一个人在寻找能把整座东京烧光的“发火点”。
+e: “I fell on Sannenzaka.” With that, his elder brother, a student in Tokyo, died. They say that whoever falls on Sannenzaka will be dead within three years.
+e: Saneyuki comes up from Nara and walks every slope in Tokyo that bears the name. Meanwhile another man is looking for the point from which the whole city could be set on fire.
+w: 三年坂|“三年坂”不止一条，京都清水寺旁的最有名，东京也有好几条，多在寺院和墓地旁边。跌倒会死的传说，大概是提醒人走慢一点。|There is more than one Sannenzaka. The best known is by Kiyomizu temple in Kyoto, but Tokyo has several, mostly beside temples and graveyards. The legend was perhaps only a way to make people walk with care.
+p: 東京の坂|139.745|35.70|book|東京都|原作 · 几条三年坂，区域示意|Novel · several slopes of that name, area only
+p: 奈良県Ｓ市|135.84|34.55|book|奈良県|原作 · 主角的老家，书中只写作 S 市|Novel · the hero’s home, called only “S”
+b: 大阪府|大阪府|135.50|34.66
+l: 1963–2022
+a: 生于大阪，法政大学英文科毕业。在家乡办过升学补习学校，因病关掉以后专心写作，先在恐怖小说奖获佳作，再来投乱步奖。
+A: Born in Osaka, he read English at Hōsei University. He ran a cram school at home until illness closed it, then gave himself to writing, with a horror prize first and this one after.
+-: 2003|レテの支流|获日本恐怖小说大奖佳作，次年出版。|Commended for the Japan Horror Novel Prize, and published the next year.
+@53
+z: 警视厅外事课收到情报：现任国会议员当中，有一个替中国工作的人，已经潜伏多年。
+z: 警察厅派来一位女理事官坐镇，老刑警们各查各的，谁也不把手里的东西全摊开。怀疑渐渐指向最有希望当上首相的那个人。
+e: The foreign affairs section of the Tokyo police is told that a sitting member of parliament works for China, and has done for years.
+e: The national agency sends a woman to take charge. The old hands go their own ways, and none will show all his cards. Suspicion settles on the man most likely to be the next prime minister.
+w: 沈底魚|沉在水底不动的鱼。情报行话里指长年潜伏、平时什么也不做的间谍，等到需要的那一天才浮上来。英语叫 sleeper。|A fish that lies still at the bottom. In the trade it is a spy who does nothing for years and comes up only on the day he is needed. English says “sleeper”.
+p: 警視庁|139.752|35.677|book|東京都|原作 · 外事课的搜查本部|Novel · headquarters of the inquiry
+b: 静岡県|静岡県|138.40|34.98
+l: 1967–
+a: 生于静冈县，早稻田大学中途退学，在桑拿和漫画咖啡馆干了十年。三十六岁辞职，在图书馆里读了一年书，然后开始写。
+a: 2007 年同时拿下乱步奖和日本恐怖小说大奖短篇奖。《抓住救命稻草的野兽们》后来在韩国拍成电影。
+A: Born in Shizuoka, he left Waseda and worked ten years in saunas and manga cafés. At thirty-six he resigned, spent a year reading in a library, and began to write.
+A: In 2007 he won both this prize and the short-story award of the Japan Horror Novel Prize. A later novel was filmed in Korea as Beasts Clawing at Straws.
+-: 2007|鼻|获日本恐怖小说大奖短篇奖。|Wins the short-story award of the Japan Horror Novel Prize.
++: 2009|日本推理作家协会奖短篇奖|Mystery Writers of Japan Award, short stories
+@54-1
+z: 战败第二年的夏天，五岁的男孩被人绑走。信上要一百万旧的新钞，地点在有乐町的“カストリ横丁”。刑警们布下网，犯人却抱着孩子消失在人群里。
+z: 十五年后，一桩杀人案又把这件事翻了出来。孩子还活着吗？
+e: The summer after the surrender a boy of five is kidnapped. The letter asks for a million in used new-yen notes, to be brought to Kasutori Alley in Yūrakuchō. The police lay their net, and the kidnapper vanishes into the crowd with the child.
+e: Fifteen years later a murder brings it all up again. Is the boy alive?
+w: 新円|1946 年 2 月，政府为压住通货膨胀冻结存款，旧钞作废，换发新钞，每户每月只能取出几百元。所以绑匪要的是“用旧了的新圆”。|In February 1946, to check inflation, the government froze bank accounts, cancelled the old notes and issued new ones. A household might draw only a few hundred yen a month. Hence the kidnapper’s demand for used “new yen”.
+p: 有楽町|139.763|35.675|book|東京都|原作 · 交赎金的小巷|Novel · the alley named for the ransom
+b: 東京都|東京|139.75|35.69
+l: 1958–
+a: 生于东京，学习院大学博士课程中途退学，在美术馆工作过，也在大学教美术史。先写以真实历史人物为主角的时代推理，五十岁那年获奖。
+A: Born in Tokyo, he left a doctoral course at Gakushūin, worked in an art museum and taught art history. He first wrote mysteries about figures from history, and won in the year he turned fifty.
+-: 2000|影踏み鬼|获小说推理新人奖。|Wins the Shōsetsu Suiri new writers’ prize.
+@54-2
+z: 槙村从前驾驶陆上自卫队的战斗直升机，现在开医疗直升机，在北海道的天上来来去去。他救起一架坠毁的采访直升机，伤者是从前的部下一惠。
+z: 过去涌了回来。接着，一惠从医院里不见了。
+e: Makimura once flew attack helicopters for the army. Now he flies a doctor to patients across Hokkaido. He goes to the rescue of a crashed press helicopter, and the woman in it is Kazue, who used to serve under him.
+e: The past comes back. Then Kazue disappears from the hospital.
+w: ドクターヘリ|载着医生和护士直接飞到伤者身边的直升机。2007 年有了专门的法律，此后在各地铺开。地广人稀的北海道，最需要它。|A helicopter that takes a doctor and nurse straight to the patient. A law of 2007 spread them across the country, and wide, empty Hokkaido needed them most.
+p: 知床|145.10|44.05|book|北海道|原作 · 森林与海岬|Novel · the forest and the cape
+b: 兵庫県|兵庫県|134.82|34.90
+l: 1964–
+a: 生于兵库县，关西学院大学经济学部毕业，做过系统工程师和经营顾问。获奖后主要写警察小说。
+A: Born in Hyōgo, he read economics at Kwansei Gakuin and was a systems engineer and a management consultant. Since the prize he has mostly written police novels.
+@55
+z: 市原的交通监狱，关的都是开车肇事的人。一天，一个犯人死在上锁的房间里，遗体摆着“向前看齐”的姿势，另一个犯人不见了。
+z: 监狱里的密室，牵出了外面的世界：保险、警察，还有安昙野的一桩政治丑闻。
+e: The traffic prison at Ichihara holds people convicted of driving offences. One day a prisoner is dead in a locked room, his arms stretched out in the drill position “dress forward”, and another prisoner is gone.
+e: The locked room inside opens on the world outside: insurance, the police, and a political scandal in Azumino.
+w: 交通刑務所|汽车普及的六十年代，因交通事故入狱的人猛增，于是有了专门的监狱。千叶县的市原监狱 1969 年设立，管理宽松，犯人大多从前只是普通的司机。|As cars spread in the 1960s so did prison terms for accidents, and special prisons were set up. Ichihara in Chiba opened in 1969. The regime is light, and most of those inside had been ordinary drivers.
+p: 市原|140.12|35.45|book|千葉県|原作 · 交通监狱|Novel · the traffic prison
+p: 安曇野|137.90|36.30|book|長野県|原作 · 案件延伸到这里|Novel · where the case leads
+b: 長野県|安曇野・明科|137.93|36.35
+l: 1966–
+a: 生于长野县明科，即今天的安昙野市。早稻田大学毕业后做过广告和乡土史出版，应征时在保险公司上班。
+a: 2007 年看了电视剧《点与线》才动笔，第一部小说就获奖。后来当过安昙野市议会议员。
+A: Born in Akashina, now part of Azumino in Nagano. After Waseda he worked in advertising and local-history publishing, and was with an insurance company when he entered.
+A: A television version of Points and Lines in 2007 set him writing, and his first novel won. He later sat on the Azumino city council.
+@56
+z: 小学毕业前，四个孩子把一把手枪放进时间胶囊，埋在校园里，也埋掉了一件谁都不愿想起的事。
+z: 二十三年后，镇上发生枪击案，用的就是那把枪。能把它挖出来的，只有他们四个人。
+e: Before leaving primary school four children put a pistol in a time capsule and buried it, and with it something that none of them wants to remember.
+e: Twenty-three years later a man is shot, with that pistol. Only the four of them could have dug it up.
+w: タイムカプセル|1970 年大阪世博会上，松下电器与每日新闻社把一只时间胶囊埋在大阪城公园，约定五千年后打开。之后，全国的小学都学着在毕业时埋一只。|At Expo ’70 in Osaka, Matsushita Electric and the Mainichi newspaper buried a time capsule in the castle park, to be opened in five thousand years. Primary schools all over the country then took to burying one at graduation.
+p: 三つ葉市|139.33|35.40|fict|神奈川県|原作 · 虚构的城市，位置仅示意|Novel · an invented town, position only a guess
+b: 静岡県|富士宮|138.62|35.22
+l: 1975–
+a: 生于静冈县富士宫，武藏大学毕业。回家乡当市政府职员，连续八年投稿，第四次入围时获奖。
+a: 《鲁邦的女儿》后来成了热门电视剧。2023 年起，他坐到了评委席上。
+A: Born in Fujinomiya, Shizuoka, and educated at Musashi University. Back home he worked for the city, entered eight years running, and won at his fourth time on the shortlist.
+A: His Daughter of Lupin became a hit on television. Since 2023 he has been one of the judges.
+s: 2012.12.8|フジテレビ|再会|“土曜 Premium”，江口洋介主演。|Saturday Premium, starring Yōsuke Eguchi.
+s: 2026.1.13|テレビ朝日|再会～Silent Truth～|连续剧，竹内凉真主演。|A serial starring Ryōma Takeuchi.
+@57-1
+z: 一位老人惨死，房子的地板下面埋着一张呪符。他的孙女带着那张纸，去找研究诅咒的文化人类学者仲泽大辅。
+z: 有人花了许多年去恨这位老人。诅咒能不能杀人是一回事，恨一个人能恨多久，是另一回事。
+e: An old man is brutally killed, and a paper charm is found hidden at his house. It comes into the hands of Daisuke Nakazawa, an anthropologist who studies curses.
+e: Someone has spent many years hating that old man. Whether a curse can kill is one question. How long a person can go on hating is another.
+w: 呪術符|写着咒文的纸，有的保佑人，有的害人。四国的山里，民间祈祷的传统留存到很晚，也有学者专门研究；评委在选评里也提到了这一点。|Paper written with spells, some to protect and some to harm. In the mountains of Shikoku a folk tradition of prayer and curse lasted late, and has its own scholars. The judges mention it too.
+p: 土佐|133.80|33.70|book|高知県|原作 · 章名里的“土佐”，区域示意|Novel · the “Tosa” of a chapter title, area only
+b: 福島県|白河|140.21|37.13
+l: 1970–
+a: 生于福岛县白河，文化服装学院毕业，童装设计师。三十七岁开始写小说。
+a: 她懂布料，也爱查资料，后来写了用昆虫破案的“法医昆虫学搜查官”，和从衣服看人的《复古女孩》。
+A: Born in Shirakawa, Fukushima, a graduate of Bunka Fashion College and a designer of children’s clothes. She began to write at thirty-seven.
+A: She went on to a series about a forensic entomologist, and to Vintage Girl, whose hero reads people by their clothes.
++: 2021|细谷正充奖|Hosoya Masamitsu Prize
+@57-2
+z: 皇居里有一盆松树，传说是德川家光喜爱的“三代将军”，树龄五百五十年。有人出一亿日元，要人把它偷出来。
+z: 接下这件事的，是天才攀岩手水泽浃。他要翻的不是山，是全日本最不该翻的那道墙。
+e: In the Imperial Palace grows a pine in a pot, five hundred and fifty years old, said to have been loved by the shogun Iemitsu. Someone offers a hundred million yen to have it stolen.
+e: The man who takes the job is Tōru Mizusawa, a climber of genius. What he has to climb is no mountain, but the one wall in Japan that no one should.
+w: オンサイト|攀岩用语：第一次见到的路线，不看别人爬，不听人讲，一次登顶。书名里的“完盗”是把“完登”改了一个字。|A climbing term: to reach the top at the first attempt, on a route one has never seen climbed or heard described. The kantō of the title changes one character of the word for a completed climb, so that it means a completed theft.
+p: 皇居|139.753|35.685|book|東京都|原作 · 那盆松树所在|Novel · where the pine is kept
+b: 東京都|東京|139.75|35.69
+l: 1964–
+a: 生于东京，中央大学毕业，在大学里开滑翔机，后来当空乘。二十四岁立志写作，辗转葡萄牙和岛根，还徒步走完了日本列岛三千三百公里。
+a: 应征时在法律事务所上班。同一届两位获奖者都是女性，这是第一次。
+A: Born in Tokyo, she was in the gliding club at Chūō University and then a flight attendant. She set out to be a writer at twenty-four, lived in Portugal and Shimane, and once walked the length of Japan, 3,300 kilometres.
+A: She was working in a law office when she entered. It was the first time both winners were women.
+@58
+z: 卡拉马佐夫案过去十三年。老二伊万成了莫斯科的侦查官，回到故乡，要为哥哥德米特里洗清罪名。
+z: 陀思妥耶夫斯基说过这个故事还有第二部，却没来得及写。作者替他写了一种可能，用的是侦探小说的办法。
+e: Thirteen years have passed since the Karamazov case. Ivan, the second brother, is an investigator in Moscow. He comes home to clear Dmitri’s name.
+e: Dostoevsky said there would be a second novel and did not live to write it. The author offers one possibility, by the methods of detective fiction.
+w: 第二の小説|《卡拉马佐夫兄弟》的序言里说，主人公的传记有两部，更重要的是第二部。1881 年 1 月，小说出版不久，陀思妥耶夫斯基去世。这句话，后人猜到今天。|The preface to The Brothers Karamazov says that the life of its hero takes two novels, and the second matters more. Dostoevsky died in January 1881, soon after the first was finished. People have been guessing ever since.
+p: モスクワ|37.62|55.75|book|海外|原作 · 伊万供职的城市|Novel · where Ivan serves
+p: カラマーゾフ家の町|31.36|57.99|fict|海外|原作 · 虚构的小城，据说以旧鲁萨为原型|Novel · an invented town, said to be modelled on Staraya Russa
+b: 茨城県|土浦|140.20|36.08
+l: 1966–
+a: 本名井上久美子，生于茨城县土浦，御茶水女子大学读完法国近世史硕士。1995 年出道，写的是音乐与历史交错的科幻。
+a: 投稿时已经是出过多部作品的作家。近年的《格拉夫·齐柏林：那个夏天的飞艇》写的是家乡土浦。
+A: Born Kumiko Inoue in Tsuchiura, she took a master’s degree in early modern French history at Ochanomizu. Her first book, in 1995, was science fiction where music and history cross.
+A: She was already an established novelist when she entered. A recent book, about the airship Graf Zeppelin, is set in her home town.
+-: 1995|ムジカ・マキーナ|入围日本奇幻小说大奖后出版，出道。|Shortlisted for the Japan Fantasy Novel Award and published, her debut.
+@59
+z: 关东的一座小城里，六个人被连环杀害。凶手引用刘易斯·卡罗尔的诗，被网民捧成英雄“ブージャム”，后来被处死。
+z: 十四年后，同样的手法又出现了。双胞胎哥哥死于当年那场案子的南条仁，收到了一封自称继承者的来信。
+e: In a small city near Tokyo six people were murdered. The killer quoted Lewis Carroll, was made a hero online under the name Boojum, and was executed.
+e: Fourteen years later it begins again in the same manner. Jin Nanjō, whose twin was one of the victims, receives a message from someone who claims the succession.
+w: ブージャム|出自卡罗尔的长诗《猎鲨记》。船员们去捕一种叫“蛇鲨”的怪物，可如果抓到的是 Boojum，猎人就会悄无声息地消失。|From Lewis Carroll’s The Hunting of the Snark. The crew are after a creature called the Snark. But if it should turn out to be a Boojum, the hunter will softly and suddenly vanish away.
+p: 関東の地方都市|140.05|36.02|fict|関東|原作 · 虚构的城市，位置仅示意|Novel · an invented city, position only a guess
+b: 茨城県|取手|140.05|35.91
+l: 1980–
+a: 生于茨城县取手，东洋大学硕士毕业，牛久市立图书馆的管理员。获奖后仍在图书馆上班，图书馆授予他“名誉馆长”。
+A: Born in Toride, Ibaraki, he took a master’s degree at Tōyō University and is a librarian in Ushiku. He kept the job after the prize, and the library made him its honorary director.
+@61
+z: 小城里接连发生恶作剧，每次都留下一句“某某课开始了”。然后一位陶艺家死了，墙上写着：“道德课开始了。杀人的是谁？”
+z: 影像记者伏见住在这里。他接下一部纪录片的摄影，拍的是多年前本地小学里的一桩杀人案，凶手只在法庭上说过一句话。
+e: There is a run of nasty pranks in a small town, each with a note announcing a school lesson. Then a potter dies, and on the wall is written: “Ethics class will now begin. Who is the killer?”
+e: Fushimi, a video journalist, lives there. He takes a job filming a documentary about a murder in a local school years before, whose culprit spoke only a single sentence.
+w: 道徳の教科化|2015 年 3 月，文部科学省修改规则，把一直没有课本、不打分数的“道德时间”升为正式科目。这部小说，恰好就在那个春天获奖。|In March 2015 the ministry of education changed its rules, turning “ethics time”, which had had no textbook and no marks, into a regular subject. This novel won in that same spring.
+p: 鳴川市|0|0|none|—|原作 · 虚构的城市，县名只写作“T 县”|Novel · an invented town, in a prefecture called only “T”
+b: 青森県|八戸|141.49|40.51
+l: 1981–
+a: 生于青森县八户，大阪艺术大学影像科毕业，住在大阪。打了十年零工，前一年以檎克比朗的笔名入围落选。
+a: 后来凭《Swan》获吉川英治文学新人奖和日本推理作家协会奖，《炸弹》成了大热作品，拍成电影。
+A: Born in Hachinohe, Aomori, he studied film at Osaka University of Arts and lives in Osaka. After years of part-time work he was shortlisted under the name Katsuhirō Go in other characters, and lost, the year before.
+A: Swan later won two major awards, and Bakudan, a great success, was filmed.
++: 2018|大薮春彦奖|Ōyabu Haruhiko Prize
++: 2020|吉川英治文学新人奖、日本推理作家协会奖（《Swan》）|Yoshikawa Eiji Prize for New Writers and Mystery Writers of Japan Award, for Swan
+@62
+z: 十七岁的市野亚李亚一家四口都是杀人者。父亲、母亲、哥哥和她，各有各的做法，平静地住在郊外的房子里。
+z: 有一天，哥哥死在自己房间里。等她回过神来，遗体不见了，母亲也不见了。剩下的父亲，到底是什么人？
+e: All four of the Ichino family are killers. Father, mother, brother and seventeen-year-old Aria each have their own way, and they live quietly in a house in the suburbs.
+e: One day she finds her brother murdered in his room. Then her mother is gone too. Who is the father who is left?
+w: ドグラ・マグラ|梦野久作 1935 年的奇书，主人公在精神病院里醒来，不知道自己是谁。评委有栖川有栖把《QJKJQ》称作平成的《脑髓地狱》。|Kyūsaku Yumeno’s strange novel of 1935, whose hero wakes in an asylum not knowing who he is. One of the judges, Alice Arisugawa, called QJKJQ the Dogra Magra of the Heisei era.
+b: 福岡県|福岡|130.40|33.59
+l: 1977–
+a: 生于福冈，高中毕业后工作，2004 年以本名“佐藤宪胤”获纯文学新人奖优秀作，此后十年默默无闻，靠当警卫和分拣邮件度日。
+a: 编辑劝他换个名字重新开始。五年后，《泰兹卡特里波卡》同时拿下山本周五郎奖和直木奖。
+A: Born in Fukuoka, he went to work after high school. A literary prize commended him in 2004 as Norikazu Satō, and ten silent years followed, as a security guard and mail sorter.
+A: An editor suggested that he begin again as a newcomer. Five years after this prize Tezcatlipoca won both the Yamamoto Shūgorō and the Naoki.
+-: 2004|サージウスの死神|以佐藤宪胤之名获群像新人文学奖优秀作。|Commended for the Gunzō prize as Norikazu Satō.
++: 2018|大薮春彦奖、吉川英治文学新人奖|Ōyabu Haruhiko Prize and Yoshikawa Eiji Prize for New Writers
++: 2021|山本周五郎奖、直木奖（《泰兹卡特里波卡》）|Yamamoto Shūgorō Prize and Naoki Prize, for Tezcatlipoca
++: 2024|柴田炼三郎奖|Shibata Renzaburō Prize
+@64
+z: 南极观光的包机出了故障，迫降在冰原上。导游望月和一位美国老人去找物资，目标是一座废弃的基地：到达不能极。
+z: 二战期间，纳粹在那里做过秘密实验。两条时间线，在世界最冷的地方会合。
+e: A sightseeing charter over Antarctica breaks down and lands on the ice. The guide Mochizuki and an American passenger go to look for supplies at an abandoned base, the Pole of Inaccessibility.
+e: During the war the Nazis carried out secret experiments there. Two lines of time meet in the coldest place on earth.
+w: 到達不能極|离海最远的地点。南极的那一处，苏联队在 1958 年到达，建了一座木屋，屋顶立着面向莫斯科的列宁半身像。如今房子埋在雪里，只有列宁还露在外面。|The point farthest from any sea. A Soviet party reached the Antarctic one in 1958, built a hut, and set on its roof a bust of Lenin facing Moscow. The hut is under the snow now. Lenin still shows.
+p: 南極・到達不能極|54.97|-82.10|book|海外|原作 · 废弃的基地|Novel · the abandoned base
+b: 東京都|東京|139.75|35.69
+l: 1973–
+a: 生于东京，千叶大学物理系毕业，在公司上班，一边投稿，第五次应征获奖。前一年第 63 回没有获奖作，这部小说补上了那个空位。
+A: Born in Tokyo, he read physics at Chiba University and worked for a company while he wrote. He won at his fifth entry. The year before no prize had been given, and this novel ended the gap.
+@65
+z: 西泽奈美替企业平息网上的风波。她总穿一身黑，每天锻炼，冰箱里只有啤酒和能量果冻，说话的对象是人工智能。
+z: 这次的客户是一家大药厂。她混进抗议团体，却在那里见到了自己的恋人。
+e: Nami Nishizawa puts out fires for companies that are under attack online. She dresses in black, trains every day, keeps only beer and energy jelly in her refrigerator, and talks to an AI.
+e: This time the client is a big drug company. She joins the protesters under cover, and among them is the woman she loves.
+w: 炎上|网上对某个人或某家公司的集中指责，像火一样烧起来。2005 年前后成为通用的说法，十几年后，已经有公司专门以灭火为业。|“Going up in flames”: a storm of blame online against a person or a firm. The word came into general use around 2005. A decade later there were companies whose business was putting such fires out.
+b: 愛知県|豊橋|137.39|34.77
+l: 1960–
+a: 生于爱知县丰桥，八岁读到少年侦探团。在化工企业工作三十五年，1996 年出过书，没有引起注意。
+a: 提前退休后重新应征，五十九岁获奖，是乱步奖最年长的获奖者。
+A: Born in Toyohashi, Aichi, Jingo read Rampo’s Boy Detectives at eight, then worked thirty-five years for a chemicals firm. A book in 1996 went unnoticed.
+A: After early retirement came another entry, and at fifty-nine the prize, as the oldest winner it had had.
+-: 1996|裏平安霊異記|以神护一美之名出版第一部小说。|His first novel, under another spelling of the name.
+-: 2011|人魚呪|获《远野物语》百周年文学奖。|Wins a prize for the centenary of The Legends of Tōno.
+@66
+z: 前刑警藤卷出了车祸，检查时才知道自己有轻度认知障碍，早晚会忘记一切。这时，女儿来找他帮忙。
+z: 有个老人被人丢在养老院门口，说不出自己是谁，大家叫他“门前先生”。一个正在失去记忆的人，去找另一个人失去的过去。
+e: After a road accident the former detective Fujimaki learns that he has mild cognitive impairment, and may one day forget everything. Then his daughter comes to him for help.
+e: An old man was left at the gate of a care home and cannot say who he is. They call him Mr Monzen, “before the gate”. One man who is losing his memory goes to look for another man’s past.
+w: 軽度認知障害|英文缩写 MCI，介于正常衰老与认知症之间。日本每年有一万多名认知症患者走失报案，也有人被找到时，已经说不出名字。|MCI, the stage between ordinary ageing and dementia. In Japan more than ten thousand people with dementia are reported missing every year, and some, when found, can no longer give their names.
+p: 府中|139.48|35.67|book|東京都|原作 · 据读者记录，故事在这一带展开|Novel · according to readers, the story is set around here
+b: 神奈川県|横浜|139.64|35.45
+l: 1961–
+a: 生于横滨，当过教师和编辑。1999 年以岛村匠之名获松本清张奖出道，后来写不下去，停了很久。
+a: 五十九岁换了名字再出发。落选的那一部《影子工作》，两年后也得以出版。
+A: Born in Yokohama, Sano was a teacher and an editor, first appeared in 1999 as Shō Shimamura, winner of the Matsumoto Seichō Prize, and then for a long time could not write.
+A: At fifty-nine came a new start under a new name. Shadow Work, the novel that had lost, was published later as well.
+-: 1999|芳年冥府彷徨|以岛村匠之名获松本清张奖。|Wins the Matsumoto Seichō Prize as Shō Shimamura.
+@67-1
+z: 五年前被绑走的女孩，遗体在札幌一座仓库里被发现，她刚刚死去不久。这五年里，她在哪里，和谁在一起？
+z: 有博士学位的新人刑警泽村依理子加入搜查。案子再次停滞，内部资料又泄露出去，她自己成了嫌疑人。
+e: The body of a girl kidnapped five years ago is found in Sapporo. She has not been dead long. Where was she for five years, and with whom?
+e: Eriko Sawamura, a new detective with a doctorate, joins the inquiry. It stalls once more, police files leak, and she herself comes under suspicion.
+w: 北緯43度|札幌的纬度。北海道警察是全国管辖面积最大的警察本部，读博士再当警察的人很少，这位主角在两个世界里都是外人。|The latitude of Sapporo. The Hokkaido police cover the largest territory of any force in Japan. Few people take a doctorate and then join the police, and the heroine is an outsider in both worlds.
+p: 札幌|141.354|43.062|book|北海道|原作 · 五年前与现在的案发地|Novel · the scene, then and now
+b: 北海道|札幌|141.35|43.06
+l: 1967–
+a: 生于札幌，一直住在那里。上过班，做产业翻译，四十多岁开始写小说。五十三岁获奖。
+a: 2026 年，《百年的时效》一部作品连得三项大奖。
+A: Born in Sapporo, and still living there. Fuseo worked in an office and as a technical translator, began to write past forty, and won at fifty-three.
+A: In 2026 a single novel, Hyakunen no Jikō, took three major awards.
++: 2026|大薮春彦奖、吉川英治文学新人奖、日本推理作家协会奖|Ōyabu Haruhiko Prize, Yoshikawa Eiji Prize for New Writers, and Mystery Writers of Japan Award
+@67-2
+z: 南宋。湖心孤岛的楼阁里，武学大师泰隆死了。前一夜，他刚请来三位武侠，要把奥义传给其中一人。
+z: 轻功也飞不过去的湖面，谁能进得去？他的女弟子紫苑，要在三个高手中间找出杀师的人。
+e: Southern Song China. In a pavilion on an island in a lake the great master Tairyū lies dead. He had just called three heroes together to give one of them his secret art.
+e: Even with their powers no one could have crossed to it. His pupil Shion must find out which of the three killed him.
+w: 武侠|中文读者最熟悉的类型，在日本却一直是少数人的爱好，九十年代才有金庸的日译本。把它和密室放在一起，评委也说是一场冒险。|The genre Chinese readers know best was long a minority taste in Japan, where Jin Yong was translated only in the 1990s. The judges, too, called it an adventure to put it together with a locked room.
+p: 湖上の孤島|120.15|30.25|fict|海外|原作 · 南宋，虚构的湖与岛，标在都城临安一带|Novel · an invented lake and island, shown near the Song capital, Lin’an
+b: 京都府|京都府|135.75|35.02
+l: 1980–
+a: 生于京都府，帝冢山大学硕士毕业，游戏编剧。笔名来自吉他手弗兰克·扎帕。前一年以另一种写法的名字入围落选。
+a: 第二部作品把密室搬到了宇宙的酒店里。
+A: Born in Kyoto Prefecture, Momono took a master’s degree at Tezukayama University and writes for games. The pen name honours Frank Zappa. The year before, spelled differently, it had been on the shortlist.
+A: The second book moves the locked room to a hotel in space.
+@69
+z: 大正十三年，鸟取。女作家田中古代子带着女儿千鸟去看《怪盗吉格玛》。戏院起火，浓烟里站着“真正的吉格玛”，当着母女的面杀了一个人。
+z: 母女两人都真有其人。千鸟会写诗，只活到七岁。
+e: Tottori, 1924. The writer Kotoko Tanaka takes her daughter Chidori to see the film Zigomar. Fire breaks out, and in the smoke stands “the real Zigomar”, who kills a man before their eyes.
+e: Mother and daughter both really lived. Chidori wrote poems, and died at seven.
+w: ジゴマ|法国的怪盗电影，1911 年在浅草上映，轰动一时，孩子们纷纷模仿，第二年被警察禁演。少年时的江户川乱步也看得入迷。|A French film about a master criminal. Shown in Asakusa in 1911 it was a sensation. Children played at Zigomar, and the next year the police banned it. The young Rampo was entranced too.
+p: 鳥取|134.235|35.50|book|鳥取県|原作 · 起火的戏院“鸟取座”|Novel · the theatre that burns
+b: 鳥取県|米子|133.33|35.43
+l: 1967–
+a: 生于鸟取县米子，庆应大学毕业后写了三年程序，再上编剧学校。参与过《名侦探柯南》《特命系长》等许多电视剧和动画。
+a: 五十多岁写出第一部小说，写的是故乡的两个人。
+A: Born in Yonago, Tottori. After Keiō he spent three years in software and went to scriptwriting school. He has written for a great deal of television drama and animation.
+A: His first novel came in his fifties, about two people from his own prefecture.
+-: 1993|胸の振子|获 NHK 名古屋广播剧征集佳作。|Commended in an NHK Nagoya radio-drama contest.
+@70-1
+z: 幕末。只喜欢漂亮石头的姑娘伊佐，等来了父亲的死讯。老实的锯木匠父亲身上，竟带着横滨游廓岛一名游女的名牌，还背着杀人的嫌疑。
+z: 她扮作洋人的妾进岛去查，遇见了绰号“杀游女的人”的英国海军军官梅森。
+e: The last years of the shogunate. Isa, who cares only for beautiful stones, is told that her father is dead. On the body of this honest sawyer was the tag of a courtesan of Brothel Island in Yokohama, and he is accused of murder.
+e: She goes to the island as a foreigner’s mistress to learn the truth, and meets Mason, a British naval officer whom they call the killer of courtesans.
+w: 港崎遊廓|1859 年横滨开港，幕府在填平的沼泽上造了一座游廓，四面是水，一座桥出入，专门接待外国人。1866 年烧毁，旧址就是今天的横滨公园。|When Yokohama opened in 1859 the shogunate built a licensed quarter on a filled-in marsh, ringed with water and reached by one bridge, partly for foreigners. It burned down in 1866. Yokohama Park stands there now.
+p: 港崎遊廓|139.641|35.443|book|神奈川県|原作 · 今天的横滨公园|Novel · now Yokohama Park
+b: 東京都|東京|139.75|35.69
+l: 1993–
+a: 生于东京，学习院大学法学部毕业，公司职员。2020 年以东座莉一之名出过轻小说，获奖后改了名字。
+A: Born in Tokyo, she read law at Gakushūin and works for a company. She had published a light novel in 2020 as Riichi Tōza, and changed her name on winning.
+-: 2020|JUNK|以东座莉一之名出道，写轻小说。|Her debut, a light novel, as Riichi Tōza.
+@70-2
+z: 偶像大峰飒太只练了三个月，就在健美比赛里拿到名次。网上都说那是假肌肉，是用了药。他一笑置之，还在六本木开了健身房。
+z: 周刊的新人记者松村奉命去当会员，想办法弄到他的尿样。一个文弱的年轻人，不得不认真地练起了肌肉。
+e: The pop idol Sōta Ōmine trains for three months and places in a bodybuilding contest. Online they call it fake muscle, made with drugs. He laughs it off and opens a gym in Roppongi.
+e: A new reporter on a weekly is sent to join, and to get a sample for testing. The unathletic young man finds that he has to train in earnest.
+w: ナチュラル|健美圈里指不用药物练出来的身体。能不能相信自己看见的东西，是这句话背后的问题，也是推理小说的老问题。|Among bodybuilders, a physique made without drugs. Behind the word is the question whether you can believe your eyes, which is an old one in detective fiction.
+p: 六本木|139.731|35.663|book|東京都|原作 · 大峰开的健身房|Novel · the idol’s gym
+b: 茨城県|茨城県|140.35|36.35
+l: 1985–
+a: 生于茨城县，东京大学工学部硕士毕业。写过一个抱怨上班的博客，大受欢迎，由此出书、自立。
+a: 连续三年落选，第四年获奖。连续四年进入最终评选，在乱步奖历史上是第一次。
+A: Born in Ibaraki, he took a master’s degree in engineering at the University of Tokyo. A blog about the misery of office life was a hit, and led to books and to freedom.
+A: He lost three years in a row and won in the fourth. No one had reached the final round four years running before.
+@71
+z: 顶尖推销员鸟井深夜去见客户，撞见两个杀手刚做完事。他们要灭口。鸟井开口说的第一句话，是在推销自己。
+z: 他活了下来，条件是进杀手的公司跑业务：两周之内，做出两亿日元。
+e: Torii, a brilliant salesman, calls on a client late at night and walks in on two hitmen who have just finished their work. He must be silenced. So he opens his mouth, and begins to sell himself.
+e: He lives, on one condition: he will sell for their firm, and bring in two hundred million yen in two weeks.
+w: ノルマ|销售定额。它来自俄语 норма，是从西伯利亚回来的战俘带进日语的词，指每天必须完成的劳动量。八十年后，还挂在推销员的嘴边。|A sales quota. It is the Russian norma, brought into Japanese by prisoners home from Siberia, for whom it meant the day’s labour. Eighty years on it is still on every salesman’s lips.
+p: 府中|139.48|35.672|book|東京都|原作 · 一桩业务牵涉的土地|Novel · the land in one of the deals
+b: 福岡県|豊前|131.13|33.61
+l: 1993–
+a: 生于福冈县丰前，附近没有书店，中学时在手机网站上写小说。长崎大学毕业。
+a: 2018 年在电击小说大奖出道，写轻小说和漫画原作，然后转来写推理。
+A: Born in Buzen, Fukuoka, in a place without a bookshop, he wrote on a mobile-phone fiction site as a schoolboy. He studied at Nagasaki University.
+A: He began in 2018 with the Dengeki Novel Prize, writing light novels and manga stories, before he turned to mysteries.
+-: 2018|マッド・バレット・アンダーグラウンド|电击小说大奖选考委员奖励奖，次年出道。|A judges’ award in the Dengeki Novel Prize leads to his debut.
++: 2026|本屋大奖第六名|Sixth in the Booksellers’ Award
+s: 2026.6.15|マガジンポケット|殺し屋の営業術|漫画，作画藤，在讲谈社的网站连载。|A manga version, drawn by Fuji, begins on Kodansha’s site.
+@72
+b: 東京都|東京|139.75|35.69
+l: 1993–
+z: 东京永福町，一个女高中生在家中被枪杀，手里握着一枚奖章。那是自卫队员参加联合国维和行动后得到的纪念章。
+z: 当天送披萨到她家的本庄惠梨香，正是退役的自卫队员。同一片战地上还有过另一个人，如今靠贩药过活。
+e: In Eifukuchō, Tokyo, a schoolgirl is shot dead at home, a medal in her hand. It is the kind given to members of the Self-Defense Forces who have served in UN peacekeeping.
+e: Erika Honjō, who delivered a pizza there that day, is a former soldier. Another who had served in the same place now lives by selling drugs.
+w: PKO|联合国维持和平行动。1992 年立法之后，自卫队去过柬埔寨、东帝汶、南苏丹等地。能不能开枪，什么时候能开枪，每一次出发前都要争论。|UN peacekeeping operations. Since the law of 1992 the Self-Defense Forces have gone to Cambodia, East Timor, South Sudan and elsewhere. Whether they may fire, and when, is argued over before every departure.
+p: 永福町|139.643|35.676|book|東京都|原作 · 案发的公寓|Novel · the flat where it happens
+p: 東キアノス共和国|30.0|5.0|fict|海外|原作 · 虚构的非洲国家，位置仅示意|Novel · an invented African country, position only a guess
+a: 生于东京，东京工业大学研究生院毕业，公司职员。
+a: 应征九年，第三次入围时获奖。投稿时的书名是《天使的负托》，出版时改成了现在的名字。
+A: Born in Tokyo, a graduate of the Tokyo Institute of Technology’s graduate school, and employed by a company.
+A: Minowa had been entering for nine years, and won at the third time on the shortlist. The manuscript was called The Angel’s Charge.

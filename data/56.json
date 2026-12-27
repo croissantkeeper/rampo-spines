@@ -1,0 +1,147 @@
+{
+ "case": {
+  "zh": [
+   "小学毕业前，四个孩子把一把手枪放进时间胶囊，埋在校园里，也埋掉了一件谁都不愿想起的事。",
+   "二十三年后，镇上发生枪击案，用的就是那把枪。能把它挖出来的，只有他们四个人。"
+  ],
+  "en": [
+   "Before leaving primary school four children put a pistol in a time capsule and buried it, and with it something that none of them wants to remember.",
+   "Twenty-three years later a man is shot, with that pistol. Only the four of them could have dug it up."
+  ]
+ },
+ "path": [
+  {
+   "y": 2006,
+   "ja": "ライダーズ・ハイ",
+   "zh": "第 52 回入围，落选。",
+   "en": "Shortlisted for the 52nd prize, and loses."
+  },
+  {
+   "y": 2007,
+   "ja": "聖クレーマーの憂鬱",
+   "zh": "第 53 回入围，落选。",
+   "en": "Shortlisted for the 53rd prize, and loses."
+  },
+  {
+   "y": 2008,
+   "ja": "ハーネス",
+   "zh": "第 54 回入围，落选。",
+   "en": "Shortlisted for the 54th prize, and loses."
+  },
+  {
+   "y": 2010,
+   "ja": "再会",
+   "win": true,
+   "zh": "第 56 回，获奖。",
+   "en": "The 56th prize."
+  }
+ ],
+ "year": [
+  {
+   "d": "4.27",
+   "ja": "公訴時効の廃止",
+   "zh": "杀人罪的公诉时效被废除，当天施行。一部写二十三年前旧案的小说，在两周多之后获奖。",
+   "en": "The time limit on prosecuting murder is abolished, effective that day. Some two weeks later a novel about a case twenty-three years old wins this prize."
+  },
+  {
+   "d": "5.14",
+   "ja": "選考会",
+   "zh": "从 387 篇应征作品中，评委从 5 部入围作品里选出一部。",
+   "en": "From 387 entries and a shortlist of five, the judges choose one."
+  },
+  {
+   "d": "6.13",
+   "ja": "はやぶさ帰還",
+   "zh": "小行星探测器隼鸟号返回地球。",
+   "en": "The asteroid probe Hayabusa returns to Earth."
+  }
+ ],
+ "word": {
+  "ja": "タイムカプセル",
+  "zh": "1970 年大阪世博会上，松下电器与每日新闻社把一只时间胶囊埋在大阪城公园，约定五千年后打开。之后，全国的小学都学着在毕业时埋一只。",
+  "en": "At Expo ’70 in Osaka, Matsushita Electric and the Mainichi newspaper buried a time capsule in the castle park, to be opened in five thousand years. Primary schools all over the country then took to burying one at graduation."
+ },
+ "screen": [
+  {
+   "date": "2012.12.8",
+   "net": "フジテレビ",
+   "ja": "再会",
+   "zh": "“土曜 Premium”，江口洋介主演。",
+   "en": "Saturday Premium, starring Yōsuke Eguchi."
+  },
+  {
+   "date": "2026.1.13",
+   "net": "テレビ朝日",
+   "ja": "再会～Silent Truth～",
+   "zh": "连续剧，竹内凉真主演。",
+   "en": "A serial starring Ryōma Takeuchi."
+  }
+ ],
+ "places": [
+  {
+   "ja": "三つ葉市",
+   "x": 139.33,
+   "y": 35.4,
+   "k": "fict",
+   "pref": "神奈川県",
+   "zh": "原作 · 虚构的城市，位置仅示意",
+   "en": "Novel · an invented town, position only a guess"
+  }
+ ],
+ "author": {
+  "life": "1975–",
+  "zh": [
+   "生于静冈县富士宫，武藏大学毕业。回家乡当市政府职员，连续八年投稿，第四次入围时获奖。",
+   "《鲁邦的女儿》后来成了热门电视剧。2023 年起，他坐到了评委席上。"
+  ],
+  "en": [
+   "Born in Fujinomiya, Shizuoka, and educated at Musashi University. Back home he worked for the city, entered eight years running, and won at his fourth time on the shortlist.",
+   "His Daughter of Lupin became a hit on television. Since 2023 he has been one of the judges."
+  ],
+  "after": []
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20561",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『再会』",
+   "o": "BOOK☆WALKER",
+   "u": "https://bookwalker.jp/de6574d890-0546-4cb3-abec-dae9b9425327/",
+   "zh": "日文原著，可试读电子版。",
+   "en": "The Japanese original as an e-book, with a sample."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第56回",
+   "http://www.mystery.or.jp/prize/detail/20561"
+  ],
+  [
+   "BOOK☆WALKER：再会",
+   "https://bookwalker.jp/de6574d890-0546-4cb3-abec-dae9b9425327/"
+  ],
+  [
+   "日文维基百科：再会",
+   "https://ja.wikipedia.org/wiki/再会"
+  ],
+  [
+   "日文维基百科：横関大",
+   "https://ja.wikipedia.org/wiki/横関大"
+  ],
+  [
+   "日文维基百科：2010年の日本",
+   "https://ja.wikipedia.org/wiki/2010年の日本"
+  ]
+ ],
+ "born": {
+  "pref": "静岡県",
+  "ja": "富士宮",
+  "x": 138.62,
+  "y": 35.22
+ }
+}

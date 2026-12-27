@@ -1,0 +1,122 @@
+{
+ "case": {
+  "zh": [
+   "前刑警藤卷出了车祸，检查时才知道自己有轻度认知障碍，早晚会忘记一切。这时，女儿来找他帮忙。",
+   "有个老人被人丢在养老院门口，说不出自己是谁，大家叫他“门前先生”。一个正在失去记忆的人，去找另一个人失去的过去。"
+  ],
+  "en": [
+   "After a road accident the former detective Fujimaki learns that he has mild cognitive impairment, and may one day forget everything. Then his daughter comes to him for help.",
+   "An old man was left at the gate of a care home and cannot say who he is. They call him Mr Monzen, “before the gate”. One man who is losing his memory goes to look for another man’s past."
+  ]
+ },
+ "path": [
+  {
+   "y": 1999,
+   "ja": "芳年冥府彷徨",
+   "zh": "以岛村匠之名获松本清张奖。",
+   "en": "Wins the Matsumoto Seichō Prize as Shō Shimamura."
+  },
+  {
+   "y": 2019,
+   "ja": "シャドウワーク",
+   "zh": "第 65 回入围，落选。",
+   "en": "Shortlisted for the 65th prize, and loses."
+  },
+  {
+   "y": 2020,
+   "ja": "わたしが消える",
+   "win": true,
+   "zh": "第 66 回，获奖。",
+   "en": "The 66th prize."
+  }
+ ],
+ "year": [
+  {
+   "d": "3.24",
+   "ja": "東京五輪 延期",
+   "zh": "东京奥运会决定延期一年。",
+   "en": "The Tokyo Olympics are put off by a year."
+  },
+  {
+   "d": "4.7",
+   "ja": "緊急事態宣言",
+   "zh": "因新冠疫情，七个都府县发布紧急事态宣言。",
+   "en": "A state of emergency is declared in seven prefectures over Covid-19."
+  },
+  {
+   "d": "6.8",
+   "ja": "選考会",
+   "zh": "从 387 篇应征作品中，评委从 4 部入围作品里选出一部。",
+   "en": "From 387 entries and a shortlist of four, the judges choose one."
+  }
+ ],
+ "word": {
+  "ja": "軽度認知障害",
+  "zh": "英文缩写 MCI，介于正常衰老与认知症之间。日本每年有一万多名认知症患者走失报案，也有人被找到时，已经说不出名字。",
+  "en": "MCI, the stage between ordinary ageing and dementia. In Japan more than ten thousand people with dementia are reported missing every year, and some, when found, can no longer give their names."
+ },
+ "screen": [],
+ "places": [
+  {
+   "ja": "府中",
+   "x": 139.48,
+   "y": 35.67,
+   "k": "book",
+   "pref": "東京都",
+   "zh": "原作 · 据读者记录，故事在这一带展开",
+   "en": "Novel · according to readers, the story is set around here"
+  }
+ ],
+ "author": {
+  "life": "1961–",
+  "zh": [
+   "生于横滨，当过教师和编辑。1999 年以岛村匠之名获松本清张奖出道，后来写不下去，停了很久。",
+   "五十九岁换了名字再出发。落选的那一部《影子工作》，两年后也得以出版。"
+  ],
+  "en": [
+   "Born in Yokohama, Sano was a teacher and an editor, first appeared in 1999 as Shō Shimamura, winner of the Matsumoto Seichō Prize, and then for a long time could not write.",
+   "At fifty-nine came a new start under a new name. Shadow Work, the novel that had lost, was published later as well."
+  ],
+  "after": []
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20661",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『わたしが消える』",
+   "o": "BOOK☆WALKER",
+   "u": "https://bookwalker.jp/ded851d633-fd4e-43b4-9aeb-8b62e9362825/",
+   "zh": "日文原著，可试读电子版。",
+   "en": "The Japanese original as an e-book, with a sample."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第66回",
+   "http://www.mystery.or.jp/prize/detail/20661"
+  ],
+  [
+   "BOOK☆WALKER：わたしが消える",
+   "https://bookwalker.jp/ded851d633-fd4e-43b4-9aeb-8b62e9362825/"
+  ],
+  [
+   "日文维基百科：佐野広実",
+   "https://ja.wikipedia.org/wiki/佐野広実"
+  ],
+  [
+   "日文维基百科：2020年の日本",
+   "https://ja.wikipedia.org/wiki/2020年の日本"
+  ]
+ ],
+ "born": {
+  "pref": "神奈川県",
+  "ja": "横浜",
+  "x": 139.64,
+  "y": 35.45
+ }
+}

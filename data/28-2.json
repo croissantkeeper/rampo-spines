@@ -1,0 +1,148 @@
+{
+ "case": {
+  "zh": [
+   "东北的牧场里，牧场长和赛马评论家被枪杀，纯种马母子蒙帕蕾特和帕斯特尔也中了枪。",
+   "评论家的妻子香苗对赛马一窍不通，正打算离婚。她和做赛马记者的朋友一起，从零开始弄懂这个世界。"
+  ],
+  "en": [
+   "On a stud farm in the northeast the manager and a racing critic are killed, and a thoroughbred mare and her foal, Mon Palette and Pastel, are shot as well.",
+   "Kanae, the critic’s wife, knows nothing of racing and had been thinking of divorce. With a friend who writes for a racing magazine she sets out to learn that world from the beginning."
+  ]
+ },
+ "path": [
+  {
+   "y": 1975,
+   "ja": "コンビ結成",
+   "zh": "两人搭档，开始投稿乱步奖。",
+   "en": "The two team up and begin entering for this prize."
+  },
+  {
+   "y": 1981,
+   "ja": "あした天気にしておくれ",
+   "zh": "第 27 回入围，落选。",
+   "en": "Shortlisted for the 27th prize, and loses."
+  },
+  {
+   "y": 1982,
+   "ja": "焦茶色のパステル",
+   "win": true,
+   "zh": "第 28 回，与中津文彦的《黄金流砂》同时获奖。",
+   "en": "The 28th prize, shared with Golden Quicksand by Fumihiko Nakatsu."
+  }
+ ],
+ "year": [
+  {
+   "d": "2.8",
+   "ja": "ホテルニュージャパン",
+   "zh": "东京新日本饭店大火，三十三人死亡。",
+   "en": "Fire at the Hotel New Japan in Tokyo kills thirty-three."
+  },
+  {
+   "d": "6.23",
+   "ja": "東北新幹線",
+   "zh": "东北新干线大宫至盛冈段通车。这一回的两部获奖作，故事都在东北。",
+   "en": "The Tōhoku Shinkansen opens from Ōmiya to Morioka. Both of this year’s winners are set in the northeast."
+  },
+  {
+   "d": "7.12",
+   "ja": "選考会",
+   "zh": "从 230 篇应征作品中，评委从 6 部入围作品里选出两部。",
+   "en": "From 230 entries and a shortlist of six, the judges choose two."
+  }
+ ],
+ "word": {
+  "ja": "ハイセイコー",
+  "zh": "1973 年从地方赛场杀进中央的赛马，带起了全民的赛马热。原先只有赌客关心的马，成了孩子也叫得出名字的明星。",
+  "en": "The horse that came up from the provincial tracks in 1973 and set off a national craze. Racehorses, once the gamblers’ affair, became stars whom children knew by name."
+ },
+ "screen": [
+  {
+   "date": "1985.12.21",
+   "net": "テレビ朝日",
+   "ja": "血液型殺人事件",
+   "zh": "“土曜 Wide 剧场”，中野良子主演，舞台移到了那须高原。",
+   "en": "Saturday Wide Theatre, with Ryōko Nakano. It moves the setting to the Nasu highlands."
+  }
+ ],
+ "places": [
+  {
+   "ja": "幕良牧場",
+   "x": 141.0,
+   "y": 39.95,
+   "k": "fict",
+   "pref": "東北",
+   "zh": "原作 · 虚构的牧场，位置仅示意",
+   "en": "Novel · an invented stud farm, position only a guess"
+  },
+  {
+   "ja": "那須高原",
+   "x": 140.0,
+   "y": 37.12,
+   "k": "tv",
+   "pref": "栃木県",
+   "zh": "电视剧",
+   "en": "Drama"
+  }
+ ],
+ "author": {
+  "life": "1982–1989",
+  "zh": [
+   "两个人合用的笔名，取自美国喜剧《おかしな二人》（天生冤家）的谐音。德山谆一与井上泉 1975 年搭档，专为乱步奖写作，第二次入围时获奖。",
+   "七年里写了二十多部。《克莱因壶》之后拆伙，井上改名井上梦人继续写，还回来当了这个奖的评委。"
+  ],
+  "en": [
+   "One name for two people, a pun on the Japanese title of The Odd Couple. Jun’ichi Tokuyama and Izumi Inoue teamed up in 1975 to try for this very prize, and won at their second time on the shortlist.",
+   "They wrote more than twenty books in seven years and parted after The Klein Bottle. Inoue went on as Yumehito Inoue, and came back to judge this prize."
+  ],
+  "after": [
+   {
+    "y": 1986,
+    "zh": "日本推理作家协会奖",
+    "en": "Mystery Writers of Japan Award"
+   },
+   {
+    "y": 1989,
+    "zh": "吉川英治文学新人奖",
+    "en": "Yoshikawa Eiji Prize for New Writers"
+   }
+  ]
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20281",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『焦茶色のパステル』",
+   "o": "BOOK☆WALKER",
+   "u": "https://bookwalker.jp/dee22deb9f-30fb-4f22-8920-507ed0b92e0b/",
+   "zh": "日文原著，可试读电子版。",
+   "en": "The Japanese original as an e-book, with a sample."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第28回",
+   "http://www.mystery.or.jp/prize/detail/20281"
+  ],
+  [
+   "BOOK☆WALKER：焦茶色のパステル",
+   "https://bookwalker.jp/dee22deb9f-30fb-4f22-8920-507ed0b92e0b/"
+  ],
+  [
+   "日文维基百科：焦茶色のパステル",
+   "https://ja.wikipedia.org/wiki/焦茶色のパステル"
+  ],
+  [
+   "日文维基百科：岡嶋二人",
+   "https://ja.wikipedia.org/wiki/岡嶋二人"
+  ],
+  [
+   "日文维基百科：1982年の日本",
+   "https://ja.wikipedia.org/wiki/1982年の日本"
+  ]
+ ]
+}

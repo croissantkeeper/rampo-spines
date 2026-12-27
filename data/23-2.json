@@ -1,0 +1,122 @@
+{
+ "case": {
+  "zh": [
+   "三陆偏僻的海岸上，一辆车里发现了两具年轻的遗体，像是一对双胞胎。同一个警署还接到另一个学生的寻人请求。刑警高馆直觉两件事有关。",
+   "线索指向白蟹村。那里守着古老的传说和规矩，不欢迎外人。"
+  ],
+  "en": [
+   "On a remote shore of Sanriku the bodies of two students, twins by the look of them, are found in a car. The same police station has been asked to look for another student, and Detective Takadate feels that the two are linked.",
+   "The trail leads to Shirakani, a village that keeps old legends and old rules and has no welcome for strangers."
+  ]
+ },
+ "path": [
+  {
+   "y": 1966,
+   "ja": "媼繁盛記",
+   "zh": "获小说现代新人奖，出道。",
+   "en": "Wins the Shōsetsu Gendai new writers’ prize, her debut."
+  },
+  {
+   "y": 1971,
+   "ja": "藤大夫谷の毒",
+   "zh": "第 17 回入围，落选。",
+   "en": "Shortlisted for the 17th prize, and loses."
+  },
+  {
+   "y": 1977,
+   "ja": "時をきざむ潮",
+   "win": true,
+   "zh": "第 23 回，与梶龙雄的《透明的季节》同时获奖。",
+   "en": "The 23rd prize, shared with The Transparent Season by Tatsuo Kaji."
+  }
+ ],
+ "year": [
+  {
+   "d": "6.27",
+   "ja": "選考会",
+   "zh": "从 168 篇应征作品中，评委从 5 部入围作品里选出两部。",
+   "en": "From 168 entries and a shortlist of five, the judges choose two."
+  },
+  {
+   "d": "9.3",
+   "ja": "王貞治 756号",
+   "zh": "王贞治击出第 756 支本垒打，超过汉克·阿伦的纪录。",
+   "en": "Sadaharu Oh hits his 756th home run, passing Hank Aaron."
+  },
+  {
+   "d": "9.28",
+   "ja": "ダッカ日航機事件",
+   "zh": "日本赤军劫持日航客机，迫降达卡，政府以放人和付赎金换回人质。",
+   "en": "The Japanese Red Army hijacks a JAL airliner to Dhaka. The government frees prisoners and pays to save the hostages."
+  }
+ ],
+ "word": {
+  "ja": "陸の孤島",
+  "zh": "“陆上的孤岛”。三陆海岸山崖直落到海，铁路长年不通，一些村子只能靠船来往。纵贯海岸的三陆铁道，1984 年才全线开通。",
+  "en": "“An island on land.” On the Sanriku coast cliffs fall straight to the sea, and for years some villages could be reached only by boat. The Sanriku Railway did not open until 1984."
+ },
+ "screen": [],
+ "places": [
+  {
+   "ja": "白蟹村",
+   "x": 141.95,
+   "y": 39.75,
+   "k": "fict",
+   "pref": "岩手県",
+   "zh": "原作 · 虚构的村子，位置仅示意",
+   "en": "Novel · an invented village, position only a guess"
+  }
+ ],
+ "author": {
+  "life": "1923–",
+  "zh": [
+   "生于东京，日本大学国文科毕业。1966 年与五木宽之同时获小说现代新人奖。1971 年第一次入围乱步奖，因为题材触及部落问题而落选，后来改名《地图上没有的山谷》出版。",
+   "她反复写东北深处不服从中央的村落，也主张《源氏物语》出自多人之手。晚年在欧洲旅居时失去音讯。"
+  ],
+  "en": [
+   "Born in Tokyo, she studied Japanese literature at Nihon University. In 1966 she shared the Shōsetsu Gendai prize with Hiroyuki Itsuki. Her first shortlisted novel, in 1971, touched on discrimination against outcaste communities and was passed over. It appeared later under another title.",
+   "Again and again she wrote of villages deep in the northeast that never bowed to the centre. She also argued that The Tale of Genji had several authors."
+  ],
+  "after": []
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20231",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『時をきざむ潮』",
+   "o": "BOOK☆WALKER",
+   "u": "https://bookwalker.jp/defe2e1fe5-32d5-444a-a199-fa2d45eb923d/",
+   "zh": "日文原著，可试读电子版。",
+   "en": "The Japanese original as an e-book, with a sample."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第23回",
+   "http://www.mystery.or.jp/prize/detail/20231"
+  ],
+  [
+   "BOOK☆WALKER：時をきざむ潮",
+   "https://bookwalker.jp/defe2e1fe5-32d5-444a-a199-fa2d45eb923d/"
+  ],
+  [
+   "日文维基百科：藤本泉",
+   "https://ja.wikipedia.org/wiki/藤本泉"
+  ],
+  [
+   "日文维基百科：1977年の日本",
+   "https://ja.wikipedia.org/wiki/1977年の日本"
+  ]
+ ],
+ "born": {
+  "pref": "東京都",
+  "ja": "東京",
+  "x": 139.75,
+  "y": 35.69
+ }
+}

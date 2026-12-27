@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>江户川乱步奖</title>
+<meta name="description" content="江户川乱步奖 1955 年至今的全部获奖作：故事、作者、地图与那一年的日本。All winners of the Edogawa Rampo Prize since 1955, with their authors, places and times.">
+<style>
+/*FONT*/
+:root{--ash:#c9cbc7;--ash2:#bcbfbb;--ink:#1b1e1f;--soft:#4a4f50;--kura:#121516;--kura2:#1b1f20;--mist:#aeb3b0;--sabi:#2f5b5c;--sabi-l:#86aeab;--line:rgba(27,30,31,.28)}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:Kura,"Noto Serif SC","Songti SC",serif;font-weight:400;background:var(--kura);color:var(--mist);line-height:1.85;font-size:16px}
+body.open{background:var(--ash);color:var(--ink)}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--sabi-l);outline-offset:3px}
+.open :focus-visible{outline-color:var(--sabi)}
+[lang=ja]{font-family:"Yu Mincho","Hiragino Mincho ProN",Kura,"Noto Serif JP",serif}
+html[lang=en] body{font-family:Georgia,Kura,serif;font-variant-numeric:lining-nums}
+.tr{font-size:14px;color:var(--soft);margin-left:.6em;white-space:nowrap}
+.v{writing-mode:vertical-rl;text-orientation:mixed}
+.tcy{text-combine-upright:all}
+.top{display:flex;justify-content:space-between;align-items:center;padding:22px clamp(20px,4vw,56px);font-size:14px}
+.top button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:6px 10px;margin-right:-10px}
+.top a{padding:6px 0}
+/* 藏 */
+.intro{display:grid;grid-template-columns:auto auto minmax(0,1fr);gap:clamp(28px,4.4vw,72px);align-items:end;padding:clamp(20px,5vh,64px) clamp(20px,4vw,56px) clamp(36px,7vh,80px);justify-content:start}
+.intro h1{font-size:clamp(40px,5.6vw,70px);font-weight:300;letter-spacing:.16em;line-height:1.1;color:#d9dcd8;height:7.2em;white-space:nowrap}
+.intro blockquote p:first-child{font-size:clamp(24px,2.3vw,32px);font-weight:300;line-height:1.9;color:#d9dcd8;letter-spacing:.06em}
+html[lang=en] .intro blockquote p:first-child{letter-spacing:0;line-height:1.55}
+.intro blockquote [lang=ja]{font-size:15px;color:#939997;margin-top:1.2em}.intro footer[lang=ja]{margin-top:.2em}
+html[lang=zh-CN] .intro blockquote{writing-mode:vertical-rl;white-space:nowrap}html[lang=zh-CN] .intro blockquote [lang=ja]{margin:0 1.6em 0 0;letter-spacing:.12em}html[lang=zh-CN] .intro footer[lang=ja]{margin-right:.5em;text-align:end}
+.wall{position:relative;padding:0 clamp(14px,3.4vw,48px) 150px;display:flex;flex-wrap:wrap;row-gap:34px;--x:50%;--y:20%}
+@media(hover:hover){.wall:after{content:"";position:absolute;inset:-40px 0 0;pointer-events:none;background:radial-gradient(circle 380px at var(--x) var(--y),transparent 25%,rgba(15,18,19,.24) 100%)}}
+.b{position:relative;width:38px;height:392px;border-bottom:3px solid #2b3031;display:flex;align-items:flex-end}
+.b a,.b div{display:flex;flex-direction:column;align-items:center;justify-content:space-between;width:36px;height:var(--h);padding:11px 0 14px;transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.b a:hover,.b a:focus-visible,.b a.on{transform:translateY(-12px)}
+.b small{font-size:12px;line-height:1;opacity:.9}
+.b .t{flex:1;padding:12px 0;font-size:17px;line-height:1.1;letter-spacing:.07em;white-space:nowrap}
+.b .long{font-size:14.500px;letter-spacing:.01em}
+.b .w{font-size:12px;line-height:1.1;letter-spacing:.08em;white-space:nowrap}
+.e0{background:#282d2e;color:#d0d4d1}.e1{background:#3a4041;color:#d5d8d5}.e2{background:#a0a5a1;color:#141718}.e3{background:#c9cbc6;color:#141718}
+.b .cut{position:absolute;left:0;bottom:0;width:7px;height:2px;background:var(--kura)}
+.none div{width:36px;height:360px;color:#8f9694;justify-content:flex-start;gap:14px}
+.none .t{font-size:13px;flex:none}
+.cap{position:fixed;left:0;right:0;bottom:0;background:var(--kura2);border-top:1px solid #30363750;padding:14px clamp(20px,4vw,56px);display:flex;gap:6px 34px;align-items:baseline;flex-wrap:wrap;min-height:78px;font-size:14px;color:#a9aeab}
+.cap b{font-weight:400;font-size:20px;color:#dfe2de}
+.cap s{text-decoration-thickness:1px}
+@media(hover:none){.cap{display:none}.wall{padding-bottom:60px}}
+.top nav{display:flex;align-items:center;gap:clamp(14px,2.4vw,34px)}
+.top{position:relative;z-index:1}
+.gate{display:block;position:relative;justify-self:end;margin:-60px 0 -68px;color:#59615f}
+.gate svg{display:block;height:clamp(480px,max(79vh,40vw),860px);max-width:100%;transition:color .4s}.gate:hover svg,.gate:focus-visible svg{color:#a3aaa7}
+.gate .m{fill:#86aeab;opacity:.62;transition:opacity .25s}.gate .f{fill:none;stroke:#86aeab;stroke-width:.9;opacity:.75}
+.gate .lit{opacity:1;fill:#e6e9e5;stroke:#e6e9e5;stroke-width:3.4;stroke-linejoin:round}
+.gate span{position:absolute;right:0;bottom:17%;text-align:right;color:var(--mist);font-size:14px;line-height:1.7}
+.gate b{display:block;font-weight:300;font-size:22px;color:#d9dcd8;margin-bottom:4px}.gate u{text-decoration:none;border-bottom:1px solid var(--sabi-l);padding-bottom:2px}
+/* 图 */
+.atlas{padding:0 clamp(20px,4vw,56px) 110px}
+.atlas h1{font-weight:300;font-size:clamp(28px,3.6vw,44px);letter-spacing:.08em;color:#d9dcd8;line-height:1.35}
+html[lang=en] .atlas h1{letter-spacing:0}
+.atlas h1+p{max-width:36em;margin-top:12px}
+.tools{display:flex;flex-wrap:wrap;gap:14px 30px;align-items:center;margin:30px 0 8px}
+.tools button,.pf button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:8px 0;border-bottom:1px solid transparent}
+.tools button[aria-pressed=true]{color:#e2e5e1;border-color:var(--sabi-l)}
+.tools input{font:inherit;color:#e2e5e1;background:var(--kura2);border:0;border-bottom:1px solid #59605f;padding:9px 12px;width:min(100%,19em)}
+.tools input::placeholder{color:#8f9694}
+.field{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:start}
+.sheet{position:sticky;top:10px}.sheet>svg{width:100%;height:auto;max-height:calc(100vh - 96px);display:block;color:#6d7573}
+.sheet g[data-p]{cursor:pointer}.sheet g rect{fill:var(--sabi);transition:fill .2s}.sheet g text{fill:#eef0ed;font-size:8px;text-anchor:middle}
+.sheet svg:has(.on) g:not(.on):not(:hover) rect{fill:#1c2a2b}.sheet svg:has(.on) g:not(.on):not(:hover) text{fill:#8b9693}
+.sheet g:hover rect,.sheet g.on rect{fill:#d9dcd8}.sheet g:hover text,.sheet g.on text{fill:#141718}.sheet g:focus-visible{outline:1.5px solid var(--sabi-l)}
+.pf{display:flex;flex-wrap:wrap;gap:0 18px;font-size:14px;margin-bottom:22px}.pf button[aria-pressed=true]{color:#e2e5e1;border-color:var(--sabi-l)}
+.found h2{font-weight:400;font-size:18px;color:#d9dcd8;margin:26px 0 4px}.found h2:first-child{margin-top:0}
+.found ul{list-style:none;padding:0}.found li a{display:grid;grid-template-columns:3.1em minmax(0,1fr);gap:0 12px;padding:11px 0;border-bottom:1px solid #2b3132}
+.found li a:hover b{color:#fff}.found b{font-weight:400;font-size:18px;color:#d9dcd8;line-height:1.5}.found small{display:block;font-size:14px;color:#a0a7a4;line-height:1.6}
+/* 册 */
+main.book{max-width:1180px;margin:0 auto;padding:0 clamp(20px,4vw,56px) 110px}
+.head{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:40px;min-height:min(78vh,700px);padding:clamp(10px,4vh,50px) 0 60px}
+.head .l{align-self:end;max-width:29em}
+.head h1{font-weight:400;font-size:clamp(28px,3.4vw,42px);line-height:1.35}
+.head h1+p{font-size:19px;color:var(--soft)}
+.head dl{display:grid;grid-template-columns:auto 1fr;gap:4px 22px;margin-top:30px;font-size:15px}
+.head dt{color:var(--soft)}
+.big{display:flex;flex-direction:row-reverse;gap:clamp(16px,2.4vw,34px)}
+.big .ja{font-size:clamp(54px,9.2vw,112px);font-weight:300;line-height:1.08;letter-spacing:.1em;max-height:9em}
+.big .ja{text-wrap:balance}.big .ja.long{font-size:clamp(30px,4.6vw,52px);max-height:10.2em}
+.big .old{font-size:clamp(17px,1.9vw,23px);letter-spacing:.2em;color:var(--soft);margin-top:auto;text-decoration:line-through;text-decoration-thickness:1px;text-decoration-color:var(--sabi)}
+.big .by{font-size:clamp(16px,1.700vw,20px);letter-spacing:.28em;margin-top:auto}
+section{display:grid;grid-template-columns:200px minmax(0,36em);gap:18px 60px;padding:52px 0;border-top:1px solid var(--line)}
+section h2{font-weight:400;font-size:21px;line-height:1.5}
+section h2 span{display:block;font-size:14px;color:var(--soft)}
+section p+p{margin-top:.9em}
+.wide{grid-template-columns:200px minmax(0,1fr)}
+.path{list-style:none;padding:0;display:grid;grid-template-columns:repeat(var(--n),1fr);position:relative}
+.scr+.scr{margin-top:1.7em}
+.path:before{content:"";position:absolute;left:0;right:0;top:9px;border-top:1px solid var(--ink)}
+.path li{padding:30px 16px 0 0;position:relative;font-size:14.500px;line-height:1.7}
+.path li:before{content:"";position:absolute;left:0;top:2px;height:15px;border-left:1px solid var(--ink)}
+.path li.win:before{border-left:5px solid var(--sabi);top:-6px;height:31px}
+.path b{display:block;font-weight:400;font-size:18px;line-height:1.5}
+.nil{width:30px;height:30px;display:block}.nil path{stroke:var(--ink);stroke-width:1;fill:none}dd .nil,.map .nil{width:18px;height:18px;display:inline-block;vertical-align:-3px}.map .nil path,dd .nil path{stroke-width:1.6}
+.yr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px}
+.yr time{display:block;font-size:34px;font-weight:300;line-height:1.2}
+.yr b,.word b{display:block;font-weight:400;font-size:19px;margin:4px 0 6px}
+.yr p{font-size:15px}
+.word{margin-top:40px;padding:24px 28px;background:var(--ash2);max-width:44em}
+.map{display:grid;grid-template-columns:minmax(0,400px) 1fr;gap:40px;align-items:center}
+.map svg{width:100%;height:auto;display:block}
+.map ul{list-style:none;padding:0}.map li{display:flex;gap:14px;align-items:baseline;padding:7px 0}
+.map i.fict{border:1px dashed var(--sabi);border-radius:50%;width:12px;height:12px}.map i.born{border-radius:50%}.map i.none{border:0}
+.map i{flex:none;width:10px;height:10px;border:1px solid var(--ink);transform:translateY(1px)}.map i.book{background:var(--sabi);border-color:var(--sabi)}
+.map em{font-style:normal;font-size:13px;border:1px solid var(--sabi);color:var(--sabi);padding:0 6px;margin-left:8px;white-space:nowrap}
+.near{list-style:none;padding:0}.near li+li{margin-top:1.1em}.near a{border-bottom:1px solid var(--sabi)}.near a:hover{color:var(--sabi)}.near .j{display:flex;flex-wrap:wrap;gap:2px 22px;margin-top:4px}.near .j small{color:var(--soft);font-size:14px;margin-left:5px}
+.map small,.src{font-size:14px;color:var(--soft)}
+.org{list-style:none;padding:0}.org li+li{margin-top:26px}
+.org a{font-size:20px;border-bottom:1px solid var(--sabi);line-height:1.6}
+.org a:hover,.src a:hover{color:var(--sabi)}
+.src a{border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.cands{list-style:none;padding:0}.cands li{padding:5px 0;display:flex;gap:18px;justify-content:space-between;border-bottom:1px solid var(--line)}
+.ln{border-bottom:1px solid var(--sabi)}.ln:hover{color:var(--sabi)}.after{margin-top:22px;grid-column:2}
+.how{list-style:none;padding:0}.how li{display:grid;grid-template-columns:96px minmax(0,1fr);gap:22px;align-items:center;padding:12px 0}.how svg{justify-self:center}
+.sps{display:flex;gap:2px;align-items:flex-end;justify-content:center}.sp{position:relative;width:18px;height:60px}.sp.e3{outline:1px solid var(--line);outline-offset:-1px}.sp i{position:absolute;left:0;width:6px;height:2px;background:var(--ash)}
+.turn{display:flex;justify-content:space-between;gap:20px;padding-top:40px;border-top:1px solid var(--line)}
+@media(max-width:980px){.intro{grid-template-columns:auto minmax(0,1fr)}.gate{grid-column:1/-1;margin:0;justify-self:center}}
+@media(max-width:820px){
+ .intro{grid-template-columns:minmax(0,1fr);gap:34px}html[lang=zh-CN] .intro blockquote{writing-mode:horizontal-tb}html[lang=zh-CN] .intro blockquote [lang=ja]{margin:1em 0 0}html[lang=zh-CN] .intro footer[lang=ja]{margin:.2em 0 0;text-align:start}.gate{grid-column:auto;justify-self:stretch}.gate svg{width:100%;height:auto}.gate span{bottom:6%}.intro h1{height:auto;writing-mode:horizontal-tb;font-size:38px}
+ .b{height:352px;width:34.500px}.b a,.b div{width:33px}.b a{height:calc(var(--h) - 48px)}.b .t{font-size:15px}.b .long{font-size:12px}.b .w{font-size:12px}.none div{height:300px}
+ .wall{justify-content:center}
+ .head{min-height:0;grid-template-columns:1fr;gap:34px}.big{order:-1;justify-self:end;min-height:440px}
+ section,.wide{grid-template-columns:minmax(0,1fr);padding:38px 0}
+ .path{grid-template-columns:minmax(0,1fr)}.path:before{left:0;right:auto;top:0;bottom:0;border-top:0;border-left:1px solid var(--ink)}
+ .path li{padding:0 0 22px 24px;grid-column:1!important}.path li:before{left:0;top:13px;width:14px;height:0;border-left:0;border-top:1px solid var(--ink)}
+ .path li.win:before{border-left:0;border-top:5px solid var(--sabi);width:18px;height:0;top:10px}.path li.win:last-child{padding-bottom:0}
+ .field{grid-template-columns:minmax(0,1fr)}.sheet{position:static}
+ .after{grid-column:1}
+ .yr,.map{grid-template-columns:minmax(0,1fr)}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script>
+const A=/*AWARDS*/,FULL=/*FULL*/,ED=/*EDITIONS*/,NOTES=/*NOTES*/,JAPAN="/*JAPAN*/";
+const root=document.getElementById('app'),esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let lang='zh';try{lang=new URLSearchParams(location.search).get('lang')||localStorage.kuraLang||'zh'}catch{}
+if(lang!=='en')lang='zh';
+const L=(zh,en)=>lang==='en'?en:zh,P=o=>o[lang];
+const all=A.flatMap(e=>e.w.map((w,i)=>({e,w,id:e.w.length>1?e.n+'-'+(i+1):''+e.n})));
+// 竖排里的短数字并成一格
+const up=s=>esc(s).replace(/(^|[^\dA-Za-z])(\d{1,2})(?![\dA-Za-z])/g,'$1<span class="tcy">$2</span>');
+const nth=n=>L('第 '+n+' 回',n+([,'st','nd','rd'][n%100>10&&n%100<14?0:n%10]||'th'));
+const era=y=>y<1970?0:y<1990?1:y<2010?2:3;
+const tag=w=>lang!=='en'&&w.pub?'':`<span class="tr">${L('暂译','our translation')}</span>`;
+const name=w=>L(w.zh,w.en),book=w=>L('《'+w.zh+'》',w.en),by=w=>L(w.az,w.ae);
+const mini=()=>`<svg viewBox="${VB}" aria-hidden="true"><path d="${JAPAN}" fill="none" stroke="currentColor" stroke-width=".75" stroke-linejoin="round"/>${all.flatMap(x=>FULL[x.id].places.filter(p=>p.k!=='tv'&&p.k!=='none'&&!abroad(p)).map(p=>{const[a,b]=spot2(p);return`<rect class="${p.k==='fict'?'f':'m'}" data-at="${x.id}" x="${a-1.9}" y="${b-1.9}" width="3.8" height="3.8"/>`})).join('')}</svg>`;
+const bar=at=>`<header class="top">${at==='wall'?'<span></span>':at==='map'||at==='about'||!mapped?`<a href="#">${L('回到书库','Back to the storehouse')}</a>`:`<a href="${mapped}">${L('回到地图','Back to the map')}</a>`}<nav>${at==='wall'||at==='map'?'':mapped?`<a href="#">${L('书库','Storehouse')}</a>`:`<a href="#map">${L('地图','Map')}</a>`}${at==='about'?'':`<a href="#about">${L('来由','About')}</a>`}<button id="lang">${L('English','中文')}</button></nav></header>`;
+function wall(){
+ root.innerHTML=bar('wall')+`<div class="intro"><h1 class="v" lang="ja">江戸川乱歩賞</h1><div><blockquote><p>${L('现世是梦，<br>夜里的梦才是真。','The waking world is a dream.<br>The dream at night is true.')}</p><p lang="ja">うつし世はゆめ　よるの夢こそまこと</p><footer lang="ja">江戸川乱歩</footer></blockquote></div>
+ <a class="gate" href="#map">${mini()}<span><b>${L('故事落在哪里','Where the stories fell')}</b><u>${L('按地图找作品','Find a book by map')}</u></span></a></div>
+ <div class="wall">${A.map(e=>e.w.length?all.filter(x=>x.e===e).map(({w,id},i)=>{const h=344+(e.n*37+i*17)%44;
+ return `<div class="b"><a class="e${era(e.y)}" href="#${id}" data-id="${id}" style="--h:${h}px" aria-label="${esc(nth(e.n)+' '+e.y+' '+name(w)+' '+by(w))}"><small>${e.n}</small><span class="v t${w.ja.length>12?' long':''}" lang="ja">${up(w.ja)}</span><span class="v w" lang="ja">${esc(w.aj)}</span>${(w.tries||[]).map((_,k)=>`<i class="cut" style="bottom:${12+k*7}px"></i>`).join('')}</a></div>`}).join(''):
+ `<div class="b none"><div><small>${e.n}</small><span class="v t" lang="ja">受賞作なし</span></div></div>`).join('')}</div><div class="cap" aria-hidden="true"></div>`;
+ const W=root.querySelector('.wall'),cap=root.querySelector('.cap');
+ const tell=id=>{const x=all.find(x=>x.id===id);if(!x)return;const{e,w}=x;W.querySelectorAll('.on').forEach(a=>a.classList.remove('on'));W.querySelector(`[data-id="${id}"]`).classList.add('on');root.querySelectorAll('.gate [data-at]').forEach(m=>{const on=m.dataset.at===id;m.classList.toggle('lit',on);if(on)m.parentNode.append(m)});
+ cap.innerHTML=`<span>${nth(e.n)}${L('，'+e.y+' 年',', '+e.y)}</span><b>${esc(name(w))}</b><span>${esc(by(w))}</span>${w.old?`<span>${L('原题','Submitted as')} <s lang="ja">${esc(w.old)}</s></span>`:''}${w.tries?`<span>${L('此前入围','Shortlisted before')} ${w.tries.map(t=>A[t.n-1].y).join(L('、',', '))}</span>`:''}`};
+ W.onpointermove=ev=>{const r=W.getBoundingClientRect();W.style.setProperty('--x',ev.clientX-r.left+'px');W.style.setProperty('--y',ev.clientY-r.top+40+'px')};
+ W.onpointerover=W.onfocusin=ev=>{const a=ev.target.closest('[data-id]');if(a)tell(a.dataset.id)};W.addEventListener('focusin',W.onfocusin);
+ tell(seen||'11');
+}
+const kan=n=>n===1?'元':(n>19?'〇一二三四五六七八九'[n/10|0]:'')+(n>9?'十':'')+(n%10?'〇一二三四五六七八九'[n%10]:'');
+const nengo=y=>y<1989?'昭和'+kan(y-1925)+'年':y<2019?'平成'+kan(y-1988)+'年':'令和'+kan(y-2018)+'年';
+// 没有内容的一栏只画一道斜杠；读屏软件仍能读到
+const nil=()=>`<svg class="nil" viewBox="0 0 30 30" role="img" aria-label="${L('无','None')}"><path d="M3 27L27 3"/></svg>`;
+const h2=(zh,en,ja)=>`<h2>${L(zh,en)}${ja?`<span lang="ja">${ja}</span>`:''}</h2>`,ps=a=>P(a).map(t=>`<p>${esc(t)}</p>`).join('');
+// 画面向西南留到八重山
+const VB='-78 0 378 446';
+const PX=x=>(x-128)*16.2,PY=y=>(46-y)*20,rad=d=>d*Math.PI/180;
+const far=(x,y)=>{const a=rad(36),b=rad(y),l=rad(x-138);return{km:Math.round(6371*Math.acos(Math.sin(a)*Math.sin(b)+Math.cos(a)*Math.cos(b)*Math.cos(l))/100)*100,t:Math.atan2(Math.sin(l)*Math.cos(b),Math.cos(a)*Math.sin(b)-Math.sin(a)*Math.cos(b)*Math.cos(l))}};
+const abroad=p=>p.k!=='none'&&p.pref==='海外';
+const spot2=p=>[PX(p.x),PY(p.y)];
+function mark(p){
+ if(p.k==='none')return'';
+ if(abroad(p)){const{t}=far(p.x,p.y),dx=Math.sin(t),dy=-Math.cos(t),s=Math.min(dx?(dx>0?288-162:150)/Math.abs(dx):1e9,dy?(dy>0?118:188)/Math.abs(dy):1e9),x=162+dx*s,y=200+dy*s,c=p.k==='born'?'#1b1e1f':'#2f5b5c';
+  return`<path d="M${x-dx*26} ${y-dy*26}L${x} ${y}M${x-dx*8-dy*4.5} ${y-dy*8+dx*4.5}L${x} ${y}L${x-dx*8+dy*4.5} ${y-dy*8-dx*4.5}" fill="none" stroke="${c}" stroke-width="1.4"/>`}
+ const[x,y]=spot2(p);
+ return p.k==='book'?`<rect x="${x-3.5}" y="${y-3.5}" width="7" height="7" fill="#2f5b5c"/>`:p.k==='fict'?`<circle cx="${x}" cy="${y}" r="8" fill="none" stroke="#2f5b5c" stroke-width="1.3" stroke-dasharray="2.6 2.2"/>`:p.k==='born'?`<circle cx="${x}" cy="${y}" r="4.6" fill="none" stroke="#1b1e1f" stroke-width="1.1"/>`:`<rect x="${x-3}" y="${y-3}" width="6" height="6" fill="#c9cbc7" stroke="#1b1e1f"/>`}
+function japan(pl){
+ return `<svg viewBox="${VB}" role="img" aria-label="${L('日本地图','Map of Japan')}"><path d="${JAPAN}" fill="none" stroke="#1b1e1f" stroke-width=".8" stroke-linejoin="round"/>${pl.map(mark).join('')}</svg>`}
+const placeLi=p=>`<li><i class="${p.k}"></i><span><span lang="ja">${esc(p.ja)}</span>${p.k==='fict'||p.k==='none'&&/虚构/.test(p.zh)?`<em>${L('虚构','fictional')}</em>`:''}<br><small>${esc(P(p))}${abroad(p)?L(`。距日本约 ${far(p.x,p.y).km} 公里，箭头指向那里`,`. About ${far(p.x,p.y).km} km from Japan, in the direction of the arrow`):''}</small></span></li>`;
+function places(x,d){
+ const b=d.born&&{...d.born,k:'born',zh:'作者出身',en:'Where the author comes from'};
+ return`<section class="wide">${h2('地点','Places','舞台')}<div class="map">${japan([...d.places,...(b?[b]:[])])}<div><ul>${d.places.map(placeLi).join('')||`<li><i class="none"></i><span>${nil()}<br><small>${L('作品舞台','Where it is set')}</small></span></li>`}${b?placeLi(b):`<li><i class="none"></i><span>${nil()}<br><small>${L('作者出身','Where the author comes from')}</small></span></li>`}</ul></div></div></section>`}
+// 前后的人：评委、落选者和获奖者之间的关系，由名单算出
+const same={'井上夢人':'岡嶋二人','笹沢佐保':'笹沢左保'},who=s=>same[s]||s;
+const link=y=>`<a href="#${y.id}">${nth(y.e.n)}</a>`;
+function people(x){
+ const{e,w}=x,ed=ED[e.n],out=[],li=s=>out.push(`<li>${s}</li>`),and=L('、',', ');
+ const other=all.find(y=>y.e===e&&y!==x);
+ if(other)li(L('同一回还有一部获奖：','Another book won in the same year: ')+`<a href="#${other.id}">${esc(book(other.w))}</a>${L('，',', by ')}${esc(by(other.w))}`);
+ if(ed.j.length)li(L('坐在评委席上的人','On the jury')+`<div class="j">${ed.j.map(j=>{const v=all.find(y=>y.w.aj===who(j)&&y.e.n<e.n),l=!v&&A.find(z=>z.n<e.n&&z.c.some(c=>who(c.a)===j));return`<span><span lang="ja">${esc(j)}</span>${v?`<small>${link(v)} ${L('获奖','winner')}</small>`:l?`<small>${nth(l.n)} ${L('落选','shortlisted')}</small>`:''}</span>`}).join('')}</div>`);
+ const later=all.filter(y=>y.e.n>e.n&&y.w.tries&&y.w.tries.some(t=>t.n===e.n));
+ if(later.length)li(L('这一回落选，后来获奖：','Lost this year and won later: ')+later.map(y=>`${esc(by(y.w))}${L('（',' (')}${link(y)}${L('）',')')}`).join(and));
+ const sat=A.filter(z=>z.n>e.n&&ED[z.n].j.some(j=>who(j)===w.aj)).map(z=>z.n);
+ if(sat.length){const g=[];sat.forEach(n=>{const l=g[g.length-1];l&&l[1]===n-1?l[1]=n:g.push([n,n])});li(L(`后来回来当评委：第 ${g.map(([a,b])=>a===b?a:a+'—'+b).join('、')} 回`,`Later came back as a judge, for ${sat.length>1?'prizes':'prize'} ${g.map(([a,b])=>a===b?a:a+'–'+b).join(', ')}`))}
+ (NOTES[e.n]||[]).forEach(t=>li(esc(P(t))));
+ return`<section>${h2('前后的人','Before and after','人の縁')}<ul class="near">${out.join('')}</ul></section>`}
+function page(x){
+ const{e,w,id}=x,d=FULL[id],i=all.indexOf(x),near=k=>all[i+k]?`<a href="#${all[i+k].id}">${nth(all[i+k].e.n)} ${esc(book(all[i+k].w))}</a>`:'<span></span>';
+ let h=bar('book')+`<main class="book"><div class="head"><div class="l"><h1>${esc(name(w))}${tag(w)}</h1><p>${esc(by(w))}</p>
+ <dl><dt>${L('届次','Prize')}</dt><dd>${nth(e.n)}${L('，'+e.y+' 年',', '+e.y)}</dd>${w.kana?`<dt>${L('读音','Reading')}</dt><dd lang="ja">${esc(w.kana)}</dd>`:''}<dt>${L('应征','Entries')}</dt><dd>${ED[e.n].q||(e.n<3?L('没有公开征稿','No open call'):nil())}</dd>${e.c.length?`<dt>${L('同场落选','Shortlisted')}</dt><dd>${e.c.length}</dd>`:''}</dl></div>
+ <div class="big"><div class="v ja${w.ja.length>7?' long':''}" lang="ja">${up(w.ja)}</div>${w.old?`<div class="v old" lang="ja">${esc(w.old)}</div>`:''}<div class="v by" lang="ja">${esc(w.aj)}</div></div></div>`;
+ h+=`<section>${h2('案','The case','事件')}<div>${ps(d.case)}</div></section>
+ <section class="wide">${h2('来路','The way here','受賞まで')}<ol class="path" style="--n:${d.path.length}">${d.path.map(p=>`<li${p.win?' class="win"':''}>${p.y}<b lang="ja">${esc(p.ja)}</b>${esc(P(p))}</li>`).join('')}</ol></section>
+ <section>${h2('改名','The name','改題')}${d.renamed||w.old?`<p>${d.renamed?esc(P(d.renamed)):w.old?L(`应征时的书名是<span lang="ja">「${esc(w.old)}」</span>，出版时改成了现在的名字。`,`It was entered as <span lang="ja">「${esc(w.old)}」</span> and given its present title for publication.`):''}</p>`:nil()}</section>
+ <section class="wide">${h2('那一年的日本','Japan that year',nengo(e.y))}<div><div class="yr">${d.year.map(t=>`<div><time>${t.d}</time><b lang="ja">${esc(t.ja)}</b><p>${esc(P(t))}</p></div>`).join('')}</div><div class="word"><b lang="ja">${d.word.ja}</b><p>${esc(P(d.word))}</p></div></div></section>
+ <section>${h2('影像','On screen','映像化')}<div>${d.screen.map(s=>`<div class="scr"><p>${s.date}　<span lang="ja">${s.net}${s.net?' ':''}「${s.ja}」</span></p><p>${esc(P(s))}</p></div>`).join('')||nil()}</div></section>
+ ${places(x,d)}
+ <section>${h2('作者','The author',esc(w.aj))}<div>${d.author.life?`<p>${d.author.life}</p>`:''}${ps(d.author)}${d.author.after.length?`<p>${d.author.after.map(a=>a.y+' '+esc(P(a))).join('<br>')}</p>`:''}</div></section>
+ ${people(x)}
+ <section>${h2('读原文','Read the original','原文')}<ul class="org">${d.origin.map(o=>`<li><a lang="ja" href="${o.u}" target="_blank" rel="noopener">${esc(o.ja)}</a><p><span lang="ja">${esc(o.o)}</span><br>${esc(P(o))}</p></li>`).join('')}</ul></section>
+ <section>${h2('同场落选','Shortlisted beside it','候補作')}${e.c.length?`<ul class="cands">${e.c.map(c=>`<li><span lang="ja">${esc(c.t)}</span><span lang="ja">${esc(c.a)}</span></li>`).join('')}</ul>`:`<p>${L('这一回没有公开征稿，也没有候补名单。','There was no open call this year, and no shortlist.')}</p>`}</section>
+ <section>${h2('出处','Sources')}<p class="src">${d.sources.map(s=>`<a href="${s[1]}" target="_blank" rel="noopener">${esc(L(s[0],s[0].replace('日文维基百科：','Japanese Wikipedia: ').replace('人物表（个人读书网站）','Character list (a reader’s site)').replace('单行本页面','単行本')).replace('_',' '))}</a>`).join('<br>')}</p></section>`;
+ root.innerHTML=h+`<nav class="turn">${near(-1)}${near(1)}</nav></main>`;
+}
+// 来由与用法
+function about(){
+ const none=A.filter(e=>!e.w.length).length,two=A.filter(e=>e.w.length>1).length,cut=all.filter(x=>x.w.tries).length,last=A[A.length-1];
+ const a=(id,zh,en)=>`<a class="ln" href="#${id}">${L(zh,en)}</a>`;
+ const T=[[1954,'江戸川乱歩賞','乱步捐款设奖。','Rampo’s gift founds the prize.'],[1957,'公募','第三回起，公开征集长篇小说。','From the third prize, an open call for novels.'],[1992,'フジテレビ','第三十八回起，富士电视台加入后援，获奖作常被搬上荧幕。','From the 38th, Fuji Television lends its support, and winners often reach the screen.'],[2003,'江戸川乱歩像','第四十九回起，奖座从福尔摩斯像换成了乱步像。','From the 49th, the statuette is no longer Sherlock Holmes but Rampo.'],[2022,'豊島区','第六十八回起，赠奖仪式在乱步住过的丰岛区向公众开放。','From the 68th, the ceremony is open to the public, with Toshima, the ward where Rampo lived.']];
+ const spine=(c,s,k)=>`<span class="sp ${c}" style="${s}">${[...Array(k)].map((_,i)=>`<i style="bottom:${10+i*7}px"></i>`).join('')}</span>`;
+ const ic=(p,zh,en)=>`<li><svg viewBox="-12 -12 24 24" width="24" height="24" aria-hidden="true">${p}</svg><span>${L(zh,en)}</span></li>`;
+ root.innerHTML=bar('about')+`<main class="book"><div class="head"><div class="l"><h1>${L('来由，与用法','Where it came from, and how to look')}</h1></div><div class="big"><div class="v ja" lang="ja">江戸川乱歩賞</div></div></div>
+ <section>${h2('来由','The prize','賞のはじまり')}<div><p>${L('1954 年，江户川乱步捐出一百万日元，交给自己创立的侦探作家俱乐部，用来奖励推理小说。第二年，第一回颁出。','In 1954 Edogawa Rampo gave a million yen to the detective writers’ club he had founded, to encourage the genre. The first prize was awarded the next year.')}</p>
+ <p>${L('头两回奖的是功劳，一回给了','The first two honoured service: ')}${a('1','一部辞典','a dictionary')}${L('，一回给了',', then ')}${a('2','一套翻译推理丛书','a series of translated mysteries')}${L('。从第三回起，任何人都可以送来一部长篇。先是','. From the third, anyone could send in a novel. ')}${a('3','仁木悦子','Etsuko Niki')}${L('，后来有',' came first, and later ')}${a('11','西村京太郎','Kyōtarō Nishimura')}${L('、',', ')}${a('31-2','东野圭吾','Keigo Higashino')}${L('、',', ')}${a('39','桐野夏生','Natsuo Kirino')}${L('、',' and ')}${a('44-2','池井户润','Jun Ikeido')}${L('。','.')}</p>
+ <p>${L(`到第 ${last.n} 回，一共有 ${all.length} 部获奖。${none} 回没有人得奖，${two} 回同时选出两部。最近这一回，来稿 ${ED[last.n].q} 篇。获奖作由讲谈社出版。`,`After ${last.n} prizes there are ${all.length} winners. In ${none} years no one won, and in ${two} there were two at once. The latest call brought ${ED[last.n].q} entries. The winning novels are published by Kodansha.`)}</p></div></section>
+ <section class="wide">${h2('年表','Over the years','沿革')}<ol class="path" style="--n:${T.length}">${T.map((x,i)=>`<li${i?'':' class="win"'}>${x[0]}<b lang="ja">${x[1]}</b>${L(x[2],x[3])}</li>`).join('')}</ol></section>
+ <section>${h2('书脊','The spines','背表紙')}<ul class="how"><li><span class="sps">${spine('e0','height:58px',0)+spine('e1','height:64px',0)+spine('e2','height:55px',0)+spine('e3','height:61px',0)}</span><span>${L('越早的书颜色越深。书脊上写的是日文原题。','The older the book, the darker the spine. It carries the original Japanese title.')}</span></li>
+ <li><span class="sps">${spine('e1','height:60px',0)+'<span class="sp"></span>'+spine('e1','height:56px',0)}</span><span>${L('空着的地方，那一年没有人得奖。','A gap is a year when no one won.')}</span></li>
+ <li><span class="sps">${spine('e0','height:62px',4)}</span><span>${L(`左下的刻痕，一道是一次入围而落选。${cut} 位作者带着刻痕得奖，最多的有四道。`,`Each notch at the foot is one time its author was shortlisted and lost. ${cut} winners carry them. The most is four.`)}</span></li></ul></section>
+ <section>${h2('地图','The map','地図')}<ul class="how">${ic('<rect x="-4.500" y="-4.500" width="9" height="9" fill="#2f5b5c"/>','作品的舞台。','Where a book is set.')}${ic('<circle r="8" fill="none" stroke="#2f5b5c" stroke-width="1.3" stroke-dasharray="2.6 2.2"/>','虚构的地点，位置只是示意。首页的地图上画成空心方块。','An invented place, its position only a guess. On the front page it is a hollow square.')}${ic('<rect x="-4" y="-4" width="8" height="8" fill="none" stroke="#1b1e1f"/>','影视外景，或书名的来处。','A filming location, or the source of a title.')}${ic('<circle r="5" fill="none" stroke="#1b1e1f" stroke-width="1.2"/>','作者出身的地方。','Where the author comes from.')}${ic('<path d="M10 5L-9-5M-3.500-7.500L-9-5L-6.500 .5" fill="none" stroke="#2f5b5c" stroke-width="1.4"/>','在海外，箭头朝着那个方向。','Abroad, in the direction of the arrow.')}</ul><p class="after">${a('map','按地图找作品','Find a book by map')}</p></section>
+ <section>${h2('书页','The pages','本のページ')}<div><p>${L('每一页的顺序都一样。读到一条斜杠，就是这一栏没有内容，或者还没有查到。','Every page follows the same order. A slash means there is nothing to tell there, or that we have not found it yet.')}</p><p>${L('这里不说谜底。官方网站上的选评可能会说，请读完小说再点进去。','Nothing here gives away a solution. The judges’ comments on the official site may, so read the novel first.')}</p><p>${L('标着“暂译”的书名，没有找到中文版，是本站自己译的。','Titles marked “our translation” have no published English edition that we know of.')}</p></div></section>
+ <section>${h2('出处','Sources','典拠')}<ul class="org"><li><a lang="ja" href="http://www.mystery.or.jp/prize/" target="_blank" rel="noopener">江戸川乱歩賞</a><p><span lang="ja">日本推理作家協会</span><br>${L('历届获奖作、候补作、评委、获奖感言与选评，都以这里为准。','The authority for winners, shortlists and judges, with the winners’ words and the judges’ comments.')}</p></li><li><a lang="ja" href="https://ja.wikipedia.org/wiki/江戸川乱歩賞" target="_blank" rel="noopener">江戸川乱歩賞</a><p>${L('日文维基百科','Japanese Wikipedia')}<br>${L('奖的沿革。乱步的那句话，见“','The history of the prize. For Rampo’s words, see ')}<a class="ln" lang="ja" href="https://ja.wikipedia.org/wiki/江戸川乱歩" target="_blank" rel="noopener">江戸川乱歩</a>${L('”一条。','.')}</p></li></ul></section>
+ </main>`;
+}
+// 按地图找：#map?by=born&at=東京都&q=…
+const PREF='北海道 青森県 岩手県 宮城県 秋田県 山形県 福島県 茨城県 栃木県 群馬県 埼玉県 千葉県 東京都 神奈川県 新潟県 富山県 石川県 福井県 山梨県 長野県 岐阜県 静岡県 愛知県 三重県 滋賀県 京都府 大阪府 兵庫県 奈良県 和歌山県 鳥取県 島根県 岡山県 広島県 山口県 徳島県 香川県 愛媛県 高知県 福岡県 佐賀県 長崎県 熊本県 大分県 宮崎県 鹿児島県 沖縄県'.split(' ');
+const ROM='Hokkaidō Aomori Iwate Miyagi Akita Yamagata Fukushima Ibaraki Tochigi Gunma Saitama Chiba Tokyo Kanagawa Niigata Toyama Ishikawa Fukui Yamanashi Nagano Gifu Shizuoka Aichi Mie Shiga Kyoto Osaka Hyōgo Nara Wakayama Tottori Shimane Okayama Hiroshima Yamaguchi Tokushima Kagawa Ehime Kōchi Fukuoka Saga Nagasaki Kumamoto Ōita Miyazaki Kagoshima Okinawa'.split(' ');
+const EXTRA={'海外':'Abroad','関東':'Kantō, unnamed','東北':'Tōhoku, unnamed','中部':'Chūbu, unnamed','不明':'Unknown or none'};
+const rank=k=>{const i=PREF.indexOf(k);return i<0?50+Object.keys(EXTRA).indexOf(k):i};
+const pname=k=>{const i=PREF.indexOf(k);if(i>=0)return L({'東京都':'东京都','群馬県':'群马县','滋賀県':'滋贺县','広島県':'广岛县','徳島県':'德岛县','愛媛県':'爱媛县','長野県':'长野县','長崎県':'长崎县','岡山県':'冈山县','福岡県':'福冈县','静岡県':'静冈县','鳥取県':'鸟取县','兵庫県':'兵库县','沖縄県':'冲绳县','岩手県':'岩手县','栃木県':'栃木县'}[k]||k.replace('県','县'),ROM[i]);return L({'海外':'海外','関東':'关东，县名未写明','東北':'东北，县名未写明','中部':'中部，县名未写明','不明':'不明，或没有固定地点'}[k],EXTRA[k])};
+function atlas(){
+ const q=new URLSearchParams(location.hash.split('?')[1]||''),st={by:q.get('by')==='born'?'born':'set',at:q.get('at')||'',q:q.get('q')||''};
+ const rows=()=>all.flatMap(x=>{const d=FULL[x.id];const ps=st.by==='born'?(d.born?[{...d.born,k:'born',zh:'',en:''}]:[]):d.places.filter(p=>p.k!=='tv');return ps.length?ps.map(p=>({x,p,g:p.k==='none'?'不明':p.pref})):[{x,p:null,g:'不明'}]});
+ root.innerHTML=bar('map')+`<main class="atlas"><h1></h1><p></p>
+ <div class="tools"><button data-by="set">${L('作品舞台','Where it is set')}</button><button data-by="born">${L('作者出身','Where the author comes from')}</button><input type="search" aria-label="${L('搜索','Search')}" placeholder="${L('地名、书名或作者','Place, title or author')}" value="${esc(st.q)}"></div>
+ <div class="field"><div class="sheet"></div><div><div class="pf"></div><div class="found" aria-live="polite"></div></div></div></main>`;
+ const $=s=>root.querySelector(s);
+ const save=()=>{const u=new URLSearchParams();if(st.by==='born')u.set('by','born');if(st.at)u.set('at',st.at);if(st.q)u.set('q',st.q);const s=''+u;mapped='#map'+(s?'?'+s:'');history.replaceState(null,'',mapped)};
+ function draw(){
+  save();root.querySelectorAll('[data-by]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.by===st.by));
+  const born=st.by==='born';$('h1').textContent=born?L('写书的人从哪里来','Where the writers came from'):L('故事落在哪里','Where the stories fell');$('h1+p').textContent=born?L('写下这些案子之前，他们各自在一个地方长大，或者出生。数字是从那里来的书。点一处，别处就暗下去。','Before the crimes there was a place where each of them was born or grew up. Each number counts the books that came from there. Choose one, and the rest go dark.'):L('有的落在东京的闹市，有的落在地图上找不到的村子。数字是落在那里的书。点一处，别处就暗下去。','Some fell in the crowds of Tokyo, some in villages no map will show you. Each number counts the books that fell there. Choose one, and the rest go dark.');const n=st.q.trim().toLowerCase(),hit=rows().filter(({x,p,g})=>!n||[x.w.ja,x.w.zh,x.w.en,x.w.aj,x.w.az,x.w.ae,x.w.kana,p&&p.ja,p&&p.zh,p&&p.en,pname(g),g].join('\n').toLowerCase().includes(n));
+  const G={};hit.forEach(r=>(G[r.g]=G[r.g]||[]).push(r));
+  if(st.at&&!G[st.at])st.at='',save();
+  const keys=Object.keys(G).sort((a,b)=>rank(a)-rank(b)),cnt=k=>new Set(G[k].map(r=>r.x.id)).size;
+  // 相邻的县互相让开，再用细线连回原处
+  const M=keys.filter(k=>PREF.includes(k)).map(k=>{const s=G[k].map(r=>spot2(r.p)),c=cnt(k);const x=s.reduce((a,v)=>a+v[0],0)/s.length,y=s.reduce((a,v)=>a+v[1],0)/s.length;return{k,c,x,y,ox:x,oy:y,r:4.9+Math.sqrt(c)*.95}});
+  for(let i=0;i<400;i++){if(i<330)for(const a of M){a.x+=(a.ox-a.x)*.06;a.y+=(a.oy-a.y)*.06}for(const a of M)for(const b of M)if(a!==b){let dx=b.x-a.x,dy=b.y-a.y,m=Math.hypot(dx,dy)||.01,o=(a.r+b.r)*1.12+1-m;if(o>0){if(m<.1)dx=1,dy=.5,m=1.1;const f=o/m/(a.c+b.c),g=f*b.c,h=f*a.c;a.x-=dx*g;a.y-=dy*g;b.x+=dx*h;b.y+=dy*h}}}
+  M.forEach(m=>{m.x=Math.min(292-m.r,Math.max(m.r-76,m.x));m.y=Math.min(440-m.r,Math.max(m.r+2,m.y))});
+  $('.sheet').innerHTML=`<svg viewBox="${VB}" role="group" aria-label="${L('日本地图','Map of Japan')}"><path d="${JAPAN}" fill="none" stroke="currentColor" stroke-width=".7" stroke-linejoin="round"/>${M.map(m=>Math.hypot(m.x-m.ox,m.y-m.oy)>m.r?`<path d="M${m.ox} ${m.oy}L${m.x} ${m.y}" stroke="#86aeab" stroke-width=".6"/><circle cx="${m.ox}" cy="${m.oy}" r="1.2" fill="#86aeab"/>`:'').join('')}${M.map(m=>`<g data-p="${m.k}" tabindex="0" role="button" aria-pressed="${st.at===m.k}" class="${st.at===m.k?'on':''}" aria-label="${pname(m.k)} ${m.c}"><title>${pname(m.k)}</title><rect x="${m.x-m.r}" y="${m.y-m.r}" width="${2*m.r}" height="${2*m.r}"/><text x="${m.x}" y="${m.y+2.9}">${m.c}</text></g>`).join('')}</svg>`;
+  $('.pf').innerHTML=(keys.length?`<button data-p="" aria-pressed="${!st.at}">${L('全部','All')}</button>`:'')+keys.map(k=>`<button data-p="${k}" aria-pressed="${st.at===k}">${pname(k)} ${cnt(k)}</button>`).join('');
+  $('.found').innerHTML=keys.filter(k=>!st.at||k===st.at).map(k=>{const seenIds=new Map;G[k].forEach(r=>seenIds.set(r.x.id,[...(seenIds.get(r.x.id)||[]),r]));
+   return`<h2>${pname(k)}</h2><ul>${[...seenIds.values()].map(rs=>{const{x}=rs[0];return`<li><a href="#${x.id}"><span>${x.e.y}</span><span><b>${esc(name(x.w))}</b><small>${esc(by(x.w))}${rs[0].p?L('　',' · ')+rs.map(({p})=>`<span lang="ja">${esc(p.ja)}</span>${p.k==='fict'||p.k==='none'&&/虚构/.test(p.zh)?L('（虚构）',' (fictional)'):''}`).join(L('、',', ')):''}</small></span></a></li>`}).join('')}</ul>`}).join('')||`<p>${L('没有找到。换一个地名、书名或作者试试。','Nothing found. Try another place, title or author.')}</p>`;
+ }
+ const pick=k=>{st.at=st.at===k?'':k;draw()};
+ root.querySelector('.atlas').onclick=ev=>{const b=ev.target.closest('[data-by]'),p=ev.target.closest('[data-p]');if(b){st.by=b.dataset.by;st.at='';draw()}else if(p){const k=p.dataset.p,m=p.tagName==='g';pick(k);if(!m||innerWidth>820){const f=root.querySelector((m?'.sheet':'.pf')+` [data-p="${k}"]`);f&&f.focus({preventScroll:true})}else $('.found').scrollIntoView({block:'start'})}};
+ $('.sheet').onkeydown=ev=>{const p=ev.target.closest('[data-p]');if(p&&(ev.key==='Enter'||ev.key===' ')){ev.preventDefault();const k=p.dataset.p;pick(k);const f=root.querySelector(`.sheet [data-p="${k}"]`);f&&f.focus({preventScroll:true})}};
+ $('input').oninput=ev=>{st.q=ev.target.value;draw()};
+ draw();
+}
+let seen='',spot=0,mapped='',mapSpot=0,at='';
+history.scrollRestoration='manual';
+function show(){
+ const hash=decodeURIComponent(location.hash.slice(1)),x=all.find(x=>x.id===hash),m=/^map(\?|$)/.test(hash);
+ const was=at;at=x?'book':m?'map':hash==='about'?'about':'wall';
+ document.documentElement.lang=lang==='en'?'en':'zh-CN';document.body.className=x||at==='about'?'open':'';
+ if(x){seen=x.id;page(x);scrollTo(0,0)}
+ else if(m){atlas();scrollTo(0,was==='book'?mapSpot:0)}
+ else if(at==='about'){about();scrollTo(0,0)}
+ else{mapped='';wall();scrollTo(0,was==='book'||was==='about'?spot:0)}
+ document.title=(x?name(x.w)+' · ':m?L('地图','Map')+' · ':at==='about'?L('来由与用法','About')+' · ':'')+L('江户川乱步奖','Edogawa Rampo Prize');
+ document.getElementById('lang').onclick=()=>{lang=L('en','zh');try{localStorage.kuraLang=lang}catch{}const y=scrollY;show();scrollTo(0,y)};
+}
+addEventListener('scroll',()=>{if(at==='wall')spot=scrollY;if(at==='map')mapSpot=scrollY},{passive:true});
+addEventListener('hashchange',show);show();
+</script>
+</body>
+</html>

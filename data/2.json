@@ -1,0 +1,107 @@
+{
+ "case": {
+  "zh": [
+   "获奖的是一套书，也是一家出版社。早川书房从 1953 年开始出版口袋本推理丛书，黄色书口，瘦长开本，把战争中断了的外国推理小说重新送到日本读者手里。"
+  ],
+  "en": [
+   "The winner is a series, and a publisher. From 1953 Hayakawa Shobō brought out tall, narrow paperbacks with yellow edges, and put foreign mysteries back in the hands of Japanese readers after the war had cut them off."
+  ]
+ },
+ "path": [
+  {
+   "y": 1953,
+   "ja": "ハヤカワ・ミステリ",
+   "zh": "口袋推理丛书开始出版。",
+   "en": "The pocket mystery series begins."
+  },
+  {
+   "y": 1956,
+   "ja": "ハヤカワ・ポケット・ミステリの出版",
+   "win": true,
+   "zh": "第 2 回，获奖。",
+   "en": "The 2nd prize."
+  }
+ ],
+ "year": [
+  {
+   "d": "5.24",
+   "ja": "売春防止法",
+   "zh": "《卖春防止法》公布，延续几百年的游廓制度走向终结。",
+   "en": "The Prostitution Prevention Act is promulgated, ending the centuries-old licensed quarters."
+  },
+  {
+   "d": "7.17",
+   "ja": "もはや戦後ではない",
+   "zh": "政府发表《经济白皮书》，其中一句“已经不是战后了”成为流行语。",
+   "en": "The government’s economic white paper says “the postwar is over”, and the phrase catches on."
+  },
+  {
+   "d": "12.18",
+   "ja": "国際連合",
+   "zh": "日本加入联合国。",
+   "en": "Japan joins the United Nations."
+  }
+ ],
+ "word": {
+  "ja": "ポケミス",
+  "zh": "“口袋推理”的简称，读者对这套丛书的昵称。它至今还在出，已经有一千九百多种。",
+  "en": "Short for “pocket mystery”, the readers’ nickname for the series. It is still going, with more than nineteen hundred titles."
+ },
+ "screen": [],
+ "places": [
+  {
+   "ja": "神田多町",
+   "x": 139.77,
+   "y": 35.693,
+   "k": "book",
+   "pref": "東京都",
+   "zh": "早川书房所在地",
+   "en": "Where Hayakawa Shobō stands"
+  }
+ ],
+ "author": {
+  "life": "1945–",
+  "zh": [
+   "早川清创办的出版社，起初专出戏剧书。口袋推理之后，1959 年底又创刊《SF 杂志》，把科幻小说也带进了日本。"
+  ],
+  "en": [
+   "Founded by Kiyoshi Hayakawa, at first as a publisher of books on theatre. After the pocket mysteries came S-F Magazine at the end of 1959, which did the same for science fiction."
+  ],
+  "after": [
+   {
+    "y": 1959,
+    "zh": "《SF 杂志》创刊",
+    "en": "S-F Magazine founded"
+   }
+  ]
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20021",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第2回",
+   "http://www.mystery.or.jp/prize/detail/20021"
+  ],
+  [
+   "日文维基百科：早川書房",
+   "https://ja.wikipedia.org/wiki/早川書房"
+  ],
+  [
+   "日文维基百科：1956年",
+   "https://ja.wikipedia.org/wiki/1956年"
+  ]
+ ],
+ "born": {
+  "pref": "東京都",
+  "ja": "東京",
+  "x": 139.77,
+  "y": 35.693
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "case": {
+  "zh": [
+   "十二指肠溃疡手术很顺利。病人被推着经过那条长长的走廊回病房，路上突然恶化，死了。",
+   "责任落到麻醉医生洼岛头上。他不相信是自己的失误，开始独自调查，也因此踏进了医院与大学之间看不见的争斗。"
+  ],
+  "en": [
+   "The operation for a duodenal ulcer goes well. Then, as the patient is wheeled back to the ward down a long corridor, he suddenly fails, and dies.",
+   "The blame falls on Kubojima, who gave the anaesthetic. He cannot believe it was his mistake. Looking into it alone, he walks into an unseen struggle between the hospital and the university."
+  ]
+ },
+ "path": [
+  {
+   "y": 1992,
+   "ja": "白く長い廊下",
+   "win": true,
+   "zh": "第 38 回，获奖。",
+   "en": "The 38th prize."
+  }
+ ],
+ "year": [
+  {
+   "d": "6.15",
+   "ja": "PKO協力法",
+   "zh": "《国际和平合作法》成立，自卫队可以参加联合国维和行动。",
+   "en": "The International Peace Cooperation Act passes, letting the Self-Defense Forces join UN peacekeeping."
+  },
+  {
+   "d": "6.24",
+   "ja": "選考会",
+   "zh": "从 279 篇应征作品中，评委从 5 部入围作品里选出一部。",
+   "en": "From 279 entries and a shortlist of five, the judges choose one."
+  },
+  {
+   "d": "9.12",
+   "ja": "毛利衛",
+   "zh": "毛利卫乘航天飞机奋进号升空。",
+   "en": "Mamoru Mohri goes up on the space shuttle Endeavour."
+  }
+ ],
+ "word": {
+  "ja": "医局",
+  "zh": "大学医院各科的组织，由教授率领。年轻医生进哪家医院、待几年，由医局决定；外面的医院也靠它派人。医生的去留，常常不在自己手里。",
+  "en": "The department of a university hospital, led by its professor. It decided which hospital a young doctor went to and for how long, and outside hospitals depended on it for staff. A doctor’s career was often not in his own hands."
+ },
+ "screen": [],
+ "places": [],
+ "author": {
+  "life": "1948–",
+  "zh": [
+   "本名田上矿一郎，生于三重县松阪，名古屋大学医学部毕业，外科医生。这是乱步奖第一部医学推理。",
+   "后来的《江户的检尸官》系列写古代的验尸，改编成了漫画。"
+  ],
+  "en": [
+   "Born Kōichirō Tagami in Matsusaka, he studied medicine at Nagoya University and was a practising surgeon. This was the prize’s first medical mystery.",
+   "His later series about a coroner in old Edo was made into a manga."
+  ],
+  "after": []
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20381",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『白く長い廊下』",
+   "o": "BOOK☆WALKER",
+   "u": "https://bookwalker.jp/dea5d5f30d-3581-4727-899f-56bab6a2ebe2/",
+   "zh": "日文原著，可试读电子版。",
+   "en": "The Japanese original as an e-book, with a sample."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第38回",
+   "http://www.mystery.or.jp/prize/detail/20381"
+  ],
+  [
+   "BOOK☆WALKER：白く長い廊下",
+   "https://bookwalker.jp/dea5d5f30d-3581-4727-899f-56bab6a2ebe2/"
+  ],
+  [
+   "日文维基百科：川田弥一郎",
+   "https://ja.wikipedia.org/wiki/川田弥一郎"
+  ],
+  [
+   "日文维基百科：1992年の日本",
+   "https://ja.wikipedia.org/wiki/1992年の日本"
+  ]
+ ],
+ "born": {
+  "pref": "三重県",
+  "ja": "松阪",
+  "x": 136.53,
+  "y": 34.58
+ }
+}

@@ -1,0 +1,153 @@
+{
+ "case": {
+  "zh": [
+   "丈夫自杀以后，村野美露在新宿的一角独自过日子，什么也不做。",
+   "写纪实报道的好友耀子忽然失踪，一起不见的还有一亿日元。那是耀子的情人成濑寄放在她那里的钱，来路不干净。美露被怀疑是同谋，只好和成濑一起去找人。"
+  ],
+  "en": [
+   "Since her husband’s suicide Miro Murano has lived alone in a corner of Shinjuku, doing nothing much.",
+   "Then her friend Yōko, a writer of reportage, disappears, and so do a hundred million yen. Yōko’s lover, Naruse, had left the money with her, and it is not clean. Suspected of being in on it, Miro has to join him in the search."
+  ]
+ },
+ "path": [
+  {
+   "y": 1984,
+   "ja": "愛のゆくえ",
+   "zh": "投稿三丽鸥罗曼史奖，获佳作，以言情小说出道。",
+   "en": "An honourable mention in the Sanrio Romance Prize. Her first published fiction is a love story."
+  },
+  {
+   "y": 1993,
+   "ja": "顔に降りかかる雨",
+   "zh": "第一次写推理，第 39 回获奖。这时她已经写了将近十年言情、少女小说和漫画脚本。",
+   "en": "Her first mystery wins the 39th prize, after nearly ten years of romances, girls’ novels and scripts for comics.",
+   "win": true
+  }
+ ],
+ "year": [
+  {
+   "d": "6.29",
+   "ja": "選考会",
+   "zh": "评选会在福田家举行。评委里有冷硬派作家生岛治郎。",
+   "en": "The judges meet at Fukudaya. Among them is Jirō Ikushima, a writer of hard-boiled fiction."
+  },
+  {
+   "d": "8.9",
+   "ja": "細川内閣",
+   "zh": "非自民党的联合内阁成立，持续三十八年的“五五年体制”结束。",
+   "en": "A coalition without the Liberal Democrats takes office, ending the order that had held since 1955."
+  },
+  {
+   "d": "8.26",
+   "ja": "レインボーブリッジ",
+   "zh": "彩虹大桥通车。泡沫已经破了，泡沫时代设计的东京还在一处处完工。",
+   "en": "The Rainbow Bridge opens. The bubble has burst, but the Tokyo it planned is still being finished."
+  }
+ ],
+ "word": {
+  "ja": "ハードボイルド",
+  "zh": "原意是煮老的鸡蛋，借来指不动感情的人和文体。日本的冷硬派小说长期以男人为主角，这部作品被看作女性冷硬派的先声。",
+  "en": "First an egg, then a person or a prose style that shows no feeling. In Japan the hero had long been a man. This novel is counted among the first with a woman in the part."
+ },
+ "screen": [
+  {
+   "date": "1994.5.6",
+   "net": "フジテレビ",
+   "ja": "金曜エンタテイメント 顔に降りかかる雨",
+   "zh": "编剧竹山洋，导演福本义人。鹤田真由饰美露，役所广司饰成濑。",
+   "en": "Written by Yō Takeyama and directed by Yoshihito Fukumoto, with Mayu Tsuruta as Miro and Kōji Yakusho as Naruse."
+  }
+ ],
+ "places": [
+  {
+   "x": 139.7,
+   "y": 35.69,
+   "ja": "新宿",
+   "zh": "原作 · 美露住的街区",
+   "en": "Novel · where Miro lives",
+   "k": "book",
+   "pref": "東京都"
+  }
+ ],
+ "author": {
+  "life": "1951–",
+  "zh": [
+   "生于金泽，随父亲调动搬过仙台、札幌，中学时到东京。毕业赶上石油危机，在电影院和广告公司都没做长。生了孩子以后，她在家写产品说明书，再后来写言情小说。",
+   "《OUT》写几个上夜班的主妇怎样走到犯罪里去，出版七年后入围美国爱伦·坡奖。2021 年，她成为日本笔会第一位女会长。2014 年，她坐在乱步奖的评委席上。"
+  ],
+  "en": [
+   "Born in Kanazawa, she moved with her father’s job to Sendai, Sapporo and, in her teens, Tokyo. She graduated into the oil crisis and did not stay long at a cinema or an advertising firm. After her child was born she wrote manuals at home, and then romances.",
+   "Out, about night-shift housewives who drift into crime, was nominated for an Edgar Award seven years after it appeared in Japan. In 2021 she became the first woman to lead the Japan PEN Club. In 2014 she sat among the judges of this prize."
+  ],
+  "after": [
+   {
+    "y": 1998,
+    "zh": "日本推理作家协会奖，《OUT》",
+    "en": "Mystery Writers of Japan Award, for Out"
+   },
+   {
+    "y": 1999,
+    "zh": "直木奖，《柔嫩的脸颊》",
+    "en": "Naoki Prize, for Soft Cheeks"
+   },
+   {
+    "y": 2008,
+    "zh": "谷崎润一郎奖，《东京岛》",
+    "en": "Tanizaki Prize, for Tokyo Island"
+   },
+   {
+    "y": 2023,
+    "zh": "吉川英治文学奖，《燕子不归来》",
+    "en": "Yoshikawa Eiji Prize for Literature, for Swallows Don’t Return"
+   }
+  ]
+ },
+ "origin": [
+  {
+   "ja": "受賞のことば・選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20391",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『新装版 顔に降りかかる雨』",
+   "o": "講談社",
+   "u": "https://www.kodansha.co.jp/book/products/0000212651",
+   "zh": "日文原著现行文库版。",
+   "en": "The Japanese original, current paperback edition."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第39回",
+   "http://www.mystery.or.jp/prize/detail/20391"
+  ],
+  [
+   "日文维基百科：顔に降りかかる雨",
+   "https://ja.wikipedia.org/wiki/顔に降りかかる雨"
+  ],
+  [
+   "日文维基百科：桐野夏生",
+   "https://ja.wikipedia.org/wiki/桐野夏生"
+  ],
+  [
+   "日文维基百科：1993年の日本",
+   "https://ja.wikipedia.org/wiki/1993年の日本"
+  ],
+  [
+   "日文维基百科：ハードボイルド",
+   "https://ja.wikipedia.org/wiki/ハードボイルド"
+  ],
+  [
+   "講談社：新装版 顔に降りかかる雨",
+   "https://www.kodansha.co.jp/book/products/0000212651"
+  ]
+ ],
+ "born": {
+  "pref": "石川県",
+  "ja": "金沢",
+  "x": 136.65,
+  "y": 36.56
+ }
+}

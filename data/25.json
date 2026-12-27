@@ -1,0 +1,137 @@
+{
+ "case": {
+  "zh": [
+   "1968 年 8 月，苏军坦克开进布拉格。同一个月，一个日本人在西德雷根斯堡的医院里自杀。",
+   "他的妻弟川村不相信。追查下去，他遇到的是逃亡者、间谍，和一个民族对自由的渴望。"
+  ],
+  "en": [
+   "In August 1968 Soviet tanks roll into Prague. That month a Japanese man takes his own life in a hospital in Regensburg, West Germany.",
+   "His brother-in-law Kawamura does not believe it. Looking for the reason he meets fugitives and spies, and a people’s longing for freedom."
+  ]
+ },
+ "path": [
+  {
+   "y": 1971,
+   "ja": "「黒い森」の宿",
+   "zh": "获 ALL读物推理小说新人奖。",
+   "en": "Wins the All Yomimono new writers’ prize for mystery fiction."
+  },
+  {
+   "y": 1973,
+   "ja": "「禿鷹城（ガイエルスブルク）」の惨劇",
+   "zh": "第 19 回入围，落选。",
+   "en": "Shortlisted for the 19th prize, and loses."
+  },
+  {
+   "y": 1976,
+   "ja": "ライン河の舞姫",
+   "zh": "第 22 回入围，落选。",
+   "en": "Shortlisted for the 22nd prize, and loses."
+  },
+  {
+   "y": 1979,
+   "ja": "プラハからの道化たち",
+   "win": true,
+   "zh": "第 25 回，获奖。",
+   "en": "The 25th prize."
+  }
+ ],
+ "year": [
+  {
+   "d": "6.27",
+   "ja": "選考会",
+   "zh": "从 216 篇应征作品中，评委从 5 部入围作品里选出一部。",
+   "en": "From 216 entries and a shortlist of five, the judges choose one."
+  },
+  {
+   "d": "6.28",
+   "ja": "東京サミット",
+   "zh": "第五届七国首脑会议在东京召开，是日本第一次做东。",
+   "en": "The fifth G7 summit meets in Tokyo, the first held in Japan."
+  },
+  {
+   "d": "7.1",
+   "ja": "ウォークマン",
+   "zh": "索尼发售第一代 Walkman。",
+   "en": "Sony sells the first Walkman."
+  }
+ ],
+ "word": {
+  "ja": "プラハの春",
+  "zh": "1968 年捷克斯洛伐克的改革，当时的口号是“带着人的面孔的社会主义”。八月，华约军队进入，春天结束。作者那几年正在德国做外交官。",
+  "en": "The reforms of 1968 in Czechoslovakia, under the slogan “socialism with a human face”. In August the armies of the Warsaw Pact ended it. The author had served in Germany as a diplomat."
+ },
+ "screen": [],
+ "places": [
+  {
+   "ja": "プラハ",
+   "x": 14.42,
+   "y": 50.09,
+   "k": "book",
+   "pref": "海外",
+   "zh": "原作 · 1968 年的占领",
+   "en": "Novel · the occupation of 1968"
+  },
+  {
+   "ja": "レーゲンスブルク",
+   "x": 12.1,
+   "y": 49.02,
+   "k": "book",
+   "pref": "海外",
+   "zh": "原作 · 事情开始的医院",
+   "en": "Novel · the hospital where it begins"
+  }
+ ],
+ "author": {
+  "life": "1931–2023",
+  "zh": [
+   "生于宇都宫，京都大学德文科毕业后进外务省，在驻德使馆和柏林总领事馆任职。1973 年的落选作由松本清张推荐出版，他也因此被调离，后来辞职。",
+   "第三次入围获奖。1990 年宣布不再写小说，以教德语为业。"
+  ],
+  "en": [
+   "Born in Utsunomiya. After German at Kyoto University he joined the foreign ministry and served in West Germany and Berlin. Seichō Matsumoto had his losing entry of 1973 published. The ministry moved him to a lesser post, and he later resigned.",
+   "He won at his third time on the shortlist. In 1990 he gave up fiction and went on teaching German."
+  ],
+  "after": []
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20251",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『プラハからの道化たち』",
+   "o": "BOOK☆WALKER",
+   "u": "https://bookwalker.jp/de139cef64-3c95-424c-978f-9d24fe232aa9/",
+   "zh": "日文原著，可试读电子版。",
+   "en": "The Japanese original as an e-book, with a sample."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第25回",
+   "http://www.mystery.or.jp/prize/detail/20251"
+  ],
+  [
+   "BOOK☆WALKER：プラハからの道化たち",
+   "https://bookwalker.jp/de139cef64-3c95-424c-978f-9d24fe232aa9/"
+  ],
+  [
+   "日文维基百科：高柳芳夫",
+   "https://ja.wikipedia.org/wiki/高柳芳夫"
+  ],
+  [
+   "日文维基百科：1979年の日本",
+   "https://ja.wikipedia.org/wiki/1979年の日本"
+  ]
+ ],
+ "born": {
+  "pref": "栃木県",
+  "ja": "宇都宮",
+  "x": 139.88,
+  "y": 36.56
+ }
+}

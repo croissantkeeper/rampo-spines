@@ -1,0 +1,147 @@
+{
+ "case": {
+  "zh": [
+   "东洲斋写乐，只活动了十个月，留下约一百五十幅浮世绘，然后消失。他到底是谁？",
+   "大学助手津田得到一本秋田兰画的画集，里面有一行字，像是写乐的另一个名字。他去角馆求证，而研究浮世绘的人正一个个死去。"
+  ],
+  "en": [
+   "Sharaku worked for ten months, left some hundred and fifty prints, and vanished. Who was he?",
+   "Tsuda, a university assistant, comes by an album of Akita painting in the Dutch manner, with a line in it that seems to give Sharaku another name. He goes to Kakunodate to make sure, while scholars of ukiyo-e are dying one by one."
+  ]
+ },
+ "path": [
+  {
+   "y": 1983,
+   "ja": "写楽殺人事件",
+   "win": true,
+   "zh": "第 29 回，获奖。",
+   "en": "The 29th prize."
+  }
+ ],
+ "year": [
+  {
+   "d": "4.4",
+   "ja": "おしん",
+   "zh": "NHK 晨间剧《阿信》开播，平均收视率超过五成。",
+   "en": "NHK’s morning serial Oshin begins. On average more than half of all households watch."
+  },
+  {
+   "d": "4.15",
+   "ja": "東京ディズニーランド",
+   "zh": "东京迪士尼乐园开园。",
+   "en": "Tokyo Disneyland opens."
+  },
+  {
+   "d": "6.30",
+   "ja": "選考会",
+   "zh": "从 262 篇应征作品中，评委从 5 部入围作品里选出一部。",
+   "en": "From 262 entries and a shortlist of five, the judges choose one."
+  }
+ ],
+ "word": {
+  "ja": "蔦屋重三郎",
+  "zh": "江户的出版商，捧红了歌麿，也是写乐全部作品的发行人。1794 年他为什么突然押宝在一个无名画师身上，是这个谜的另一半。",
+  "en": "The Edo publisher who made Utamaro’s name and issued everything Sharaku ever drew. Why he staked so much on an unknown in 1794 is the other half of the riddle."
+ },
+ "screen": [
+  {
+   "date": "1993.10.9",
+   "net": "テレビ朝日",
+   "ja": "写楽殺人事件",
+   "zh": "“土曜 Wide 剧场”，西田敏行主演，走访仙台与角馆。",
+   "en": "Saturday Wide Theatre, with Toshiyuki Nishida, travelling to Sendai and Kakunodate."
+  }
+ ],
+ "places": [
+  {
+   "ja": "下閉伊郡沖",
+   "x": 142.05,
+   "y": 39.75,
+   "k": "book",
+   "pref": "岩手県",
+   "zh": "原作 · 研究者的遗体在海上发现",
+   "en": "Novel · a scholar’s body is found at sea"
+  },
+  {
+   "ja": "角館",
+   "x": 140.56,
+   "y": 39.6,
+   "k": "book",
+   "pref": "秋田県",
+   "zh": "原作 · 寻找秋田兰画的线索",
+   "en": "Novel · on the trail of the Akita painters"
+  }
+ ],
+ "author": {
+  "life": "1947–",
+  "zh": [
+   "生于岩手县釜石，住在盛冈。早稻田大学毕业后研究浮世绘，在短期大学任教，三十六岁以本行为题写成此书。",
+   "后来写历史、伝奇、恐怖小说，多以东北为舞台，两部 NHK 大河剧以他的作品为原作。"
+  ],
+  "en": [
+   "Born in Kamaishi and living in Morioka. After Waseda he studied ukiyo-e and taught at a junior college. At thirty-six he turned his own field into this novel.",
+   "He went on to history, fantasy and horror, mostly set in the northeast. Two of NHK’s year-long historical dramas are based on his books."
+  ],
+  "after": [
+   {
+    "y": 1987,
+    "zh": "日本推理作家协会奖",
+    "en": "Mystery Writers of Japan Award"
+   },
+   {
+    "y": 1992,
+    "zh": "直木奖",
+    "en": "Naoki Prize"
+   },
+   {
+    "y": 2000,
+    "zh": "吉川英治文学奖",
+    "en": "Yoshikawa Eiji Prize for Literature"
+   }
+  ]
+ },
+ "origin": [
+  {
+   "ja": "選考経過・選評",
+   "o": "日本推理作家協会",
+   "u": "http://www.mystery.or.jp/prize/detail/20291",
+   "zh": "评选经过与评委的选评。选评可能谈到谜底，请读完小说再看。",
+   "en": "How the prize was decided, with the judges’ comments. They may discuss the solution, so read the novel first."
+  },
+  {
+   "ja": "『写楽殺人事件』",
+   "o": "BOOK☆WALKER",
+   "u": "https://bookwalker.jp/decacbe727-f537-44b4-a908-83397962a6be/",
+   "zh": "日文原著，可试读电子版。",
+   "en": "The Japanese original as an e-book, with a sample."
+  }
+ ],
+ "sources": [
+  [
+   "日本推理作家協会 第29回",
+   "http://www.mystery.or.jp/prize/detail/20291"
+  ],
+  [
+   "BOOK☆WALKER：写楽殺人事件",
+   "https://bookwalker.jp/decacbe727-f537-44b4-a908-83397962a6be/"
+  ],
+  [
+   "日文维基百科：写楽殺人事件",
+   "https://ja.wikipedia.org/wiki/写楽殺人事件"
+  ],
+  [
+   "日文维基百科：高橋克彦",
+   "https://ja.wikipedia.org/wiki/高橋克彦"
+  ],
+  [
+   "日文维基百科：1983年の日本",
+   "https://ja.wikipedia.org/wiki/1983年の日本"
+  ]
+ ],
+ "born": {
+  "pref": "岩手県",
+  "ja": "釜石",
+  "x": 141.88,
+  "y": 39.27
+ }
+}
