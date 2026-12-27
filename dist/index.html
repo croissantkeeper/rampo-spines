@@ -295,6 +295,9 @@ function show(){
  document.getElementById('lang').onclick=()=>{lang=L('en','zh');try{localStorage.kuraLang=lang}catch{}const y=scrollY;show();scrollTo(0,y)};
 }
 addEventListener('scroll',()=>{if(at==='wall')spot=scrollY;if(at==='map')mapSpot=scrollY},{passive:true});
+// 从外面打开时，网址里带着某一页也先到首页；刷新、后退和从站内新开的标签页照旧
+const nav=performance.getEntriesByType('navigation')[0];
+if(location.hash&&(!nav||nav.type==='navigate')&&!document.referrer.startsWith(location.origin+location.pathname))history.replaceState(null,'',location.pathname+location.search);
 addEventListener('hashchange',show);show();
 </script>
 </body>
