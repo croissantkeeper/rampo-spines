@@ -147,11 +147,19 @@ section p+p{margin-top:.9em}
 [data-go=open]::view-transition-old(root),[data-go=shut]::view-transition-new(root){animation:none}
 [data-go=open]::view-transition-new(root){animation:unfold .68s .1s both}
 [data-go=shut]::view-transition-old(root){animation:unfold .56s reverse both;z-index:1}
-[data-go=open]::view-transition-old(spine){animation:pull .5s both}
-[data-go=shut]::view-transition-new(spine){animation:put .8s both}
 @keyframes unfold{0%{clip-path:inset(var(--from));opacity:0;animation-timing-function:ease-out}12%{clip-path:inset(var(--from));opacity:1;animation-timing-function:cubic-bezier(.4,0,.3,1)}42%{clip-path:inset(var(--mid));animation-timing-function:cubic-bezier(.45,0,.15,1)}100%{clip-path:inset(0);opacity:1}}
-@keyframes pull{45%{transform:translateY(-30px);opacity:1}75%,100%{transform:translateY(-30px);opacity:0}}
-@keyframes put{0%,58%{transform:translateY(-30px);opacity:0}68%{transform:translateY(-30px);opacity:1}100%{transform:none}}
+/* 书库里的书：立体的一本，封面和书页绕右边的书脊翻开，同日文竖排书 */
+.tome,.tome .dark,.tome .air{position:fixed;inset:0}.tome{z-index:5;overflow:hidden}.tome .dark{background:var(--kura)}
+.bk,.bk>*{position:absolute;left:0;top:0;width:100%;height:100%}.bk{transform-style:preserve-3d;width:var(--W);height:var(--H)}
+.bk>*{transform-origin:100% 50%;transform-style:preserve-3d}.bk .f{position:absolute;inset:0;backface-visibility:hidden;overflow:hidden}
+.bk .in{transform:rotateY(180deg)}.bk .pg{background:var(--ash);color:var(--ink)}.bk .pg,.bk .pg+.in{inset:1.4% 0 1.4% 2%}.bk .pg+.in{background:var(--ash)}
+.bk .pg,.bk .in{box-shadow:inset 0 0 0 1px rgba(27,30,31,.1)}
+.bk .pg:after,.bk .in:after{content:"";position:absolute;inset:0;background:linear-gradient(to left,rgba(18,21,22,.3),transparent 16%)}.bk .in:after{transform:scaleX(-1)}
+.bk .pg p{position:absolute;inset:11% 13%;overflow:hidden;font-size:calc(var(--H)*.024);line-height:2;opacity:.5}
+html[lang=zh-CN] .bk .pg p{writing-mode:vertical-rl}
+.bk .front:after{content:"";position:absolute;inset:0;background:linear-gradient(to left,rgba(0,0,0,.24),transparent 3%,rgba(0,0,0,.2) 5.5%,transparent 8%)}
+.bk .front .v{position:absolute;white-space:nowrap;line-height:1.1;letter-spacing:.08em}.bk .front .t{top:9%;right:17%;font-weight:300}.bk .front .w{bottom:9%;left:13%;font-size:calc(var(--H)*.034);letter-spacing:.2em}
+.bk .side{width:auto;height:auto;transform-origin:0 0}.bk .side.b{display:block;border:0}
 /* 前后两本：翻页 */
 [data-go=next]::view-transition-new(root),[data-go=prev]::view-transition-new(root){animation:turn .5s cubic-bezier(.3,.1,.15,1) both;box-shadow:0 0 50px rgba(18,21,22,.4)}
 [data-go=next]::view-transition-old(root),[data-go=prev]::view-transition-old(root){animation:away .5s cubic-bezier(.3,.1,.15,1) both}
@@ -329,7 +337,7 @@ addEventListener('scroll',()=>{if(at==='wall')spot=scrollY;if(at==='map')mapSpot
 // 从外面打开时，网址里带着某一页也先到首页；刷新、后退和从站内新开的标签页照旧
 const nav=performance.getEntriesByType('navigation')[0];
 if(location.hash&&(!nav||nav.type==='navigate')&&!document.referrer.startsWith(location.origin+location.pathname))history.replaceState(null,'',location.pathname+location.search);
-// 转场：书从书脊或地图上那一行翻开，合上时回到原处
+// 转场：地图上的一行翻开，合上时回到原处
 let ua=false,row=null,turnNo=0;
 function stage(go,fn,before,after){
  const D=document.documentElement,no=++turnNo;
@@ -345,19 +353,70 @@ function place(id){
  const e=all.find((e,i)=>i===row&&seenIn(e))||all.find(seenIn);if(!e)return null;
  const r=e.getBoundingClientRect(),W=document.documentElement.clientWidth,H=innerHeight,t=Math.max(0,r.top),b=Math.max(0,H-r.bottom),l=r.left,q=W-r.right,s=document.documentElement.style,spine=!!e.closest('.wall');
  s.setProperty('--from',`${t}px ${q}px ${b}px ${l}px`);s.setProperty('--mid',spine?`0 ${q}px 0 ${l}px`:`${t}px 0 ${b}px 0`);
- if(spine)e.style.viewTransitionName='spine';
  return e;
+}
+// 从书架上抽出一本，转过身来，翻开；合上时倒着放一遍
+let tome=null;
+const size=()=>{const vw=document.documentElement.clientWidth,H=Math.round(Math.min(innerHeight*.72,vw*(vw<700?.56:.4)/.69)),W=Math.round(H*.69),cx=vw/2,cy=innerHeight/2,g=Math.min(1,vw*.47/W);return{W,H,cx,cy,g,spread:[cy-H*g*.486,cx-W*g*.98,cy+H*g*.486,cx+W*g*.98]}};
+function bind(x,e){
+ const w=x.w,r=e.getBoundingClientRect(),{W,H,cx,cy,g,spread}=size(),k=H/r.height,T=r.width*k,n=4,D=1300;
+ const text=P(FULL[x.id].case).join(''),leaf=i=>`<p>${esc(text.slice(i*31%Math.max(1,text.length>>1)))}</p>`,cls=e.className.split(' ')[0],len=[...w.ja].length;
+ const el=document.createElement('div');el.className='tome';el.setAttribute('aria-hidden','true');
+ el.innerHTML=`<div class="dark"></div><div class="air"><div class="bk" style="--W:${W}px;--H:${H}px"><div class="${cls}" style="transform:translateZ(${-T/2}px)"></div><div class="side b" style="transform:translate3d(${W}px,0,${T/2}px) rotateY(90deg) scale(${k})"><div class="${cls}" style="width:${r.width}px;height:${r.height}px">${e.innerHTML}</div></div><div style="transform:translateZ(${T/2-n-1}px)"><div class="f pg">${leaf(n)}</div></div>${[...Array(n)].map((_,i)=>`<div class="lf"><div class="f pg">${leaf(n-1-i)}</div><div class="f in"></div></div>`).join('')}<div class="lf"><div class="f front ${cls}"><span class="v t" lang="ja" style="font-size:${Math.min(W*.17,H*.72/len/1.1)}px">${up(w.ja)}</span><span class="v w" lang="ja">${esc(w.aj)}</span></div><div class="f in ${cls}"></div></div></div></div>`;
+ document.body.append(el);
+ const $=s=>el.querySelector(s),o={duration:D,fill:'both'},sx=r.left+r.width/2,sy=r.top+r.height/2,cap=root.querySelector('.cap'),low=cap?cap.offsetHeight:0;
+ const at=(X,Y,s,p,a)=>`translate(${X-W/2}px,${Y-H/2}px) perspective(2000px) scale3d(${s},${s},${s}) translateZ(${-p}px) rotateY(${a}deg)`,io='cubic-bezier(.45,0,.2,1)';
+ const an=[$('.bk').animate([{transform:at(sx,sy,1/k,W/2,-90),easing:'cubic-bezier(.3,0,.3,1)'},{offset:.2,transform:at(sx,sy-46,1/k,W/2,-90),easing:'cubic-bezier(.5,0,.25,1)'},{offset:.56,transform:at(cx,cy,.94,T/2,-14),easing:io},{offset:.84,transform:at(cx-W*g/2,cy,g,T/2,0)},{transform:at(cx-W*g/2,cy,g,T/2,0)}],o),
+  $('.dark').animate([{opacity:0},{offset:.2,opacity:.45},{offset:.56,opacity:1},{opacity:1}],o),
+  $('.air').animate([{clipPath:`inset(0 0 ${low}px)`},{offset:.2,clipPath:`inset(0 0 ${low}px)`},{offset:.36,clipPath:'inset(0)'},{clipPath:'inset(0)'}],o),
+  $('.side').animate([{opacity:1},{offset:.62,opacity:1},{offset:.76,opacity:0},{opacity:0}],o)];
+ // 封面先翻，书页一张跟一张
+ [...el.querySelectorAll('.lf')].reverse().forEach((f,i)=>{const z=`translateZ(${T/2-i}px) `,a=.5+(i&&.05+i*.035),b=.8+i*.05,end=`translateZ(${i?T/2-i:-T/2}px) rotateY(${180-i*.8}deg)`;
+  an.push(f.animate([{transform:z+'rotateY(0deg)'},{offset:a,transform:z+'rotateY(0deg)',easing:io},{offset:b,transform:end},{offset:1,transform:end}],o))});
+ return{el,an,D,spread};
+}
+const still=()=>document.hidden||!root.animate||matchMedia('(prefers-reduced-motion:reduce)').matches;
+const wait=(b,a)=>a.finished.then(()=>tome===b,()=>false);
+// 真正的那一页，从摊开的书里长到满屏
+function sheet(b,back){
+ const h=root.offsetHeight,y=scrollY,[t,l,m,q]=b.spread,w=root.offsetWidth;
+ root.style.cssText='position:relative;z-index:6;background:var(--ash)';
+ return b.page=root.animate([{clipPath:`inset(${y+t}px ${w-q}px ${h-y-m}px ${l}px)`,opacity:0},{offset:.24,clipPath:`inset(${y+t}px ${w-q}px ${h-y-m}px ${l}px)`,opacity:1,easing:'cubic-bezier(.5,0,.15,1)'},{clipPath:`inset(${y}px 0px ${Math.max(0,h-y-innerHeight)}px 0px)`,opacity:1}],{duration:back?440:560,fill:'both',direction:back?'reverse':'normal'});
+}
+function shelve(){
+ const b=tome;tome=null;if(!b)return;
+ b.page&&b.page.cancel();b.el&&b.el.remove();root.style.cssText='';if(b.gap)b.gap.style.visibility='';
+}
+async function pull(x,e){
+ const b=tome=bind(x,e);b.gap=e;e.style.visibility='hidden';
+ b.el.onclick=()=>{if(tome!==b)return;const late=at==='book';shelve();late||show()};
+ if(!await wait(b,b.an[1]))return;
+ show();if(await wait(b,sheet(b)))shelve();
+}
+async function put(x){
+ const b=tome=size(),[t,l,m,q]=b.spread;
+ // 先照书页收拢的位置搭好书，再换成书库，量出它该回的那一格
+ b.el=document.createElement('div');b.el.className='tome';b.el.innerHTML='<div class="dark"></div>';document.body.append(b.el);
+ const leaf=document.createElement('div');leaf.style.cssText=`position:absolute;background:var(--ash);left:${l}px;top:${t}px;width:${q-l}px;height:${m-t}px`;b.el.append(leaf);
+ if(!await wait(b,sheet(b,true)))return;
+ show();const s=root.querySelector(`.wall a[data-id="${x.id}"]`),r=s.getBoundingClientRect();
+ if(r.top<60||r.bottom>innerHeight-90)scrollTo(0,scrollY+r.top-(innerHeight-r.height)/2);
+ const c=bind(x,s);b.page.cancel();b.page=null;root.style.cssText='';b.el.remove();Object.assign(b,c);b.gap=s;s.style.visibility='hidden';
+ b.el.onclick=()=>{if(tome===b)shelve()};
+ b.an.forEach(a=>{a.currentTime=b.D;a.playbackRate=-1.15});
+ if(await wait(b,b.an[1]))shelve();
 }
 const japanOn=()=>{const m=root.querySelector('.gate svg,.sheet svg');if(m)m.style.viewTransitionName='japan'};
 function move(){
  const hash=decodeURIComponent(location.hash.slice(1)),x=all.find(x=>x.id===hash),to=x?'book':/^map(\?|$)/.test(hash)?'map':hash==='about'?'about':'wall',from=at,last=seen;
+ // 书还没翻完就去了别处：直接到
+ if(tome){shelve();ua=false;if(to!==from||to==='book')show();return}
  if(ua){ua=false;show();return}
  const shelf=from==='wall'||from==='map';
- if(to==='book'&&shelf){const e=place(x.id);stage(e?'open':'rise',show)}
+ if(to==='book'&&shelf){const e=place(x.id);if(e&&from==='wall')still()?show():pull(x,e);else stage(e?'open':'rise',show)}
  else if(to==='book'&&from==='book')stage(all.indexOf(x)<all.findIndex(y=>y.id===last)?'prev':'next',show);
+ else if(from==='book'&&to==='wall'&&!still())put(all.find(y=>y.id===last));
  else if(from==='book'&&to!=='about')stage('shut',show,null,()=>{
-  const s=to==='wall'&&root.querySelector(`.wall a[data-id="${last}"]`);
-  if(s){const r=s.getBoundingClientRect();if(r.top<60||r.bottom>innerHeight-90)scrollTo(0,scrollY+r.top-(innerHeight-r.height)/2)}
   if(!place(last))document.documentElement.dataset.go='sink'});
  else if(shelf&&to!=='about')stage('map',show,japanOn,japanOn);
  else stage(from==='about'&&to!=='book'?'sink':'rise',show);
